@@ -15,7 +15,9 @@ if menu == 'Plant Disease Screening':
         st.image(f)
         if st.button('Run Screening'):
             r = requests.post(f'{API}/predict', files={'file': (f.name, f.getvalue(), f.type)})
-            st.write(r.json())
+            result = r.json()
+            st.session_state["feedback_scan"] = result.get("prediction_id") if result.get("history_saved") else None
+            st.write(result)
 elif menu == 'Crop Advisory':
     crop = st.text_input('Crop name', 'tomato')
     if st.button('Fetch Crop Advisory'):
@@ -37,10 +39,20 @@ elif menu == 'Organic Farming Guidance':
 elif menu == 'Farm Equipment Information':
     st.json(requests.get(f'{API}/equipment').json())
 elif menu == 'Feedback / Expert Review':
+    scan_id = st.session_state.get("feedback_scan")
+    if not scan_id:
+        st.info("Complete a new screening to provide feedback.")
+        st.stop()
     with st.form('feedback'):
-        data = {k: st.text_input(k) for k in ['image_id','crop','location','predicted_class','user_feedback','expert_label','remarks']}
+        data = {"image_id": scan_id, "user_feedback": st.selectbox("Rating", ["correct", "incorrect", "unsure", "other"]),
+                "remarks": st.text_area("Comments", max_chars=500)}
         submit = st.form_submit_button('Submit')
     if submit:
-        st.json(requests.post(f'{API}/feedback', json=data).json())
+        response = requests.post(f'{API}/feedback', json=data)
+        if response.ok:
+            st.session_state["feedback_scan"] = None
+            st.success("Feedback saved.")
+        else:
+            st.error("Could not save feedback. Check your rating and comments.")
 else:
     st.warning('AI-assisted advisory only. Not a final diagnosis. Expert validation and field testing are required.')

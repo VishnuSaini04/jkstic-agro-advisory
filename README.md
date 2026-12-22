@@ -232,6 +232,30 @@ See the Supabase guides on [GitHub deployments](https://supabase.com/docs/guides
 [server keys](https://supabase.com/docs/guides/getting-started/api-keys)
 and [Data API grants](https://supabase.com/docs/guides/api/securing-your-api).
 
+## Step 9 — Farmer feedback
+
+Deploy [the correction migration](supabase/migrations/20261222000001_feedback_correction.sql)
+after the Step 8 migration. Leave the original migration unchanged. With GitHub
+production deployment enabled, review the migration before pushing and check
+its deployment status afterwards. Restart FastAPI and refresh the browser.
+
+The website submits the scan UUID automatically. The stored prediction is
+the source of the model label. An incorrect rating can include a suggested
+correction of up to 160 characters. District is optional. Other feedback
+requires comments. Public requests containing expert fields are rejected.
+Expert accounts and authenticated reviews belong to Step 10.
+
+Local mode checks the scan and previous ratings under a single-process lock.
+Use Supabase for multiple workers. A missing scan or repeated rating returns
+409. A malformed ID or invalid form returns 422. Earlier ratings remain
+unchanged. Verify a fresh correction in SQL Editor after deployment.
+
+```sql
+select p.predicted_class, f.feedback_type, f.suggested_correction, f.created_at
+from public.feedback f join public.predictions p on p.id = f.prediction_id
+order by f.created_at desc limit 5;
+```
+
 ## Installation
 Use Python 3.11 for the Docker CPU build. Docker and local FastAPI use the
 root [`requirements.txt`](requirements.txt). It selects CPU builds of PyTorch

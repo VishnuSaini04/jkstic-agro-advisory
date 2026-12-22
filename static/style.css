@@ -210,7 +210,9 @@ dialog::backdrop { background: #0a231cac; }
 dialog h2 { font-size: clamp(1.15rem,4.8vw,1.65rem); }
 .close { flex-shrink: 0; margin-left: auto; background: var(--wash); border-radius: 50%; }
 label { display: block; font-size: .94rem; font-weight: 600; margin-top: 18px; color: var(--ink); }
-select,textarea { display: block; width: 100%; border: 1px solid #a7bcaa; border-radius: 8px; background: white; font-size: 1rem; font-weight: normal; margin-top: 6px; padding: 11px; }
+select,textarea,#feedbackForm input { display: block; width: 100%; border: 1px solid #a7bcaa; border-radius: 8px; background: white; font-size: 1rem; font-weight: normal; margin-top: 6px; padding: 11px; }
+#feedbackForm input { font-family: inherit; color: inherit; }
+#correctionField[hidden] { display: none; }
 textarea { resize: vertical; }
 #guideContent, dialog .button { margin-top: 22px; }
 #guideContent dl > div { grid-template-columns: 32% 1fr; }

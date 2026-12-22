@@ -1,3 +1,4 @@
+import json
 from unittest.mock import Mock
 from uuid import uuid4
 
@@ -18,18 +19,18 @@ def test_feedback_endpoint(monkeypatch):
     saved = []
     monkeypatch.setattr(feedback_routes, 'save_feedback', lambda data, store: saved.append(data))
     payload = {
-        'image_id': 'img-1',
+        'image_id': str(uuid4()),
         'crop': 'tomato',
         'location': 'Jammu',
         'predicted_class': 'Tomato___Late_blight',
         'user_feedback': 'incorrect',
-        'expert_label': 'Tomato___Early_blight',
+        'suggested_correction': 'Tomato early blight',
         'remarks': 'field visit pending',
     }
     r = client.post('/feedback', json=payload)
     assert r.status_code == 200
     assert r.json()['status'] == 'saved'
-    assert saved == [payload]
+    assert saved == [{k: v for k, v in payload.items() if k not in ('crop', 'predicted_class')}]
 
 
 @pytest.fixture
@@ -64,7 +65,7 @@ def simulated_scan(monkeypatch):
 def rating(scan_id):
     return {
         'image_id': scan_id, 'user_feedback': 'unsure', 'remarks': 'Check shape',
-        'crop': 'untrusted', 'predicted_class': 'untrusted', 'expert_label': 'untrusted',
+        'crop': 'untrusted', 'predicted_class': 'untrusted',
         'location': '',
     }
 
@@ -152,7 +153,7 @@ def test_timeout_preserves_screening_and_never_falls_back(monkeypatch, cloud, ca
 
 
 def test_feedback_constraints(cloud):
-    assert client.post('/feedback', json=rating('not-a-scan')).status_code == 409
+    assert client.post('/feedback', json=rating('not-a-scan')).status_code == 422
     for invalid in ({'user_feedback': 'fake'}, {'remarks': 'x' * 501}, {'location': 'x' * 121}):
         assert client.post('/feedback', json={**rating(str(uuid4())), **invalid}).status_code == 422
     cloud.assert_not_called()
@@ -160,3 +161,53 @@ def test_feedback_constraints(cloud):
     response = client.post('/feedback', json=rating(str(uuid4())))
     assert response.status_code == 409 and 'internal constraint name' not in response.text
     cloud.assert_called_once()
+
+
+def test_public_feedback_validation(cloud):
+    for invalid in [
+        {'expert_label': 'healthy'}, {'expert_id': str(uuid4())}, {'role': 'expert'},
+        {'suggested_correction': 'wrong rating'}, {'user_feedback': 'other', 'remarks': '   '},
+        {'user_feedback': 'incorrect', 'suggested_correction': 'x' * 161},
+    ]:
+        assert client.post('/feedback', json={**rating(str(uuid4())), **invalid}).status_code == 422
+    cloud.assert_not_called()
+
+
+def test_farmer_correction_is_separate(cloud):
+    data = {**rating(str(uuid4())), 'user_feedback': 'incorrect',
+            'suggested_correction': '  Potato  ', 'location': ' Jammu '}
+    assert client.post('/feedback', json=data).status_code == 200
+    assert cloud.call_args.kwargs['json'] == {
+        'prediction_id': data['image_id'], 'feedback_type': 'incorrect',
+        'suggested_correction': 'Potato', 'location': 'Jammu', 'remarks': 'Check shape',
+    }
+
+
+def test_missing_correction_column_preserves_feedback(cloud):
+    missing = httpx.Response(400, json={'code': 'PGRST204', 'message': "Could not find the 'suggested_correction' column"})
+    cloud.side_effect = [missing, httpx.Response(201), missing]
+    data = {**rating(str(uuid4())), 'user_feedback': 'incorrect', 'suggested_correction': 'Potato'}
+    response = client.post('/feedback', json=data)
+    assert response.json() == {'status': 'saved', 'correction_saved_in': 'remarks'}
+    row = cloud.call_args.kwargs['json']
+    assert row['remarks'] == 'Suggested correction: Potato\nCheck shape'
+    assert 'suggested_correction' not in row and row['prediction_id'] == data['image_id']
+    assert client.post('/feedback', json={**data, 'remarks': 'x' * 500}).status_code == 422
+    assert cloud.call_count == 3
+
+
+def test_local_feedback_links_saved_scan_and_blocks_duplicates(tmp_path, monkeypatch):
+    monkeypatch.setattr(settings, 'storage_backend', 'local')
+    monkeypatch.setattr(settings, 'prediction_store', tmp_path / 'scans.jsonl')
+    monkeypatch.setattr(settings, 'feedback_store', tmp_path / 'ratings.jsonl')
+    scan_id = str(uuid4())
+    data = rating(scan_id)
+    assert client.post('/feedback', json=data).status_code == 409
+    settings.prediction_store.write_text(json.dumps({
+        'prediction_id': scan_id, 'crop_name': 'Apple', 'predicted_class': 'Apple___healthy',
+    }), encoding='utf-8')
+    assert client.post('/feedback', json=data).status_code == 200
+    assert client.post('/feedback', json=data).status_code == 409
+    record = json.loads(settings.feedback_store.read_text(encoding='utf-8'))
+    assert record['crop'] == 'Apple' and record['predicted_class'] == 'Apple___healthy'
+    assert record['image_id'] == scan_id

@@ -2,7 +2,6 @@
 
 import logging
 from typing import Literal
-from uuid import UUID
 
 import httpx
 
@@ -17,6 +16,10 @@ class StorageUnavailable(Exception):
 
 class FeedbackConflict(Exception):
     """The scan is absent or already has a rating."""
+
+
+class CorrectionColumnMissing(Exception):
+    """PostgREST rejected this column before inserting the row."""
 
 
 def _insert(table: Literal["predictions", "feedback"], row: dict) -> None:
@@ -38,6 +41,16 @@ def _insert(table: Literal["predictions", "feedback"], row: dict) -> None:
     if table == "feedback" and response.status_code == 409:
         raise FeedbackConflict()
     if response.status_code != 201:
+        try:
+            error = response.json()
+        except ValueError:
+            error = None
+        code = error.get("code") if isinstance(error, dict) else None
+        if (table == "feedback" and "suggested_correction" in row
+                and response.status_code == 400 and code == "PGRST204"
+                and "suggested_correction" in str(error.get("message", ""))):
+            logger.warning("Supabase feedback is missing suggested_correction. Check the Step 9 migration.")
+            raise CorrectionColumnMissing()
         logger.warning("Supabase insert into %s returned HTTP %s", table, response.status_code)
         raise StorageUnavailable(f"Supabase returned HTTP {response.status_code}")
 
@@ -58,18 +71,27 @@ def insert_prediction(record: dict) -> None:
     })
 
 
-def insert_feedback(payload: dict) -> None:
-    try:
-        scan_id = UUID(payload["image_id"])
-    except ValueError:
-        raise FeedbackConflict() from None
-    if scan_id.version != 4:
-        raise FeedbackConflict()
+def insert_feedback(payload: dict) -> str | None:
     # The foreign key identifies the original prediction. Never trust a client to
     # set crop, class, reviewer identity or an expert label on the database row.
-    _insert("feedback", {
-        "prediction_id": str(scan_id),
+    row = {
+        "prediction_id": payload["image_id"],
         "feedback_type": payload["user_feedback"],
         "remarks": payload.get("remarks") or None,
         "location": payload.get("location") or None,
-    })
+    }
+    if payload.get("suggested_correction"):
+        row["suggested_correction"] = payload["suggested_correction"]
+    try:
+        _insert("feedback", row)
+    except CorrectionColumnMissing:
+        # Step 8 databases can preserve the entire suggestion in the comment.
+        # Never repeat a write on a timeout or other ambiguous response.
+        note = "Suggested correction: " + row.pop("suggested_correction")
+        if row["remarks"]:
+            note += "\n" + row["remarks"]
+        if len(note) > 500:
+            raise
+        row["remarks"] = note
+        _insert("feedback", row)
+        return "remarks"

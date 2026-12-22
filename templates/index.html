@@ -233,7 +233,7 @@
   <a class="button primary" id="feedbackScan" href="#detect">{{ icon('scan') }} Scan a leaf</a>
   <form id="feedbackForm" hidden>
     <label>How did the result compare with your plant?
-      <select name="user_feedback" required>
+      <select id="rating" name="user_feedback" required>
         <option value="">Select an answer</option>
         <option value="correct">The result looks correct</option>
         <option value="incorrect">The result looks incorrect</option>
@@ -241,7 +241,13 @@
         <option value="other">Other feedback</option>
       </select>
     </label>
-    <label>Comments (optional)<textarea name="remarks" rows="3" maxlength="500" placeholder="What did you notice on the plant?"></textarea></label>
+    <label id="correctionField" hidden>Your suggested correction (optional)
+      <input name="suggested_correction" maxlength="160" placeholder="What crop or condition did you expect?" disabled>
+    </label>
+    <label>District (optional)<input name="location" maxlength="120" placeholder="District only, no street address"></label>
+    <label><span id="commentsLabel">Comments (optional)</span>
+      <textarea name="remarks" rows="3" maxlength="500" placeholder="What did you notice on the plant?"></textarea>
+    </label>
     <p class="privacy">Feedback is saved {{ 'in Supabase' if storage_backend == 'supabase' else 'on this server' }} with this scan ID. Please leave out personal information.</p>
     <button class="button primary" type="submit">Send feedback</button>
   </form>
@@ -685,9 +691,18 @@ function showResult(data) {
 const feedback = byId('feedback');
 const feedbackForm = byId('feedbackForm');
 const feedbackContext = byId('feedbackContext');
+function updateRatingFields() {
+  const rating = byId('rating').value;
+  byId('correctionField').hidden = rating !== 'incorrect';
+  feedbackForm.elements.suggested_correction.disabled = rating !== 'incorrect';
+  feedbackForm.elements.remarks.required = rating === 'other';
+  byId('commentsLabel').textContent = rating === 'other' ? 'Comments (required)' : 'Comments (optional)';
+}
+byId('rating').onchange = updateRatingFields;
 let sending = false;
 let ratedId;
 function openFeedback() {
+  updateRatingFields();
   const sent = screening && ratedId === screening.prediction_id;
   const unavailable = screening?.history_saved === false || screening?.feedbackClosed;
   byId('feedbackScan').hidden = Boolean(screening) && !unavailable;
@@ -706,13 +721,20 @@ feedbackForm.onsubmit = async event => {
   if (!screening || screening.history_saved === false || screening.feedbackClosed || sending || ratedId === screening.prediction_id) return;
   const current = screening;
   const submit = feedbackForm.querySelector('button');
+  if (feedbackForm.elements.remarks.required && !feedbackForm.elements.remarks.value.trim()) {
+    feedbackContext.textContent = 'Please describe your feedback in the comments.';
+    feedbackForm.elements.remarks.focus();
+    return;
+  }
   sending = submit.disabled = true;
-  const payload = {
-    image_id:current.prediction_id, predicted_class:current.predicted_class,
-    crop:current.advisory.crop, location:'', ...Object.fromEntries(new FormData(feedbackForm))
-  };
+  const payload = {image_id:current.prediction_id, ...Object.fromEntries(new FormData(feedbackForm))};
   try {
     const response = await fetch('/feedback', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)});
+    if (response.status === 422) {
+      const detail = (await response.json()).detail;
+      if (current === screening) feedbackContext.textContent = typeof detail === 'string' ? detail : 'Please check your rating and comments before sending.';
+      return;
+    }
     if (response.status === 409) {
       current.feedbackClosed = true;
       if (current === screening) {
@@ -722,10 +744,14 @@ feedbackForm.onsubmit = async event => {
       }
       return;
     }
-    if (!response.ok || (await response.json()).status !== 'saved') throw new Error('Could not save feedback');
+    if (!response.ok) throw new Error('Could not save feedback');
+    const receipt = await response.json();
+    if (receipt.status !== 'saved') throw new Error('Could not save feedback');
     ratedId = current.prediction_id;
     if (current === screening) {
-      feedbackContext.textContent = 'Thanks. Your feedback for this scan has been saved.';
+      feedbackContext.textContent = receipt.correction_saved_in === 'remarks'
+        ? 'Feedback saved. Your suggested correction is included in the comments.'
+        : 'Thanks. Your feedback for this scan has been saved.';
       feedbackForm.hidden = true;
       feedbackForm.reset();
     }
