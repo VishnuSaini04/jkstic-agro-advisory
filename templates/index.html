@@ -65,7 +65,10 @@
       <a href="#crops">Supported crops</a>
       <a href="#about">About</a>
     </nav>
-    <button class="button secondary feedback-link" data-feedback>{{ icon('chat') }} Feedback</button>
+    <div class="staff-links">
+      <a href="/staff/" aria-label="Expert login and interviewer demo">Expert</a>
+      <button class="button secondary feedback-link" aria-label="Feedback" data-feedback>{{ icon('chat') }} Feedback</button>
+    </div>
   </div>
 </header>
 <nav class="dock" aria-label="Mobile navigation">
@@ -157,6 +160,7 @@
           <p>This project brings leaf screening and farming guides together for growers in Jammu and Kashmir. MobileNetV2 checks for a leaf, EfficientNet-B2 compares it with known crop labels, and Grad-CAM highlights areas that influenced the result.</p>
           <p>Model scores describe a visual match. Lighting, background and unfamiliar symptoms can lead to mistakes. Field performance and the treatment information still need expert review.</p>
           <a class="text-link" href="#detect">Try leaf screening {{ icon('arrow') }}</a>
+          <a class="text-link demo-link" href="/staff/">Try the expert demo {{ icon('arrow') }}</a>
         </div>
       </div>
     </section>

@@ -116,10 +116,10 @@ same names first. If they exist, compare the schemas before continuing.
 
 | Table | Purpose |
 | --- | --- |
-| `profiles` | Links a future user, expert or administrator to Supabase Auth. |
+| `profiles` | Links an expert or administrator to Supabase Auth. |
 | `predictions` | Uses the scan UUID as its primary key. Stores the best class and score and a small list of matches. |
 | `feedback` | Links one rating and optional comments and location to a prediction. |
-| `expert_reviews` | Reserves separate review records for a future authenticated expert workflow. |
+| `expert_reviews` | Stores decisions separately from farmer feedback and model results. |
 
 - **GitHub deployment enabled** — A push or merge to the configured production
   branch can run pending migrations. Review the change before pushing, then
@@ -255,6 +255,76 @@ select p.predicted_class, f.feedback_type, f.suggested_correction, f.created_at
 from public.feedback f join public.predictions p on p.id = f.prediction_id
 order by f.created_at desc limit 5;
 ```
+
+## Step 10 — Staff dashboard and interviewer demo
+
+Open [staff access](http://127.0.0.1:8000/staff/) or choose **Expert** on
+the homepage. The scanner and guides remain public.
+
+### Give an interview demonstration
+
+1. Choose **Enter as Demo Expert**. This works in local mode before deploying
+   the staff migration. No demo password or Supabase account is needed.
+2. Select **Low confidence**, filter and open the tomato case. Compare the
+   top model label with the farmer's suggestion. The eight cases are fictional.
+3. Choose **Correct model label**, enter an example correction and save.
+   Open the review history and filter for corrected cases.
+4. Choose **Reset demo** to start over or **Exit demo** to end the session.
+
+The demo stores up to 20 review entries per fictional case in memory for
+that browser session. It never queries production, creates a live expert
+account or grants CSV access. A localhost link works only on the machine
+running FastAPI. For a remote interview use screen sharing or the HTTPS
+address of a deployed app followed by `/staff/`.
+
+### Set up real staff access
+
+1. Review and deploy [the staff migration](supabase/migrations/20261222000002_staff_review.sql)
+   after Steps 8 and 9. With GitHub production deployment on, pushing to
+   `main` can apply it. Check migration status before continuing.
+2. In Supabase Authentication → Users, create a dedicated verified account
+   for each real staff member. Use a unique private password and copy the
+   intended account's UUID. Do not give interviewers these credentials.
+3. In SQL Editor, as the project owner, replace the placeholder with that
+   UUID and run the following once for an expert.
+
+```sql
+insert into public.profiles (id, name, role)
+values ('REPLACE-WITH-AUTH-UUID'::uuid, 'Crop reviewer', 'expert');
+```
+
+For a separate administrator use their own UUID, name and the role
+`administrator`. To revoke staff access change their profile role to
+`user`. Review the UUID before making any role changes.
+
+4. Start FastAPI with the Step 8 Supabase environment and sign in under
+   **Expert**. Verify each account separately. Experts can browse the
+   queue, read farmer feedback and append decisions. Administrators can
+   also see counts, seven-day trends, confidence and crop distributions,
+   and download a filtered CSV. Treat exported records as private.
+5. To verify a real review, check the new row in `expert_reviews` for
+   the expected scan and reviewer UUID. The original prediction stays
+   unchanged. There is no stored photo. Choose inconclusive if evidence
+   is insufficient.
+
+### How access works
+
+FastAPI sends passwords to Supabase Auth for verification. It keeps access
+tokens server-side, checks the profile role on protected requests and never
+uses a browser-supplied reviewer ID. The browser receives an opaque HTTP-only
+cookie. Sessions last up to 30 minutes, may expire earlier with the token,
+and end on logout or server restart. Use a single worker for this prototype.
+Use HTTPS outside localhost and configure trusted proxy headers when
+deploying behind a TLS proxy. Before scaling, add shared session storage
+and rate limiting. The first version loads the case list in batches before
+filtering and computing aggregates. Move that work into PostgreSQL for
+large datasets.
+
+The staff migration grants the backend role access to screening and
+feedback fields, profiles and review history. It grants no direct client
+access. Protect the backend secret and never use it in browser code.
+See [Supabase password authentication](https://supabase.com/docs/guides/auth/passwords)
+and [Data API access controls](https://supabase.com/docs/guides/api/securing-your-api).
 
 ## Installation
 Use Python 3.11 for the Docker CPU build. Docker and local FastAPI use the

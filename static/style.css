@@ -70,6 +70,19 @@ button:disabled { opacity: .6; cursor: progress; }
 #guideMenu > *:hover { background: var(--wash); }
 .feedback-link { min-height: 44px; font-size: .94rem; padding: 9px 17px; border: 0; color: var(--green); background: #e9f4ea; border-radius: 12px; }
 .feedback-link:hover { background: #dceddc; }
+.staff-links { display: flex; align-items: center; gap: 14px; }
+.staff-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 600; font-size: .92rem; }
+.staff-links a:hover { text-decoration: underline; }
+.demo-link { margin-inline-start: 16px; }
+@media (max-width: 1060px) and (min-width: 961px) {
+  .masthead .toolbar { width: 96%; gap: 8px; }
+  .toolbar .staff-links { gap: 8px; }
+}
+@media (max-width: 470px) {
+  .toolbar .staff-links { gap: 8px; }
+  .toolbar .feedback-link { font-size: 0; gap: 0; min-width: 44px; padding: 8px; }
+  .demo-link { display: flex; margin-inline-start: 0; }
+}
 .feedback-link .icon { width: 19px; }
 .dock { display: none; }
 

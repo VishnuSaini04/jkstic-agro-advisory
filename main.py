@@ -13,6 +13,7 @@ from backend.routes.advisory_routes import router as advisory_router
 from backend.routes.feedback_routes import router as feedback_router
 from backend.routes.health_routes import router as health_router
 from backend.routes.prediction_routes import router as prediction_router, upload_error
+from backend.routes.staff_routes import staff_app
 from backend.services.advisory_service import GUIDES, crops_index, guide_crop_key
 from backend.services.prediction_service import class_names
 from ml.class_names import readable_label
@@ -21,6 +22,7 @@ app = FastAPI(title=settings.app_name, version=settings.version)
 # Windows Python installations can lack the WebP extension in their MIME table.
 mimetypes.add_type("image/webp", ".webp")
 app.mount("/static", StaticFiles(directory=PROJECT_ROOT / "static"), name="static")
+app.mount("/staff", staff_app)
 templates = Jinja2Templates(directory=PROJECT_ROOT / "templates")
 
 app.include_router(health_router)
