@@ -1,0 +1,5 @@
+seed: 42
+model: resnet50
+batch_size: 32
+epochs: 25
+optimizer: adam

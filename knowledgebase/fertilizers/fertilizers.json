@@ -1,0 +1,348 @@
+{
+  "bell pepper": {
+    "crop": "Bell pepper",
+    "general_nutrient_guidance": "Include soil test results and previous manure inputs when planning nitrogen, phosphorus and potassium.",
+    "organic_option": "Include well-rotted manure in the pre-plant plan.",
+    "timing": "Review the base dressing before transplanting and check growth before any later nitrogen application.",
+    "deficiency_check": "If fruit develops a dark, sunken patch opposite the stalk, check for uneven watering before changing the nutrient mix.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Peppers",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "blueberry": {
+    "crop": "Blueberry",
+    "general_nutrient_guidance": "Test soil acidity before selecting fertilizer. Ask for a plan specific to acid-loving crops.",
+    "organic_option": "Choose organic materials suited to acidic beds. Check how compost affects pH before adding it.",
+    "timing": "Check pH before planting and review shoot growth as new leaves appear in spring.",
+    "deficiency_check": "Yellow leaves with greener veins can be a sign that high soil pH is limiting iron uptake. Confirm with testing.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Blueberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-blueberries-in-the-home-garden"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "cashew": {
+    "crop": "Cashew",
+    "general_nutrient_guidance": "Base the nutrient budget on the age of the trees, soil results and orchard history.",
+    "organic_option": "Account for decomposed manure and any legume cover in the orchard.",
+    "timing": "Review nutrient needs as heavy rains ease while the soil still holds moisture.",
+    "deficiency_check": "Compare weak trees with nearby trees of the same age. Check for poor drainage and root damage before assuming a deficiency.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "NABARD · Cashew cultivation",
+        "url": "https://agritech.tnau.ac.in/banking/nabard_pdf/Plantation%20and%20Horticulture/2.%20Cashewnut_Cultivation.pdf"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "orange": {
+    "crop": "Orange",
+    "general_nutrient_guidance": "Plan nutrients by tree age, expected crop and soil results. Ask if leaf analysis is needed.",
+    "organic_option": "Include the nutrient contribution of well-rotted manure in the orchard budget.",
+    "timing": "Review the annual plan before flowering and reassess nitrogen needs after fruit set.",
+    "deficiency_check": "Record whether yellowing is even or mottled. Ask an adviser to distinguish root or disease problems from nutrient shortage.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "raspberry": {
+    "crop": "Raspberry",
+    "general_nutrient_guidance": "Review the soil test with the strength of new canes and the fruiting type in mind.",
+    "organic_option": "Include mature compost or composted manure in the pre-plant nutrient budget.",
+    "timing": "Plan nutrients before planting and assess new cane growth in spring before adjusting nitrogen.",
+    "deficiency_check": "If growth is weak in patches, compare moisture and drainage in those sections of the row.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Raspberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-raspberries-in-the-home-garden"
+      },
+      {
+        "title": "University of Minnesota Extension · Water and nutrients for raspberries",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/raspberry-farming/irrigation-and-nutrient-management-for-raspberries"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "soybean": {
+    "crop": "Soybean",
+    "general_nutrient_guidance": "Soybean is a legume. Ask for a soybean-specific soil test recommendation that accounts for nitrogen fixation.",
+    "organic_option": "Discuss whether a green manure crop fits the rotation before soybean.",
+    "timing": "Review phosphorus and potassium at field preparation. Investigate weak growth before deciding on any further fertilizer.",
+    "deficiency_check": "If plants turn pale, compare drainage and root condition across the field and ask an adviser to check nodulation.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Soybean growth stages",
+        "url": "https://extension.umn.edu/agriculture/crop-production/soybean/soybean-growth-stages"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "squash": {
+    "crop": "Squash",
+    "general_nutrient_guidance": "Plan fertilizer from a soil test, allowing for nutrients already supplied by compost.",
+    "organic_option": "Use mature compost in bed preparation and account for its nutrient content.",
+    "timing": "Review the bed before sowing and check vine growth as flowering starts.",
+    "deficiency_check": "If vines grow well but few fruits develop, check pollination and review the nitrogen plan before adding more.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Summer squash",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "strawberry": {
+    "crop": "Strawberry",
+    "general_nutrient_guidance": "Use a soil test and include nutrients already provided by well-rotted manure when preparing beds.",
+    "organic_option": "Budget for well-rotted organic matter worked into the bed before planting.",
+    "timing": "Review the base dressing before planting runners and check leaf growth before flowering.",
+    "deficiency_check": "If growth is uneven, check crown depth and root-zone moisture before asking about a leaf or soil test.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "tomato": {
+    "crop": "Tomato",
+    "general_nutrient_guidance": "Use a soil test to plan balanced nutrients. Include the nutrients supplied by well-rotted manure.",
+    "organic_option": "Count well-rotted farmyard manure in the base dressing before deciding how much additional fertilizer is needed.",
+    "timing": "Review the base dressing before transplanting. Split additional nitrogen over crop growth as locally recommended.",
+    "deficiency_check": "Dark, sunken patches at the bottom of fruit can accompany moisture problems. Check irrigation consistency before changing fertilizer.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "maize": {
+    "crop": "Maize",
+    "general_nutrient_guidance": "Have the field tested and account for manure or compost before selecting a nutrient mix.",
+    "organic_option": "Account for compost and the previous pulse crop when reviewing nitrogen needs.",
+    "timing": "Review nitrogen needs at knee height and again before tassels appear. Check soil moisture before top dressing.",
+    "deficiency_check": "If leaves develop pale bands, ask about a zinc test. Compare affected and unaffected rows.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "potato": {
+    "crop": "Potato",
+    "general_nutrient_guidance": "Use a field soil test to plan nitrogen, phosphorus and potassium. Tell the adviser whether the crop is for seed or ware potatoes.",
+    "organic_option": "Include mature compost or well-rotted manure when planning the seedbed. Check its nutrient contribution with an adviser.",
+    "timing": "Plan the base application at planting and review any further nitrogen before earthing up.",
+    "deficiency_check": "If growth is patchy, inspect the ridge for uneven moisture or damaged roots before requesting extra fertilizer.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Potatoes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "apple": {
+    "crop": "Apple",
+    "general_nutrient_guidance": "Use tree age, recent shoot growth and test results to plan orchard nutrition. Compare blocks with similar rootstocks.",
+    "organic_option": "Record the age of the trees and the amount of well-rotted manure already used in each orchard block.",
+    "timing": "Review the annual nitrogen plan before flowering and again after fruit set. Record all manure already applied.",
+    "deficiency_check": "If growth is weak, check for prolonged wet soil and ask whether a leaf analysis is appropriate.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Apples",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-apples"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "grape": {
+    "crop": "Grape",
+    "general_nutrient_guidance": "Assess each block by vine age, vigour and crop load. Include compost in the nutrient budget.",
+    "organic_option": "Review mature compost inputs alongside shoot growth before adding more nutrients.",
+    "timing": "Review nutrients before new growth and reassess canopy vigour during the season.",
+    "deficiency_check": "If shoots are very vigorous but fruiting is poor, review pruning and nitrogen history with an adviser.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Grapes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-grapes-in-the-home-garden"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "peach": {
+    "crop": "Peach",
+    "general_nutrient_guidance": "Base the nutrient plan on soil results, tree age and shoot growth. Avoid adding fertilizer directly to the planting hole.",
+    "organic_option": "Discuss surface compost with an orchard adviser and keep it clear of young trunks.",
+    "timing": "Review annual needs during dormancy and reassess growth after the spring flush.",
+    "deficiency_check": "Compare short shoots across trees of the same age. Check drainage and root health before adding nitrogen.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "cherry": {
+    "crop": "Cherry",
+    "general_nutrient_guidance": "Plan nutrition by orchard block with soil and, where advised, leaf analysis. Account for tree age and crop load.",
+    "organic_option": "Ask how well-rotted farmyard manure fits the soil and leaf analysis for this block.",
+    "timing": "Review the plan as buds develop. Reassess at fruit filling, particularly if growth is uneven.",
+    "deficiency_check": "Record which leaves show symptoms first and ask an adviser how to collect a representative sample.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "National Horticulture Board · Cherry",
+        "url": "https://www.nhb.gov.in/NHBDPR/Cherry_DPR.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "rice": {
+    "crop": "Rice",
+    "general_nutrient_guidance": "Use soil test results and include any preceding green manure. A locally calibrated leaf colour chart can guide nitrogen decisions.",
+    "organic_option": "Ask how to account for a green manure crop incorporated before transplanting.",
+    "timing": "Review nitrogen demand during tillering and before the developing grain head forms.",
+    "deficiency_check": "Brown patches on lower leaves can have several causes. Check field conditions and ask whether zinc testing is warranted.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  },
+  "wheat": {
+    "crop": "Wheat",
+    "general_nutrient_guidance": "Confirm nutrient needs with a soil test and tell the adviser whether the field is irrigated or rainfed.",
+    "organic_option": "Count composted crop residues in the nutrient plan for the next wheat crop.",
+    "timing": "For irrigated wheat, coordinate the first nitrogen review with crown root formation. Follow a local plan for later splits.",
+    "deficiency_check": "Note whether yellowing starts on old or young leaves. Check moisture and ask about testing for sulphur and nitrogen.",
+    "disclaimer": "Set rates with a local adviser using a recent soil test. Leaf colour alone cannot establish a nutrient deficiency.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Rabi crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218114POP%20Rabi%20POP%202020%20SKUAST-Jammu.pdf.pdf"
+      },
+      {
+        "title": "Government of India · Soil Health Card",
+        "url": "https://soilhealth.dac.gov.in/files/Homepage/FAQ_Final_English.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "bell pepper": {
+    "crop": "Bell pepper",
+    "general_guidance": "Keep the root zone evenly moist. Let excess water drain after heavy rain.",
+    "conservation": "Use mulch once the soil has warmed. Water at the base of the plants.",
+    "critical_stages": "Flowering, fruit set and regrowth after picking",
+    "stages": {
+      "Transplanting": "Water seedlings in and check the soil around the root ball as they establish.",
+      "Flowering and fruit set": "Check moisture frequently. Both dry soil and excessive watering can affect fruit set.",
+      "Between pickings": "Check the soil after each picking. Replace lost moisture if rain has been insufficient."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Peppers",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+      }
+    ]
+  },
+  "blueberry": {
+    "crop": "Blueberry",
+    "general_guidance": "Check shallow roots regularly, especially under mulch. Avoid leaving them in saturated soil.",
+    "conservation": "Water the root area and check the moisture beneath the mulch before repeating.",
+    "critical_stages": "Establishment and berry growth",
+    "stages": {
+      "Planting": "Water to settle soil around roots. Check that the planting hole drains.",
+      "Bloom": "Check shallow soil during dry spring weather. Keep moisture steady as berries set.",
+      "Berry growth": "Check beneath the bushes on hot days. Water when soil is drying and keep fruit dry."
+    },
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Blueberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-blueberries-in-the-home-garden"
+      }
+    ]
+  },
+  "cashew": {
+    "crop": "Cashew",
+    "general_guidance": "In suitable warm regions, check rainfall and soil drainage before planning supplementary water.",
+    "conservation": "Keep mulch clear of the trunk and check moisture beneath it.",
+    "critical_stages": "Young graft establishment and dry spells during nut development",
+    "stages": {
+      "New grafts": "Check the soil around each graft when monsoon rains pause. Keep drains clear.",
+      "Flowering": "Check for an extended dry spell. Ask a local cashew adviser whether supplementary water is needed.",
+      "Nut development": "Check moisture in the root zone and any signs of stress before irrigating. Avoid standing water."
+    },
+    "sources": [
+      {
+        "title": "NABARD · Cashew cultivation",
+        "url": "https://agritech.tnau.ac.in/banking/nabard_pdf/Plantation%20and%20Horticulture/2.%20Cashewnut_Cultivation.pdf"
+      }
+    ]
+  },
+  "orange": {
+    "crop": "Orange",
+    "general_guidance": "Direct water into the active root zone away from the trunk. Check young trees more often in summer.",
+    "conservation": "Check the wetting pattern around the tree and adjust water to seasonal rainfall.",
+    "critical_stages": "New planting, spring bloom and fruit set",
+    "stages": {
+      "Planting": "Settle the soil around roots with water. Check that no water collects at the trunk.",
+      "Bloom and fruit set": "Watch spring soil moisture as flowers open. Check for a dry root zone before irrigating.",
+      "Fruit growth": "Recheck the root zone during summer heat. Maintain drainage when monsoon rain starts."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      }
+    ]
+  },
+  "raspberry": {
+    "crop": "Raspberry",
+    "general_guidance": "Shallow roots can dry quickly. Direct water along the row and avoid wetting ripening fruit.",
+    "conservation": "Check rainfall before watering. Inspect both ends of the drip line for even flow.",
+    "critical_stages": "Bloom through harvest",
+    "stages": {
+      "New canes": "Check soil near young roots after planting and during dry, windy weather.",
+      "Flowering": "Check moisture beneath the row as flowers open. Avoid prolonged drying.",
+      "Harvest": "Keep checking soil between pickings as fruit fills. Direct water below the canopy."
+    },
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Raspberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-raspberries-in-the-home-garden"
+      },
+      {
+        "title": "University of Minnesota Extension · Water and nutrients for raspberries",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/raspberry-farming/irrigation-and-nutrient-management-for-raspberries"
+      }
+    ]
+  },
+  "soybean": {
+    "crop": "Soybean",
+    "general_guidance": "Rain usually supplies much of the water. Give priority to pod filling if the monsoon weakens.",
+    "conservation": "Check moisture beneath the canopy and use recent rainfall to avoid unnecessary irrigation.",
+    "critical_stages": "Pod formation and seed filling",
+    "stages": {
+      "Sowing": "Check seedbed moisture and clear drainage channels before monsoon rain.",
+      "Flowering": "Check whether the soil is drying as flowers and first pods appear. Inspect low spots after storms.",
+      "Pod filling": "If rain fails and the root zone is dry, prioritise this stage for available irrigation."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Soybean growth stages",
+        "url": "https://extension.umn.edu/agriculture/crop-production/soybean/soybean-growth-stages"
+      }
+    ]
+  },
+  "squash": {
+    "crop": "Squash",
+    "general_guidance": "Water at soil level. Check the root zone before repeating and allow surplus water to drain.",
+    "conservation": "Mulch after the soil has warmed and inspect drip lines beneath spreading foliage.",
+    "critical_stages": "Flowering and rapid fruit growth",
+    "stages": {
+      "Emergence": "Keep the seed zone moist as seedlings emerge. Check that heavy rain has not flooded the bed.",
+      "Flowering": "Maintain steady root moisture during bloom. Poor fruit set may also reflect limited pollination.",
+      "Fruit growth": "Check the root zone regularly as fruit grows. Sandy beds may dry faster than heavier soils."
+    },
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Summer squash",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini"
+      }
+    ]
+  },
+  "strawberry": {
+    "crop": "Strawberry",
+    "general_guidance": "Check the shallow root zone often and give only the water needed to moisten it. Raised beds need open drains.",
+    "conservation": "Check beneath mulch before watering. Direct water to roots to keep berries dry.",
+    "critical_stages": "Runner establishment and berry filling",
+    "stages": {
+      "Planting runners": "Water just after planting. Check that soil settles around roots without burying the crown.",
+      "Flowering": "Monitor the bed as flowers open. Check the soil before watering again during cool weather.",
+      "Berry filling": "Check more often in warm weather. Avoid abrupt drying and standing water around crowns."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      }
+    ]
+  },
+  "tomato": {
+    "crop": "Tomato",
+    "general_guidance": "Keep the bed evenly moist. Drip or careful watering at the base keeps leaves dry.",
+    "conservation": "Check the ends of drip lines for leaks or blockages. Let rain soak in before watering again.",
+    "critical_stages": "Flowering and fruit growth",
+    "stages": {
+      "Transplanting": "Check the soil around each new root ball. Water gently if dry and keep outlets clear.",
+      "Flowering": "Dry spells can reduce fruit set. Check below the surface before deciding to irrigate.",
+      "Fruit growth": "Aim for steady moisture as tomatoes swell. Avoid alternating a very dry bed with heavy watering."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "maize": {
+    "crop": "Maize",
+    "general_guidance": "Provide drainage channels at sowing. Check the field after monsoon rain for standing water.",
+    "conservation": "Use recent rainfall and root-zone moisture to prioritise fields when water is limited.",
+    "critical_stages": "Tasselling and silking",
+    "stages": {
+      "Sowing": "Check seedbed moisture where seed will be placed. Delay irrigation if the ground is already wet.",
+      "Tassels and silks": "Check moisture as tassels and silks appear. Give this stage priority if rain fails.",
+      "Grain filling": "Keep checking the root zone until kernels fill. Count rainfall before planning additional water."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "potato": {
+    "crop": "Potato",
+    "general_guidance": "Keep ridges moist and able to drain. Monitor under the ridge rather than judging the surface alone.",
+    "conservation": "Check moisture in several ridges. Repair channels that spill water beyond the planted area.",
+    "critical_stages": "Tuber initiation and growth",
+    "stages": {
+      "Planting": "If the seedbed is dry, discuss light pre-plant irrigation to support even emergence.",
+      "Tuber initiation": "Watch moisture as underground stems form and the first tubers develop. This is a sensitive period.",
+      "Tuber growth": "Keep moisture steady while tubers enlarge. Check furrows for trapped water after rain."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Potatoes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "apple": {
+    "crop": "Apple",
+    "general_guidance": "Water the root zone during dry spells. Maintain a way for excess rain to drain from low orchard blocks.",
+    "conservation": "Check soil beneath the mulch and repair leaking emitters before running the system.",
+    "critical_stages": "Fruit set and early development",
+    "stages": {
+      "New planting": "Water after planting to settle soil around the roots. Check new trees more often than established trees.",
+      "Fruit set": "Check moisture when young fruit are developing. Dry soil can contribute to premature fruit drop.",
+      "Summer growth": "In prolonged summer drought, check under mulch and irrigate the root zone if needed."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Apples",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-apples"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "grape": {
+    "crop": "Grape",
+    "general_guidance": "Direct water to roots and keep foliage dry. Check the wetting pattern along each trellis row.",
+    "conservation": "Compare wetting at the start and end of each row to spot blocked or leaking emitters.",
+    "critical_stages": "Shoot growth and flowering",
+    "stages": {
+      "New vines": "Check around young roots during dry spells. Inspect the end of each line for plugged emitters.",
+      "Flowering": "Check moisture through early shoot growth and bloom. Avoid drought stress during this sensitive period.",
+      "Berry growth": "Continue checking after fruit set. Adjust water to rainfall and soil moisture as bunches fill."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Grapes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-grapes-in-the-home-garden"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "peach": {
+    "crop": "Peach",
+    "general_guidance": "Consider rainfall and drainage before watering. Roots need air as well as moisture.",
+    "conservation": "Check beneath mulch before watering. Direct water towards the roots and away from the trunk.",
+    "critical_stages": "Fruit enlargement",
+    "stages": {
+      "New planting": "Water newly planted trees to settle the soil. Check that water drains from the basin.",
+      "Fruit growth": "Check moisture as peaches enlarge, especially in hot weather. Water dry soil around the roots.",
+      "After harvest": "Check for dry soil while trees are still growing. Avoid a fixed calendar if summer rains have begun."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "cherry": {
+    "crop": "Cherry",
+    "general_guidance": "Check root-zone moisture through bloom and fruit development. Drip lines can supply water without wetting fruit.",
+    "conservation": "Check drip lines for leaks and check root-zone moisture after rain.",
+    "critical_stages": "Bloom and fruit filling",
+    "stages": {
+      "Bud break and bloom": "Inspect the irrigation system as buds open. Account for spring rainfall before adding water.",
+      "Fruit filling": "Keep checking moisture as fruit swell. Avoid standing water in the tree basin.",
+      "Young trees": "After planting, water to settle the soil. Check the root zone again after several dry days."
+    },
+    "sources": [
+      {
+        "title": "National Horticulture Board · Cherry",
+        "url": "https://www.nhb.gov.in/NHBDPR/Cherry_DPR.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "rice": {
+    "crop": "Rice",
+    "general_guidance": "These notes cover transplanted lowland rice. Direct-seeded and rainfed fields need a separate plan.",
+    "conservation": "Repair leaking bunds and check the outlet before refilling a level field.",
+    "critical_stages": "Heading and flowering",
+    "stages": {
+      "Transplanting": "Level the field and repair bunds. Keep shallow water while transplants establish.",
+      "Tillering": "Where water supply and drainage are controllable, ask about monitored alternate wetting and drying.",
+      "Heading and flowering": "Give water priority as heads develop and flowers open. Avoid water stress during this period.",
+      "Ripening": "Plan final drainage with local extension staff based on soil and expected harvest date."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  },
+  "wheat": {
+    "crop": "Wheat",
+    "general_guidance": "Check moisture before sowing. Prioritise crown root formation and the milk stage when irrigation is limited.",
+    "conservation": "Check several parts of the field after rain. Avoid irrigating wet patches with the dry ones.",
+    "critical_stages": "Crown root formation and grain filling",
+    "stages": {
+      "Crown roots": "Check moisture as the first permanent roots form near the stem base, often around three weeks after timely sowing.",
+      "Flowering": "Check the root zone as heads flower. Adjust the next irrigation to rain and available soil moisture.",
+      "Milk stage": "When developing grain contains milky liquid, avoid a prolonged dry spell. Check the field before irrigating."
+    },
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Rabi crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218114POP%20Rabi%20POP%202020%20SKUAST-Jammu.pdf.pdf"
+      },
+      {
+        "title": "FAO · When to irrigate",
+        "url": "https://www.fao.org/4/t7202e/t7202e05.htm"
+      }
+    ]
+  }
+}

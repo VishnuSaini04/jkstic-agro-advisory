@@ -1,0 +1,416 @@
+{
+  "bell pepper": {
+    "crop": "Bell pepper",
+    "climate": "Sweet pepper, also called capsicum, needs a frost-free season. Very hot or cold weather can disrupt fruit set.",
+    "soil": "Choose a bed that drains well and holds moisture. Sandy soil needs closer attention during dry spells.",
+    "planting_material": "Select sturdy, healthy seedlings of a variety suited to open fields or protected cultivation, as applicable.",
+    "sowing_period": "For subtropical Jammu, one schedule is to sow in late October and transplant in mid-February when frost risk has passed.",
+    "harvesting_period": "Start checking about two to three months after transplanting. Pick firm, full-sized green peppers or wait for the colour your market needs.",
+    "jk_region_notes": "The plains schedule can be too early in the hills. Check local night temperatures and whether the seedlings need cover.",
+    "pop_gap_notes": "Weed shallowly and stake plants early so heavy fruit stays off the soil.",
+    "field_checks": "Look for new leaf and fruit spots. Avoid working among wet plants and seek confirmation before treating suspected bacterial spot.",
+    "post_harvest": "Shade freshly picked fruit, separate bruised peppers and cool the rest before packing.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Peppers",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "blueberry": {
+    "crop": "Blueberry",
+    "climate": "Choose a sunny, sheltered site with enough winter chill for the variety. Cold air collecting in hollows can damage flowers.",
+    "soil": "Test before buying plants. Blueberries need loose, acidic soil rich in organic matter and with good drainage.",
+    "planting_material": "Choose nursery plants suited to your winter temperatures. Two compatible varieties flowering together can improve fruit set.",
+    "sowing_period": "For a cool site, consider spring planting once the ground is workable. Keep roots moist while planting.",
+    "harvesting_period": "During the summer ripening period, pick in rounds. A ripe berry is fully blue, tastes sweet and comes off easily.",
+    "jk_region_notes": "Confirm both soil acidity and winter suitability with a local horticulture adviser. Trial a small planting before expanding.",
+    "pop_gap_notes": "Keep the shallow root zone free of weeds by hand. Remove dead or damaged wood when pruning established bushes.",
+    "field_checks": "Look for dead shoots and discoloured leaves. Check drainage and soil acidity when several bushes show poor growth.",
+    "post_harvest": "Keep berries dry, sort out crushed fruit and cool the harvest promptly.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Blueberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-blueberries-in-the-home-garden"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "cashew": {
+    "crop": "Cashew",
+    "climate": "Cashew is a tropical tree. Young trees are sensitive to frost and flowering can suffer in persistent rain.",
+    "soil": "Use deep, freely draining ground. Avoid waterlogged clay and saline or strongly alkaline sites.",
+    "planting_material": "For a suitable climate, source grafted plants of a proven variety from a reputable nursery.",
+    "sowing_period": "In established tropical production areas, grafts are usually planted when reliable monsoon rains begin.",
+    "harvesting_period": "February–May is a common Indian harvest period in suitable regions. Mature nuts are collected after natural fruit fall.",
+    "jk_region_notes": "These are tropical production notes. Frost-prone sites in Jammu and Kashmir are unsuitable. Check local feasibility before investing.",
+    "pop_gap_notes": "Support young grafts, control weeds and keep the collection area clear before nuts begin to fall.",
+    "field_checks": "Inspect young shoots and flower clusters for dark feeding marks or dieback. Ask an orchard adviser to identify damage.",
+    "post_harvest": "Separate and dry the harvested nuts according to the processor’s requirements. Arrange processing with an experienced facility.",
+    "sources": [
+      {
+        "title": "NABARD · Cashew cultivation",
+        "url": "https://agritech.tnau.ac.in/banking/nabard_pdf/Plantation%20and%20Horticulture/2.%20Cashewnut_Cultivation.pdf"
+      }
+    ]
+  },
+  "orange": {
+    "crop": "Orange",
+    "climate": "Sweet orange suits warm subtropical conditions. Avoid frost pockets and locations with poor air movement.",
+    "soil": "Choose deep, well-drained soil. Plan drainage before setting out the orchard.",
+    "planting_material": "Use healthy budded trees from a reliable nursery. Confirm the sweet orange variety and rootstock for the site.",
+    "sowing_period": "In the Jammu citrus guide, planting windows are February–March and July–August. Choose a window with suitable moisture and drainage.",
+    "harvesting_period": "Check the variety’s winter picking window. Mosambi may ripen in November. Assess fruit size, flavour and maturity before picking.",
+    "jk_region_notes": "This guide covers sweet orange in suitable parts of Jammu. Confirm variety and frost exposure before planting in cooler areas.",
+    "pop_gap_notes": "Keep soil away from the bud union. Weed around young trees and keep irrigation water off the trunk.",
+    "field_checks": "Flag uneven leaf mottling or lopsided fruit for a citrus specialist. Nutrient problems and citrus greening can look similar.",
+    "post_harvest": "Clip mature fruit carefully. Keep fruit shaded and separate any with torn skin before transport.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "raspberry": {
+    "crop": "Raspberry",
+    "climate": "Look for a sunny site with shelter from drying wind. Choose a variety that can finish fruiting before local frosts.",
+    "soil": "Prepare well-drained soil with organic matter. Avoid places where water sits around the roots.",
+    "planting_material": "Buy healthy nursery canes. Check whether they bear on new canes or on canes that grew the previous year.",
+    "sowing_period": "Plant in early spring when the soil is workable and roots can be kept moist.",
+    "harvesting_period": "Summer-bearing varieties crop on older canes. Autumn-bearing types can fruit on new growth. Pick berries that detach easily.",
+    "jk_region_notes": "At higher elevations, compare the expected harvest with the first autumn frost before choosing a late variety.",
+    "pop_gap_notes": "Support canes on a trellis, keep rows narrow and prune according to the fruiting type.",
+    "field_checks": "Look for wilting cane tips, stem lesions and mould on berries. Thin crowded rows to help fruit dry quickly.",
+    "post_harvest": "Use shallow containers and cool picked berries promptly. Keep damaged fruit separate.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Raspberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-raspberries-in-the-home-garden"
+      },
+      {
+        "title": "University of Minnesota Extension · Water and nutrients for raspberries",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/raspberry-farming/irrigation-and-nutrient-management-for-raspberries"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "soybean": {
+    "crop": "Soybean",
+    "climate": "Warm growing conditions and dependable monsoon moisture help this kharif crop establish.",
+    "soil": "Prepare a fertile loam with surface drainage. Keep outlets open so rainwater does not stand around young plants.",
+    "planting_material": "Use seed of a locally recommended variety whose maturity fits the season and the following crop.",
+    "sowing_period": "In subtropical Jammu, sowing can coincide with the first week of July when the monsoon is established. Hill dates vary by variety.",
+    "harvesting_period": "For an autumn grain harvest, look for mature pod colour across the field. Check seed moisture before cutting and threshing.",
+    "jk_region_notes": "Ask about the hill sowing window for your variety. The subtropical monsoon schedule may be too late at higher elevations.",
+    "pop_gap_notes": "Sow in rows to allow early weeding. Check emergence and control weeds before the canopy closes.",
+    "field_checks": "Check for feeding holes, caterpillars and damaged pods. Record affected patches and seek identification before intervening.",
+    "post_harvest": "Handle dry pods gently to limit shattering. Separate damaged seed and confirm moisture is suitable for storage.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Soybean growth stages",
+        "url": "https://extension.umn.edu/agriculture/crop-production/soybean/soybean-growth-stages"
+      }
+    ]
+  },
+  "squash": {
+    "crop": "Squash",
+    "climate": "This guide covers summer squash, including zucchini. Plants need warm soil and a frost-free growing period.",
+    "soil": "Choose a sunny, well-drained bed with organic matter and enough room for the variety to spread.",
+    "planting_material": "Choose a bush or trailing variety to fit the space. Use sound seed from a reliable supplier.",
+    "sowing_period": "Sow after local frost risk has passed and the seedbed has warmed. Cold soil can delay emergence.",
+    "harvesting_period": "Check plants often through the warm season. Cut young, tender fruit before skins harden and seeds expand.",
+    "jk_region_notes": "Use local soil warmth and last frost dates to time sowing in the hills. Winter storage squash has different harvest requirements.",
+    "pop_gap_notes": "Control weeds while plants are small. If using protective covers, make sure pollinators can reach open flowers.",
+    "field_checks": "Look for white powdery patches on leaves. Give plants room for airflow and keep foliage dry when watering.",
+    "post_harvest": "Avoid scratching the tender skin. Shade fruit after picking and arrange prompt sale or use.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Summer squash",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "strawberry": {
+    "crop": "Strawberry",
+    "climate": "Choose a sunny site with cool growing conditions. Check for spring frost exposure around flowering.",
+    "soil": "Prepare raised beds that drain readily. Work in suitable organic matter before planting runners.",
+    "planting_material": "Use healthy rooted runners of a variety suited to the site. Keep the plant crown level with the soil surface.",
+    "sowing_period": "SKUAST-Jammu lists August–September for hills and October–November for plains. Confirm the window for very cold sites.",
+    "harvesting_period": "In Jammu, picking can peak in March. Check berry colour and firmness often as the variety ripens.",
+    "jk_region_notes": "Hill and plains crops can ripen at different times. Plan picking labour and transport for your local season.",
+    "pop_gap_notes": "Keep crowns uncovered and control weeds early. Place clean mulch beneath fruit and protect open flowers from disturbance.",
+    "field_checks": "Watch for scorched leaf patches and mould on fruit. Remove spoiled berries and keep fruit clear of wet soil.",
+    "post_harvest": "Pick gently into shallow packs, move them to shade and cool promptly. Grade out damaged berries.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "tomato": {
+    "crop": "Tomato",
+    "climate": "Warm, frost-free weather. Extreme heat can reduce fruit set.",
+    "soil": "A fertile bed that drains freely after rain.",
+    "planting_material": "Choose sturdy, disease-free seedlings with three or four true leaves. Ask which varieties resist locally common diseases.",
+    "sowing_period": "In irrigated low hills, transplant after frost. In the temperate hills, raise seedlings in March–April for April–May planting.",
+    "harvesting_period": "Count from transplanting. Hisar Arun can start around 60–65 days and Kashi Vishesh around 70–75 days. Check your own variety and pick in stages.",
+    "jk_region_notes": "Rainfed Jammu sites may need to wait for dependable monsoon rain. Check the last frost date before moving plants outside.",
+    "pop_gap_notes": "Stake tall plants before fruit weighs down the stems. Weed shallowly around the roots.",
+    "field_checks": "Inspect lower leaves for brown rings typical of early blight. Have new or spreading spots checked before treatment.",
+    "post_harvest": "Sort bruised fruit from sound tomatoes and move picked fruit out of the sun.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "maize": {
+    "crop": "Maize",
+    "climate": "Warm growing conditions with enough moisture for germination.",
+    "soil": "Choose well-drained loam. Plan outlets for heavy monsoon rain before sowing.",
+    "planting_material": "Select a locally recommended hybrid or composite that can mature within your growing season.",
+    "sowing_period": "Early June is one irrigated plains window. In rainfed fields, use the start of reliable monsoon rain as the guide.",
+    "harvesting_period": "For the kharif crop, plan for an autumn harvest. Check for dry brown husks and hard kernels. Leaves alone can stay green.",
+    "jk_region_notes": "In higher fields, ask which early-maturing varieties fit the shorter season.",
+    "pop_gap_notes": "Plant in rows so you can hoe between them. Control weeds early, before the canopy closes.",
+    "field_checks": "Look inside the leaf funnel for feeding damage and inspect leaves for spreading blight lesions.",
+    "post_harvest": "Sort damaged cobs and check grain moisture before storage.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "Indian Economic Service · Kharif and rabi seasons",
+        "url": "https://ies.gov.in/arthapedia/concept/cropping-seasons-india-kharif-rabi"
+      }
+    ]
+  },
+  "potato": {
+    "crop": "Potato",
+    "climate": "Cool conditions during tuber formation. Warm nights can restrict tuber growth.",
+    "soil": "Prepare ridges in loose, well-drained soil to give growing tubers room. Avoid saline or alkaline ground.",
+    "planting_material": "Use certified seed tubers from a reliable supplier. Discard rotting or damaged seed.",
+    "sowing_period": "In subtropical Jammu, autumn planting is typically September–October. Higher intermediate areas may plant in April–May.",
+    "harvesting_period": "The subtropical autumn crop is typically lifted in January–February. Higher intermediate plantings may mature in September–October.",
+    "jk_region_notes": "The autumn and spring crops have different calendars. Check your elevation zone before ordering seed.",
+    "pop_gap_notes": "Build up ridges as the crop grows to keep developing tubers covered. Rotate away from tomatoes and other related crops.",
+    "field_checks": "Check lower leaves for ringed spots and report rapidly spreading dark patches for a blight assessment.",
+    "post_harvest": "Lift carefully to avoid cuts. Keep sound tubers cool, dark and ventilated.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Potatoes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "apple": {
+    "crop": "Apple",
+    "climate": "A temperate site with enough winter chill for the chosen variety.",
+    "soil": "Deep, slightly acidic loam with good drainage. Avoid locations where rain collects.",
+    "planting_material": "Choose grafted trees on a rootstock suited to your spacing. Plan compatible varieties that flower together for pollination.",
+    "sowing_period": "Plant dormant trees when soil is workable. Confirm the local winter or early spring window with the nursery.",
+    "harvesting_period": "September–October is the peak season in Jammu and Kashmir. Check the variety’s picking window and compare colour, firmness and seed colour on several fruits.",
+    "jk_region_notes": "Winter chill and bloom timing change with elevation. Confirm both the variety and its pollination partner for your site.",
+    "pop_gap_notes": "Keep weeds down around new trees. Train branches for light and air movement and discuss thinning crowded fruit clusters.",
+    "field_checks": "Scout leaves and fruit for scab-like patches. Keep a record of affected trees for an orchard adviser.",
+    "post_harvest": "Handle gently, separate damaged fruit and arrange cool storage for varieties that keep well.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Apples",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-apples"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      },
+      {
+        "title": "APEDA · Apple harvest seasons",
+        "url": "https://farmerconnect.apeda.gov.in/Home/Seasonfavorites?CropID=11"
+      }
+    ]
+  },
+  "grape": {
+    "crop": "Grape",
+    "climate": "A sunny site with good airflow. Persistent humidity and rain can complicate ripening.",
+    "soil": "Choose a soil that holds moisture between irrigations but drains after rain.",
+    "planting_material": "Source healthy rooted vines of a locally suitable variety. Select a training system before ordering plants.",
+    "sowing_period": "The Jammu guide lists January–February for rooted cuttings. Confirm that winter conditions suit planting at your site.",
+    "harvesting_period": "Early varieties in northern India can start ripening in late May. Check local timing and taste berries at the lower end of several bunches. Pick fully ripe bunches in cool hours.",
+    "jk_region_notes": "Check how local rain overlaps ripening. A sheltered, humid pocket needs particular attention to canopy ventilation.",
+    "pop_gap_notes": "Keep the vine row clear of weeds. Support vines on a trellis and plan dormant pruning around how your variety bears fruit.",
+    "field_checks": "Check both sides of leaves for mildew and look for rotting berries after rain. Keep trained shoots spaced so the canopy can dry.",
+    "post_harvest": "Remove damaged berries and keep bunches cool. Grapes gain little sweetness after picking.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Grapes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-grapes-in-the-home-garden"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      },
+      {
+        "title": "National Horticulture Board · Grapes",
+        "url": "https://nhb.gov.in/Horticulture%20Crops/Grape/Grape1.htm"
+      }
+    ]
+  },
+  "peach": {
+    "crop": "Peach",
+    "climate": "Match the variety’s winter chill needs to the site. Spring frost can harm flowers.",
+    "soil": "Deep loam or sandy loam with reliable drainage.",
+    "planting_material": "Use healthy budded or grafted trees. Ask the nursery about local frost risk and rootstock choice.",
+    "sowing_period": "Plan for dormant planting when the soil is workable. Confirm the planting window locally.",
+    "harvesting_period": "In subtropical plains, peak picking may run from late April to mid-June. Check maturity and distance to market.",
+    "jk_region_notes": "Low-chill cultivars may suit warmer plains. Hill orchards have different bloom and harvest dates.",
+    "pop_gap_notes": "Keep grass away from young trees. Train a strong framework and remove crossing shoots during scheduled pruning.",
+    "field_checks": "Check expanding leaves for signs of peach leaf curl and aphids. Ask for identification before acting.",
+    "post_harvest": "Sort by ripeness, handle without squeezing and cool promptly to limit bruising and losses.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "cherry": {
+    "crop": "Cherry",
+    "climate": "Choose a sunny, cool site with winter chill suited to the cultivar. Check spring frost exposure.",
+    "soil": "Use a well-drained site where water does not collect around tree roots.",
+    "planting_material": "Use nursery trees with a known variety and rootstock. Many sweet cherries need another compatible variety flowering at the same time.",
+    "sowing_period": "January–March is a planning window for dormant nursery trees. Wait until the soil can be worked.",
+    "harvesting_period": "May–June is a typical Jammu and Kashmir harvest window. Check variety-specific colour and flavour.",
+    "jk_region_notes": "Orchards at different elevations can bloom at different times. Check the overlap between pollination partners.",
+    "pop_gap_notes": "Control weeds near young trees by hand. Train trees with well-spaced main branches.",
+    "field_checks": "Look for cracked fruit and signs of brown rot. Separate damaged fruit and remove spoiled fruit from beneath trees.",
+    "post_harvest": "Move picked fruit into shade and arrange prompt cooling and transport.",
+    "sources": [
+      {
+        "title": "National Horticulture Board · Cherry",
+        "url": "https://www.nhb.gov.in/NHBDPR/Cherry_DPR.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      },
+      {
+        "title": "FAO · Handling fresh produce",
+        "url": "https://www.fao.org/4/ae075e/ae075e06.htm"
+      }
+    ]
+  },
+  "rice": {
+    "crop": "Rice",
+    "climate": "Plan this warm-season crop around rainfall and dependable irrigation.",
+    "soil": "For transplanted lowland rice, choose fields that can be levelled and hold shallow water.",
+    "planting_material": "Choose a variety whose time to maturity fits your water supply and the following crop.",
+    "sowing_period": "Many irrigated Jammu nursery schedules start in May. Rainfed direct seeding depends on the monsoon.",
+    "harvesting_period": "For autumn harvest, check several panicles. When about four out of five grains have turned golden, assess readiness for cutting.",
+    "jk_region_notes": "Confirm the nursery window separately for your variety and altitude. A delayed monsoon can change transplanting plans.",
+    "pop_gap_notes": "Repair bunds and level the field before transplanting. Plan weed control for your planting method.",
+    "field_checks": "Watch for leaf spots that could indicate blast and check for damaged tillers. Ask an extension officer to confirm the cause.",
+    "post_harvest": "Thresh promptly and dry grain before storage. Check moisture before bagging.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "Indian Economic Service · Kharif and rabi seasons",
+        "url": "https://ies.gov.in/arthapedia/concept/cropping-seasons-india-kharif-rabi"
+      }
+    ]
+  },
+  "wheat": {
+    "crop": "Wheat",
+    "climate": "Cool-season grain. Choose maturity length with late-season heat in mind.",
+    "soil": "Prepare a firm, crumbly seedbed with enough moisture for emergence.",
+    "planting_material": "Choose locally recommended seed for your planting date, irrigation supply and rust risk.",
+    "sowing_period": "November is a common timely sowing window in parts of Jammu. Confirm the date for your zone and variety.",
+    "harvesting_period": "Plan for spring harvest. Check for mature grain and cut before overripe heads start shedding kernels.",
+    "jk_region_notes": "When rice harvest delays sowing, ask about a late-sown wheat variety suited to your field.",
+    "pop_gap_notes": "Calibrate a seed drill for even placement. Check emergence across the field and identify weeds early.",
+    "field_checks": "Look for streaks of yellow or brown rust pustules. Record where they appeared and seek local confirmation.",
+    "post_harvest": "Arrange threshing before the crop becomes overripe. Check grain dryness before storage.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Rabi crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218114POP%20Rabi%20POP%202020%20SKUAST-Jammu.pdf.pdf"
+      },
+      {
+        "title": "Indian Economic Service · Kharif and rabi seasons",
+        "url": "https://ies.gov.in/arthapedia/concept/cropping-seasons-india-kharif-rabi"
+      }
+    ]
+  }
+}

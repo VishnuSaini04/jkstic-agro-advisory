@@ -1,0 +1,988 @@
+{
+  "Apple___Apple_scab": {
+    "common_name": "Apple Scab",
+    "cause": "Fungal pathogen Venturia inaequalis \u2014 overwinters in fallen infected leaves and releases spores in spring",
+    "severity": "medium",
+    "symptoms": "Olive-green to dark brown velvety scab lesions on upper leaf surface; lesions turn grey-black and corky with age; infected fruit develops raised scab spots that crack",
+    "organic_treatment": [
+      "Collect and destroy ALL fallen leaves in autumn \u2014 do not compost them; this removes 90% of next season's infection source",
+      "Apply sulfur-based fungicide (wettable sulfur 80WP at 3g per litre) starting at green tip bud stage, repeat every 7-10 days through petal fall",
+      "Spray neem oil (5ml per litre + 2ml dish soap per litre) every 7 days as a supplementary protective treatment",
+      "Prune for open canopy \u2014 good air circulation significantly reduces humidity that the fungus needs to germinate"
+    ],
+    "chemical_treatment": [
+      "Mancozeb 75WP (contact fungicide) \u2014 2.5g per litre of water; apply preventively every 10 days from green tip; DO NOT apply within 21 days of harvest",
+      "Captan 50WP (contact fungicide) \u2014 2g per litre; apply every 7-10 days; DO NOT mix with oil sprays or lime sulfur; pre-harvest interval 3 days",
+      "Myclobutanil (systemic, Rally 40WP) \u2014 0.4g per litre; curative action within 96 hours of infection; rotate with contact fungicides to prevent resistance; max 4 applications per season",
+      "Difenoconazole (Score 250EC) \u2014 0.5ml per litre; apply at first sign of symptoms; systemic action; pre-harvest interval 14 days"
+    ],
+    "prevention": [
+      "Plant scab-resistant apple varieties (Enterprise, Liberty, Redfree, GoldRush) wherever possible \u2014 this eliminates the disease entirely",
+      "Apply dormant copper spray (copper oxychloride 50WP at 5g per litre) before bud break each spring to reduce overwintering spore load",
+      "Avoid overhead irrigation \u2014 water at the base only; leaf wetness for 9+ hours at 16\u00b0C is sufficient for infection",
+      "Thin fruit clusters to improve airflow inside the canopy"
+    ],
+    "recovery_time": "New infections stop within 2 weeks of consistent fungicide program; existing lesions do not disappear but spread is halted",
+    "spread_risk": "Very high during wet spring periods \u2014 a single wet 9-hour period at 16\u00b0C can cause a major infection event; act before rain"
+  },
+  "Apple___Black_rot": {
+    "common_name": "Apple Black Rot",
+    "cause": "Fungal pathogen Botryosphaeria obtusa \u2014 survives in mummified fruit, dead wood, and bark cankers on the tree",
+    "severity": "high",
+    "symptoms": "Circular brown lesions with purple borders on leaves (frog-eye leaf spot); black rotted fruit that shrivels into mummies; orange-brown elliptical cankers on branches",
+    "organic_treatment": [
+      "Immediately remove and destroy ALL mummified fruit on the tree and on the ground \u2014 do not compost; this is the single most important step",
+      "Prune all cankered and dead wood, cutting 15cm below any visible discolouration; sterilise pruning tools with 70% alcohol between cuts",
+      "Apply copper hydroxide (copper-based Bordeaux mixture at 10g copper sulfate + 10g lime per litre) immediately after pruning and every 14 days",
+      "Remove all fire-blight infected wood which serves as a secondary entry point for black rot"
+    ],
+    "chemical_treatment": [
+      "Captan 50WP \u2014 2g per litre; begin at pink bud stage and continue every 10 days through harvest season; DO NOT apply within 3 days of harvest",
+      "Thiram 75WP (thiram-based fungicide) \u2014 2.5g per litre; protective contact action; apply every 7-10 days; pre-harvest interval 7 days; do not use on young trees",
+      "Thiophanate-methyl (Topsin-M 70WP) \u2014 1g per litre; systemic curative action; limit to 2 applications per season to prevent resistance; pre-harvest interval 3 days",
+      "Boscalid + pyraclostrobin (Pristine) \u2014 1.4g per litre; excellent activity against black rot; max 2 consecutive applications before rotating chemistry"
+    ],
+    "prevention": [
+      "Never leave mummified fruit on the tree or ground over winter \u2014 this single practice reduces disease pressure by over 70%",
+      "Maintain tree vigor with balanced fertilisation \u2014 over-fertilised trees with excessive nitrogen are more susceptible",
+      "Apply lime sulfur dormant spray (1:10 dilution) before bud break to kill overwintering spores on bark",
+      "Inspect trees monthly and remove any newly forming cankers immediately before they enlarge"
+    ],
+    "recovery_time": "3-4 weeks to halt spread with consistent program; cankers on wood are permanent but can be pruned out",
+    "spread_risk": "High \u2014 spreads via rain splash and wind; infected mummies can release spores for multiple seasons"
+  },
+  "Apple___Cedar_apple_rust": {
+    "common_name": "Cedar Apple Rust",
+    "cause": "Fungal pathogen Gymnosporangium juniperi-virginianae \u2014 requires two alternate hosts to complete its lifecycle: apple/crabapple AND eastern red cedar or juniper",
+    "severity": "medium",
+    "symptoms": "Bright yellow-orange spots 3-10mm diameter on upper leaf surfaces in spring; tube-like orange spore-producing structures (aecia) on lower leaf surface in early summer; fruit may develop distorted lesions near the calyx end",
+    "organic_treatment": [
+      "Remove all cedar apple rust galls from nearby eastern red cedar trees in late winter before orange gelatinous masses appear \u2014 galls look like brown golf balls on juniper branches",
+      "Apply sulfur-based fungicide (wettable sulfur 80WP at 3g per litre) beginning at tight cluster bud stage through 3 weeks after petal fall \u2014 this is the critical infection window",
+      "Spray neem oil (5ml per litre) every 7-10 days as a supplemental protectant during the infection period"
+    ],
+    "chemical_treatment": [
+      "Myclobutanil (Rally 40WP) \u2014 0.4g per litre; most effective systemic option for rust; apply at pink bud, full pink, petal fall, and 10 days after petal fall; max 4 applications",
+      "Propiconazole (Tilt 250EC) \u2014 0.5ml per litre; highly effective DMI fungicide; apply at first sign of gall activation on cedar in spring; pre-harvest interval 14 days",
+      "Mancozeb 75WP \u2014 2.5g per litre; protectant only, no curative action; apply from green tip through 3 weeks post-petal fall every 7-10 days",
+      "Trifloxystrobin + triadimefon (Stratego) \u2014 1ml per litre; broad spectrum systemic; rotate with myclobutanil to prevent resistance"
+    ],
+    "prevention": [
+      "Plant rust-resistant apple varieties (Liberty, Enterprise, Redfree, Gold Rush) \u2014 completely eliminates risk",
+      "Remove eastern red cedar and ornamental juniper plants within 500m of the orchard if at all feasible \u2014 this breaks the disease cycle permanently",
+      "Begin fungicide program at tight cluster bud stage every year in spring regardless of visible symptoms \u2014 by the time symptoms appear, infection is complete",
+      "Monitor nearby cedar trees in February-March for orange galls and apply protective sprays to apple trees before galls activate"
+    ],
+    "recovery_time": "Existing leaf spots are permanent but cause minimal yield loss if caught early; next season protection begins with dormant program",
+    "spread_risk": "Moderate \u2014 spores only spread from cedar to apple during a narrow 3-week window in spring; once that window closes risk is gone until next year"
+  },
+  "Apple___healthy": {
+    "common_name": "Healthy Apple Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy with normal green colour and no lesions, spots, or deformations",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Inspect every tree every 2 weeks throughout the growing season \u2014 early detection is the most cost-effective disease management tool",
+      "Apply copper oxychloride dormant spray (5g per litre) before bud break each spring as a general preventive measure",
+      "Maintain balanced soil nutrition \u2014 test soil every 3 years; potassium and calcium deficiency increases disease susceptibility",
+      "Keep orchard floor clear of fallen leaves and fruit debris"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Blueberry___healthy": {
+    "common_name": "Healthy Blueberry Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Maintain soil pH between 4.5 and 5.5 \u2014 blueberries outside this range show nutrient deficiencies that mimic disease symptoms and increase true disease susceptibility",
+      "Apply 5-7cm of pine bark or sawdust mulch around plants to retain moisture and suppress weeds without raising soil pH",
+      "Inspect plants monthly for mummy berry (Monilinia vaccinii-corymbosi) and mildew \u2014 these are the most common blueberry diseases",
+      "Prune out any dead or crossing canes each winter to maintain airflow"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "common_name": "Cherry Powdery Mildew",
+    "cause": "Fungal pathogen Podosphaera clandestina \u2014 unlike most fungi, powdery mildew thrives in warm dry conditions with high humidity but does NOT require wet leaf surfaces",
+    "severity": "medium",
+    "symptoms": "White powdery fungal growth on young leaves, shoots, and fruit; affected leaves curl upward or are distorted; young fruit may develop russeting or cracking; severely infected shoots may fail to harden off in autumn",
+    "organic_treatment": [
+      "Apply potassium bicarbonate (10g per litre of water) spray \u2014 changes leaf surface pH, directly killing mildew spores; apply every 7 days; safe up to harvest day",
+      "Spray wettable sulfur (3g per litre) every 7-10 days from bud swell until 2 weeks before harvest; DO NOT apply when temperatures exceed 32\u00b0C or within 2 weeks of oil sprays \u2014 sulfur phytotoxicity risk",
+      "Neem oil (5ml per litre + 2ml insecticidal soap per litre) applied every 7 days provides moderate suppression",
+      "Remove and destroy all infected shoot tips and leaves \u2014 powdery mildew overwinters in dormant buds"
+    ],
+    "chemical_treatment": [
+      "Myclobutanil (Rally 40WP) \u2014 0.4g per litre; highly effective systemic; apply at first sign or preventively at bud swell; max 4 applications per season to prevent resistance; pre-harvest interval 7 days",
+      "Trifloxystrobin (Flint 50WG) \u2014 0.2g per litre; protectant and curative activity; excellent rainfastness; max 2 consecutive applications before rotating chemistry; pre-harvest interval 7 days",
+      "Tebuconazole (Folicur 250EW) \u2014 1ml per litre; systemic DMI fungicide; curative action up to 5 days after infection; pre-harvest interval 14 days",
+      "Sulfur 80WP \u2014 3g per litre; low-cost, effective protectant; do not use within 2 weeks of oil sprays; not for use above 32\u00b0C"
+    ],
+    "prevention": [
+      "Prune trees annually to open canopy \u2014 powdery mildew thrives in shaded humid microclimates within dense canopies",
+      "Avoid excessive nitrogen fertilisation which promotes soft succulent new growth that is highly susceptible to powdery mildew",
+      "Begin preventive sprays at the earliest sign of bud swell \u2014 waiting until symptoms appear means the fungus is already established"
+    ],
+    "recovery_time": "2-3 weeks of consistent treatment halts spread; existing powdery coating can be washed off but leaf distortion is permanent",
+    "spread_risk": "High in warm dry summers with cool nights \u2014 spread rapidly by wind-dispersed spores"
+  },
+  "Cherry_(including_sour)___healthy": {
+    "common_name": "Healthy Cherry Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Apply preventive copper spray (copper oxychloride 50WP at 5g per litre) at bud swell and after harvest each season \u2014 cherry bacterial canker is very common and copper is the primary preventive",
+      "Prune in dry weather only \u2014 cherry trees are highly susceptible to bacterial canker (Pseudomonas) entering through pruning wounds in wet conditions",
+      "Inspect for brown rot (Monilinia laxa) at petal fall \u2014 primary infection period; apply sulfur preventively if wet weather is forecast at flowering"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "common_name": "Corn Gray Leaf Spot (Cercospora Leaf Spot)",
+    "cause": "Fungal pathogen Cercospora zeae-maydis \u2014 survives in infected corn residue on the soil surface; spores spread by wind and rain; favoured by warm humid conditions with high overnight dew",
+    "severity": "high",
+    "symptoms": "Rectangular tan to grey lesions with parallel sides running between leaf veins; lesions 1-6cm long; multiple lesions coalesce causing entire leaf death; lower leaves infected first, progressing upward; under humid conditions grey sporulation visible on lesion surface",
+    "organic_treatment": [
+      "Rotate corn with non-host crops (soybean, wheat, sunflower) for minimum 1 year \u2014 infected residue loses viability over one season; this is the most cost-effective management practice",
+      "Till infected crop residue into soil after harvest to accelerate decomposition and reduce surface spore load for next season",
+      "Plant resistant or tolerant hybrid varieties \u2014 consult your seed supplier for GLS resistance ratings for your region; this is the most economical long-term solution"
+    ],
+    "chemical_treatment": [
+      "Pyraclostrobin (Headline 250EC) \u2014 1ml per litre; apply at VT (tasseling) to R1 (silking) growth stage when disease is first detected in lower canopy; provides 14-21 days protection; pre-harvest interval 7 days",
+      "Azoxystrobin + propiconazole (Quilt Xcel) \u2014 1.5ml per litre; broad-spectrum strobilurin + DMI combination; highly effective if applied before disease reaches ear-leaf level; pre-harvest interval 30 days for grain",
+      "Trifloxystrobin + prothioconazole (Stratego YLD) \u2014 1ml per litre; excellent systemic activity; apply at first detection; do not apply after R2 (blister) growth stage",
+      "Propiconazole 25EC (Tilt) \u2014 1ml per litre; systemic DMI fungicide; economical option; apply at tasseling; pre-harvest interval 30 days"
+    ],
+    "prevention": [
+      "Select corn hybrids with published GLS resistance ratings \u2014 differences between susceptible and resistant hybrids can be dramatic in high-pressure years",
+      "Avoid continuous corn planting in the same field \u2014 minimum 1-year rotation with a non-grass crop breaks the disease cycle",
+      "Reduce plant density if field has history of GLS \u2014 overcrowding increases canopy humidity",
+      "Scout fields weekly from V6 (6-leaf) stage onward; fungicide applications are only economical if disease is present below the ear leaf before tasseling"
+    ],
+    "recovery_time": "Fungicide application at tasseling typically prevents economic yield loss even when disease is present; infected leaves do not recover",
+    "spread_risk": "High in continuous corn production systems with warm humid summer nights \u2014 entire field can progress from trace levels to severe in 2-3 weeks under ideal conditions"
+  },
+  "Corn_(maize)___Common_rust_": {
+    "common_name": "Corn Common Rust",
+    "cause": "Fungal pathogen Puccinia sorghi \u2014 spores blow in annually from southern overwintering regions; does NOT overwinter in cold-winter climates; favoured by cool nights (16-23\u00b0C) and high humidity",
+    "severity": "medium",
+    "symptoms": "Small circular to elongated brick-red to dark brown raised pustules (uredia) scattered across both leaf surfaces; pustules break open releasing powdery reddish-brown spores; late in season pustules turn black (telia stage); severely infected leaves turn yellow and die prematurely",
+    "organic_treatment": [
+      "Plant resistant hybrids rated for common rust resistance \u2014 most modern commercial hybrids have adequate resistance; consult seed supplier for resistance ratings",
+      "Common rust rarely causes significant yield loss in resistant hybrids even without fungicide treatment \u2014 assess disease severity and hybrid susceptibility before deciding to spray",
+      "Crop rotation and residue management have limited effect as the pathogen blows in each season from distant sources"
+    ],
+    "chemical_treatment": [
+      "Azoxystrobin (Quadris 250SC) \u2014 1ml per litre; preventive and curative strobilurin; apply at first pustule appearance if susceptible hybrid; pre-harvest interval 7 days for fodder",
+      "Propiconazole 25EC (Tilt) \u2014 1ml per litre; systemic DMI; curative activity against established rust; most economical option; apply before disease reaches ear leaf; pre-harvest interval 30 days",
+      "Pyraclostrobin + metconazole (Headline AMP) \u2014 1.5ml per litre; premium option for high-value seed corn or when yield potential justifies cost; apply at VT/R1",
+      "Mancozeb 75WP \u2014 2.5g per litre; contact protectant only; does not cure existing infections; useful only as early-season preventive in extremely susceptible hybrids"
+    ],
+    "prevention": [
+      "Select hybrids with Rp gene resistance to common rust \u2014 these hybrids show hypersensitive resistance and will not develop significant rust even under high spore pressure",
+      "Fungicide application is rarely economically justified in commercial field corn using resistant hybrids \u2014 evaluate the hybrid resistance rating before investing in fungicide",
+      "Scout from V6 onward; economic threshold is generally considered when more than 50% of plants show pustules before tasseling in a susceptible hybrid"
+    ],
+    "recovery_time": "Fungicide application halts new pustule formation within 5-7 days; existing pustules remain but do not increase",
+    "spread_risk": "Moderate to high in cool humid summers in susceptible hybrids; resistant hybrids show minimal spread regardless of spore pressure"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "common_name": "Northern Corn Leaf Blight (NCLB)",
+    "cause": "Fungal pathogen Exserohilum turcicum (formerly Helminthosporium turcicum) \u2014 overwinters in infected corn residue; spores spread by wind; favoured by moderate temperatures (18-27\u00b0C) with 6+ hours of leaf wetness",
+    "severity": "high",
+    "symptoms": "Long elliptical cigar-shaped lesions 2.5-15cm long with tan centres and wavy dark brown margins; distinct from grey leaf spot by the elongated oval shape (not rectangular); lesions begin on lower leaves and progress upward; green-grey sporulation visible in humid conditions; severe infection before silking causes significant yield loss",
+    "organic_treatment": [
+      "Rotate to non-host crops (soybean, small grains, sunflower) for one season \u2014 infected residue is the primary inoculum source and decomposes significantly after one year",
+      "Till infected residue into soil after harvest \u2014 reduces surface spore load for the following season",
+      "Plant resistant hybrids with Ht1, Ht2, HtN, or quantitative resistance genes \u2014 consult seed supplier for NCLB resistance ratings specific to your region"
+    ],
+    "chemical_treatment": [
+      "Pyraclostrobin (Headline 250EC) \u2014 1ml per litre; apply at VT/R1 stage when disease is detected in lower canopy; most effective when applied before disease reaches the ear leaf; pre-harvest interval 7 days",
+      "Azoxystrobin + propiconazole (Quilt Xcel) \u2014 1.5ml per litre; standard recommendation for NCLB in susceptible hybrids; apply at tasseling; pre-harvest interval 30 days for grain",
+      "Picoxystrobin + cyproconazole (Alto Elite) \u2014 1ml per litre; strong curative and protectant activity; effective against multiple foliar diseases in one application",
+      "Propiconazole 25EC \u2014 1ml per litre; economical systemic option; most effective when applied at first detection before ear-leaf infection; pre-harvest interval 30 days"
+    ],
+    "prevention": [
+      "Hybrid selection is the most important management decision \u2014 highly resistant hybrids show minimal NCLB even in high-pressure years without fungicide",
+      "Avoid continuous corn in fields with history of NCLB \u2014 rotation reduces inoculum by 60-80%",
+      "Scout from V8 stage onward; fungicide is economically justified when disease is present on the third leaf below the ear or higher before tasseling in a susceptible hybrid",
+      "Narrower row spacing increases canopy density and humidity \u2014 consider wider rows in high-NCLB risk fields"
+    ],
+    "recovery_time": "Fungicide application at tasseling prevents yield loss even in moderately infected fields; infected leaf tissue does not recover",
+    "spread_risk": "High in continuous corn with susceptible hybrids during cool wet summers \u2014 disease can progress from lower to upper canopy in 10-14 days under ideal conditions"
+  },
+  "Corn_(maize)___healthy": {
+    "common_name": "Healthy Corn Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy with normal green colour",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Scout fields weekly from V6 stage through silking \u2014 this is the critical window when foliar diseases develop and fungicide decisions must be made",
+      "Keep field notes on disease history \u2014 fields with prior NCLB or grey leaf spot history warrant earlier and closer scouting",
+      "Maintain balanced soil fertility \u2014 especially adequate potassium which improves overall stress tolerance and disease resistance"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Grape___Black_rot": {
+    "common_name": "Grape Black Rot",
+    "cause": "Fungal pathogen Guignardia bidwellii \u2014 overwinters in mummified berries and infected canes; spores released by rain in spring; all green tissue is susceptible from budbreak through veraison",
+    "severity": "high",
+    "symptoms": "Small tan circular leaf lesions with dark brown borders and black dot-like pycnidia in the centre; infected berries turn brown then shrivel into hard black mummies that remain attached to the cluster; mummified berries are the definitive sign",
+    "organic_treatment": [
+      "Remove ALL mummified berries from vines and from the ground before budbreak \u2014 this is mandatory as mummies are the primary inoculum source and a single mummy can infect an entire cluster",
+      "Apply copper-based fungicide (Bordeaux mixture \u2014 10g copper sulfate + 10g lime per litre) at budbreak, 2-3 leaf stage, pre-bloom, full bloom, and post-set stages",
+      "Remove and burn all infected canes during dormant pruning \u2014 cut back to healthy wood",
+      "Improve air circulation through leaf removal in the fruit zone after berry set"
+    ],
+    "chemical_treatment": [
+      "Mancozeb 75WP \u2014 2.5g per litre; primary contact fungicide for black rot; begin at early shoot growth (5-10cm) and apply every 7-10 days through veraison; DO NOT apply after veraison; pre-harvest interval 66 days",
+      "Myclobutanil (Rally 40WP) \u2014 0.4g per litre; systemic DMI with curative action; most critical to apply at pre-bloom through 3 weeks post-bloom (highest susceptibility window); pre-harvest interval 14 days",
+      "Azoxystrobin (Abound 250SC) \u2014 1ml per litre; strobilurin with protectant and curative activity; excellent systemic redistribution; limit to 2 applications per season before rotating; pre-harvest interval 14 days",
+      "Trifloxystrobin + tebuconazole (Nativo 75WG) \u2014 0.3g per litre; highly effective premium option; do not exceed 3 applications per season to prevent resistance"
+    ],
+    "prevention": [
+      "Mummy removal before budbreak is the single highest-impact practice \u2014 eliminating this inoculum source reduces disease pressure by 80% or more",
+      "Maintain spray program from budbreak through veraison without gaps \u2014 even a single missed spray during wet weather in the pre-bloom to 4-week post-bloom period can cause total cluster loss",
+      "Train vines for good air circulation \u2014 open canopy training systems (VSP, Scott Henry) reduce infection periods",
+      "Do not overhead irrigate \u2014 drip irrigation eliminates leaf wetness from irrigation events"
+    ],
+    "recovery_time": "Infected berries cannot be saved \u2014 once infected a berry will mummify; focus on protecting remaining healthy clusters",
+    "spread_risk": "Extremely high during wet springs \u2014 infection periods of just 6 hours at 20\u00b0C with rainfall are sufficient for mass infection of entire vineyard"
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "common_name": "Esca (Black Measles / Grapevine Trunk Disease)",
+    "cause": "Complex of fungal wood pathogens including Phaeomoniella chlamydospora, Phaeoacremonium minimum, and Fomitiporia mediterranea \u2014 enter through pruning wounds; disease develops over many years in the woody tissue",
+    "severity": "high",
+    "symptoms": "Interveinal chlorosis and necrosis giving leaves a striped tiger-stripe pattern; affected areas dry and turn reddish-brown; berries develop dark spots (black measles); acute form causes sudden vine collapse and death of an entire shoot or vine (apoplexy) in hot weather; internal wood shows dark brown or black streaking when cut",
+    "organic_treatment": [
+      "There is NO curative treatment for established esca \u2014 management focuses entirely on prevention of new infections and slowing progression in infected vines",
+      "Remove and destroy all infected pruning wood immediately \u2014 never leave infected brush in the vineyard",
+      "For mildly symptomatic vines: remove and burn affected canes during dormant pruning, cutting back well into healthy white wood",
+      "Severely infected vines showing apoplexy should be removed and replaced \u2014 they will continue to decline"
+    ],
+    "chemical_treatment": [
+      "Sodium arsenite \u2014 formerly the standard treatment and highly effective but now BANNED in most countries due to toxicity and soil contamination; do not use",
+      "Flusilazole (Punch 40EC) trunk injection \u2014 1ml per vine diluted in 10ml water; injection into vine trunk provides partial systemic activity; NOT widely registered and results are inconsistent; consult local agricultural authority before use",
+      "Trichoderma-based biological wound sealants (Trichodex, Vintec) applied immediately to all pruning cuts \u2014 preventive only; reduces new infections; apply within 30 minutes of pruning",
+      "Copper-based pruning wound paste applied immediately after cutting \u2014 provides physical and antimicrobial barrier"
+    ],
+    "prevention": [
+      "Protect ALL pruning wounds immediately \u2014 this is the ONLY truly effective management tool; apply Trichoderma biofungicide or copper paste to every cut within 24 hours of pruning",
+      "Prune in dry weather only and during dormancy when vines are least susceptible to new infections",
+      "Use clean sharp tools and sterilise between vines with 70% alcohol \u2014 tools can carry spores from infected to healthy vines",
+      "Double pruning technique: make a rough cut early in winter leaving a long spur, then make the final cut close to the cordon in late winter \u2014 this allows the initial wound to dry and reduces spore germination on the final cut surface",
+      "Purchase certified disease-free planting material from reputable nurseries"
+    ],
+    "recovery_time": "No recovery for established infections \u2014 a vine with esca will show symptoms intermittently for the remainder of its life and gradually decline over 5-15 years",
+    "spread_risk": "Moderate \u2014 spreads slowly through soil contact with infected wood fragments and through pruning wound infection; not spread by rain splash like foliar diseases"
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "common_name": "Grape Leaf Blight (Isariopsis Leaf Spot)",
+    "cause": "Fungal pathogen Pseudocercospora vitis (formerly Isariopsis clavispora) \u2014 favoured by warm humid conditions late in the growing season; more common in tropical and subtropical growing regions",
+    "severity": "medium",
+    "symptoms": "Irregular dark brown to black angular lesions on upper leaf surface; lesions have yellow margins; dark olive-grey sporulation on lower leaf surface under humid conditions; severe infection causes defoliation; defoliation weakens vines and reduces carbohydrate storage for the following season",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) every 14 days from mid-season when disease typically begins to appear",
+      "Remove and destroy heavily infected leaves \u2014 reduces spore load and improves spray coverage",
+      "Improve canopy ventilation through shoot positioning and leaf removal to reduce humidity within the canopy"
+    ],
+    "chemical_treatment": [
+      "Mancozeb 75WP \u2014 2.5g per litre; effective contact fungicide; apply every 10-14 days from mid-season; pre-harvest interval 66 days",
+      "Copper oxychloride 50WP \u2014 3g per litre; effective and low cost; apply every 14 days; avoid applying in hot weather above 30\u00b0C to reduce phytotoxicity risk",
+      "Azoxystrobin (Abound 250SC) \u2014 1ml per litre; systemic strobilurin with curative activity; effective against late-season diseases; pre-harvest interval 14 days",
+      "Tebuconazole 25EC \u2014 1ml per litre; systemic DMI; curative activity; apply at first symptom appearance; pre-harvest interval 14 days"
+    ],
+    "prevention": [
+      "Maintain the primary spray program through to harvest \u2014 leaf blight becomes problematic when sprays are stopped too early after veraison",
+      "Train vines to improve air movement through the canopy \u2014 vertical shoot positioning (VSP) reduces humidity compared to unmanaged sprawling growth",
+      "Maintain vine vigor \u2014 overly vigorous vines with dense canopies are far more susceptible"
+    ],
+    "recovery_time": "2-3 weeks of fungicide program stabilises the disease; existing lesions do not recover but spread is halted",
+    "spread_risk": "Moderate \u2014 more common in humid climates; rarely causes severe economic damage in well-managed vineyards"
+  },
+  "Grape___healthy": {
+    "common_name": "Healthy Grape Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Maintain spray program from budbreak through veraison regardless of visible disease \u2014 black rot and powdery mildew are best managed preventively before symptoms appear",
+      "Apply Bordeaux mixture (copper + lime) at budbreak as a season-opening spray against multiple diseases",
+      "Inspect vines weekly from shoot emergence \u2014 early detection of powdery mildew, black rot, or downy mildew allows for lower-cost early intervention"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "common_name": "Citrus Greening (Huanglongbing / HLB)",
+    "cause": "Bacterial pathogen Candidatus Liberibacter asiaticus \u2014 transmitted by the Asian citrus psyllid insect (Diaphorina citri); once a tree is infected there is NO cure; the bacteria lives in the phloem of the plant",
+    "severity": "high",
+    "symptoms": "Asymmetric blotchy mottling of leaves (one half of leaf yellow, other half green \u2014 key distinguishing feature from nutritional deficiencies); small misshapen fruit with bitter taste; seeds abort and fruit is lopsided; affected fruit stays green at the stylar end (blossom end); overall tree decline over 3-8 years",
+    "organic_treatment": [
+      "There is ABSOLUTELY NO CURE for citrus greening \u2014 once a tree tests positive it will decline and die; there is no organic or chemical treatment that eliminates the bacteria from an infected tree",
+      "Remove and destroy infected trees immediately \u2014 this is the only practice that reduces spread to healthy trees; DO NOT delay removal of confirmed infected trees",
+      "Control Asian citrus psyllid using neem oil (5ml per litre) spray on new flush growth \u2014 psyllids only feed and transmit on new tender growth; time sprays to coincide with flush emergence every 4-6 weeks",
+      "Release natural psyllid predators (Tamarixia radiata parasitic wasp) where available through your agricultural extension service"
+    ],
+    "chemical_treatment": [
+      "Imidacloprid (Confidor 200SL) \u2014 1ml per litre as foliar spray on new flush, OR 5ml per litre as soil drench around tree base; systemic insecticide that kills feeding psyllids before they transmit the bacterium; pre-harvest interval 21 days for foliar; this does NOT treat greening \u2014 it controls the insect vector only",
+      "Thiamethoxam (Actara 25WG) \u2014 0.4g per litre foliar spray; systemic neonicotinoid for psyllid control; apply at each new flush emergence; DO NOT apply during flowering \u2014 bee toxicity risk; pre-harvest interval 14 days",
+      "Spirotetramat (Movento 240SC) \u2014 1ml per litre; controls psyllid nymphs on flush; slower acting but longer residual; safe to beneficial insects compared to neonicotinoids",
+      "Doxycycline antibiotic trunk injection \u2014 EXPERIMENTAL ONLY; under research in USA; not registered in most countries; shows temporary suppression of bacterial load but does not cure the tree; do not use without guidance from agricultural authority"
+    ],
+    "prevention": [
+      "NEVER move citrus plant material, budwood, or soil from areas known to have HLB \u2014 this is how the disease spreads between regions; this is the most important rule",
+      "Purchase nursery trees only from certified psyllid-free and HLB-free nurseries with official certification documentation",
+      "Install insect-proof mesh barriers (50 mesh or finer) around young nursery trees and newly planted trees until established",
+      "Monitor new flush growth every 2-3 weeks for psyllid adults and the characteristic waxy white tubular deposits left by nymphs; begin insecticide treatment at first detection",
+      "Report any suspected HLB symptoms to your local agricultural authority immediately \u2014 early detection and mandatory tree removal programs are the only tools that slow regional spread"
+    ],
+    "recovery_time": "NO recovery possible \u2014 infected trees progressively decline; young trees die within 3-5 years; older trees may linger but produce worthless fruit",
+    "spread_risk": "Catastrophically high \u2014 HLB has destroyed entire citrus industries in Florida USA and multiple Asian countries; a single infected tree hosting psyllids can spread the disease to dozens of surrounding trees within one season"
+  },
+  "Peach___Bacterial_spot": {
+    "common_name": "Peach Bacterial Spot",
+    "cause": "Bacterial pathogen Xanthomonas arboricola pv. pruni \u2014 overwinters in infected twigs and buds; spreads by rain and wind during cool wet spring weather; enters through leaf pores and wounds",
+    "severity": "high",
+    "symptoms": "Small water-soaked angular spots on leaves that turn purple-brown with yellow halos; spots fall out leaving a shot-hole appearance; infected fruit develops dark sunken lesions that crack and allow secondary rot organisms to enter; severe defoliation weakens trees and exposes fruit to sunscald",
+    "organic_treatment": [
+      "Apply copper hydroxide (copper-based fungicide/bactericide) \u2014 3g copper hydroxide 77WP per litre \u2014 at petal fall and every 10-14 days for 3-4 applications; copper is the primary management tool for bacterial spot; DO NOT apply copper during bloom as it damages flowers and reduces fruit set",
+      "Avoid overhead irrigation entirely \u2014 switch to drip irrigation; rain-splash is the primary spread mechanism and any additional leaf wetness accelerates disease",
+      "Remove and destroy heavily infected shoot tips and leaves during dormant pruning"
+    ],
+    "chemical_treatment": [
+      "Copper hydroxide 77WP \u2014 3g per litre; apply from petal fall through mid-summer every 10-14 days; use copper at the lowest effective rate to avoid phytotoxicity (leaf scorch) \u2014 excess copper on peach is toxic to the tree; test a small area first if uncertain; pre-harvest interval 1 day",
+      "Oxytetracycline (Mycoshield, FireLine 17WP) \u2014 2g per litre; antibiotic bactericide; most effective option when applied 1-2 days BEFORE expected infection periods (rain + warm weather); apply at petal fall, then every 5-7 days during wet weather; max 4 applications per season; pre-harvest interval 21 days",
+      "Copper + mancozeb tank mix \u2014 copper oxychloride 50WP at 2g per litre + mancozeb 75WP at 1.5g per litre; the combination provides both bacterial and fungal coverage; reduces total number of spray passes needed",
+      "Kasugamycin (Kasumin 2L) \u2014 3ml per litre; antibiotic with activity against Xanthomonas; apply during primary infection periods; pre-harvest interval 24 hours; resistance management: do not use more than 2 consecutive applications"
+    ],
+    "prevention": [
+      "Plant resistant or tolerant peach varieties \u2014 Redhaven, Reliance, and Contender show moderate tolerance; highly susceptible varieties like Elberta and O'Henry require intensive spray programs",
+      "Windbreaks significantly reduce bacterial spot incidence \u2014 the bacterium is spread by wind-driven rain; shelter from prevailing winds reduces infection dramatically",
+      "Avoid high-nitrogen fertilisation which promotes excessive soft new growth that is highly susceptible to infection",
+      "Begin copper spray program before buds show any green tissue in spring \u2014 dormant copper at full rate (5g per litre) reduces overwintering bacterial populations in buds and cankers"
+    ],
+    "recovery_time": "2-3 weeks of consistent copper program during dry weather stabilises the disease; defoliated leaves do not return but new healthy growth resumes",
+    "spread_risk": "High during cool wet springs \u2014 a single rainy week can cause severe defoliation across an entire orchard in susceptible varieties"
+  },
+  "Peach___healthy": {
+    "common_name": "Healthy Peach Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Apply copper-based dormant spray at full pink stage before bloom each spring \u2014 this is the primary preventive tool against bacterial spot and peach leaf curl",
+      "Apply sulfur-based fungicide at pink stage and petal fall to prevent peach leaf curl (Taphrina deformans) \u2014 once symptoms appear it is too late for that season",
+      "Scout weekly from petal fall through summer for bacterial spot shot-holes \u2014 intervene early with copper sprays when first symptoms are detected"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "common_name": "Pepper Bacterial Spot",
+    "cause": "Bacterial pathogen Xanthomonas euvesicatoria (and related Xanthomonas species) \u2014 seed-borne and soil-borne; spreads by rain splash, irrigation water, insects, and contaminated tools; favoured by warm wet conditions 24-30\u00b0C",
+    "severity": "high",
+    "symptoms": "Small water-soaked spots on leaves that become brown with yellow halos and a greasy appearance; spots may coalesce causing large irregular dead areas; infected fruit develops raised scabby brown spots that crack; defoliation exposes fruit to sunscald; entire plant may collapse in severe infections",
+    "organic_treatment": [
+      "Apply copper hydroxide (3g copper hydroxide 77WP per litre) every 5-7 days during wet warm weather \u2014 copper is the primary management tool; begin at transplant or first symptom detection",
+      "Use certified disease-free or hot water-treated seed (50\u00b0C for 25 minutes) \u2014 bacterial spot is seed-borne and starting with clean seed eliminates the primary inoculum source",
+      "Remove and destroy infected plant debris at end of season \u2014 do not compost",
+      "Avoid working in fields when foliage is wet \u2014 the bacterium spreads easily on hands and tools"
+    ],
+    "chemical_treatment": [
+      "Copper hydroxide 77WP \u2014 3g per litre; apply every 5-7 days during warm wet weather; start immediately at transplant as preventive; resistance to copper is widespread \u2014 if copper fails after 3-4 applications switch to alternatives; pre-harvest interval 0 days",
+      "Copper + mancozeb tank mix \u2014 copper oxychloride 50WP 2g/L + mancozeb 75WP 2g/L; the mancozeb helps overcome copper resistance in some Xanthomonas strains; effective standard recommendation; pre-harvest interval 5 days for mancozeb",
+      "Acibenzolar-S-methyl (Actigard 50WG) \u2014 0.5g per 100 square metres; systemic acquired resistance (SAR) inducer; does not kill the bacterium directly but activates the plant's own defence system; most effective when started 2 weeks before expected disease pressure; use in rotation with copper sprays",
+      "Kasugamycin (Kasumin 2L) \u2014 3ml per litre; apply at early infection stage; pre-harvest interval 24 hours; limit applications to prevent resistance"
+    ],
+    "prevention": [
+      "Start with certified disease-free transplants from reputable nurseries \u2014 infected transplants introduce the disease directly into the field",
+      "Rotate away from pepper and tomato for minimum 2 years \u2014 Xanthomonas survives in crop debris in soil",
+      "Use drip irrigation instead of overhead irrigation \u2014 eliminates rain-splash spread from irrigation",
+      "Disinfect transplanting tools and equipment with 1% bleach solution between uses",
+      "Select tolerant varieties where available \u2014 consult current seed catalogues for bacterial spot resistance ratings"
+    ],
+    "recovery_time": "Disease progression slows within 1-2 weeks of consistent copper program; existing lesions are permanent; new growth will be healthy if weather conditions become less favourable",
+    "spread_risk": "Very high in warm wet conditions \u2014 entire crop can be defoliated within 2-3 weeks of initial infection if untreated"
+  },
+  "Pepper,_bell___healthy": {
+    "common_name": "Healthy Bell Pepper Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Begin preventive copper spray program at transplant regardless of disease presence \u2014 bacterial spot is much easier to prevent than cure",
+      "Scout plants weekly for first signs of water-soaked spots \u2014 intervene within 24 hours of symptom detection during warm wet weather",
+      "Monitor for aphids and thrips which can spread viruses (pepper mosaic, cucumber mosaic) \u2014 control insects early with insecticidal soap or neem oil"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Potato___Early_blight": {
+    "common_name": "Potato Early Blight",
+    "cause": "Fungal pathogen Alternaria solani \u2014 overwinters in infected crop residue and seed tubers; spreads by wind and rain splash; favoured by warm days 24-29\u00b0C with wet or humid nights; stress from drought, poor nutrition, or senescence greatly increases susceptibility",
+    "severity": "medium",
+    "symptoms": "Dark brown to black circular lesions with concentric rings producing a target-board or bulls-eye appearance on leaves; lesions have yellow halo; lower older leaves infected first progressing upward; tubers may develop dark leathery sunken lesions with corky dry rot",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) every 7-14 days beginning when plants are 15cm tall or at first disease detection",
+      "Ensure adequate potassium and nitrogen nutrition \u2014 deficient plants are far more susceptible; apply balanced fertiliser before planting",
+      "Remove and destroy infected lower leaves as soon as detected \u2014 slows upward spread",
+      "Avoid overhead irrigation in the afternoon \u2014 allow foliage to dry before nightfall"
+    ],
+    "chemical_treatment": [
+      "Mancozeb 75WP \u2014 2.5g per litre; standard preventive contact fungicide for early blight; begin applications when plants are 15-20cm tall and continue every 7-10 days; pre-harvest interval 7 days",
+      "Chlorothalonil 75WP \u2014 2g per litre; excellent broad-spectrum contact protectant; apply every 7 days during wet periods; pre-harvest interval 7 days; DO NOT apply more than 12 times per season",
+      "Azoxystrobin (Amistar 250SC) \u2014 1ml per litre; systemic strobilurin with curative and protectant activity; highly effective but rotate with contact fungicides to prevent resistance; max 4 applications per season; pre-harvest interval 14 days",
+      "Difenoconazole + azoxystrobin (Amistar Top 325SC) \u2014 1ml per litre; premium combination providing both systemic protection and curative activity; apply when early blight is confirmed and weather favours disease; pre-harvest interval 14 days"
+    ],
+    "prevention": [
+      "Plant certified disease-free seed potatoes \u2014 infected tubers introduce the pathogen directly",
+      "Rotate potato with non-solanaceous crops (corn, small grains, legumes) for minimum 2 years",
+      "Ensure adequate potassium fertility \u2014 potassium deficiency is the single biggest predisposing factor for early blight; soil test before planting",
+      "Avoid water stress \u2014 plants that suffer drought stress are far more susceptible; maintain consistent soil moisture",
+      "Begin fungicide program preventively before disease appears \u2014 particularly important in warm dry climates where early blight is endemic"
+    ],
+    "recovery_time": "2-3 weeks of consistent fungicide program stops progression; early intervention before disease reaches the upper canopy prevents significant yield loss",
+    "spread_risk": "Moderate to high depending on weather \u2014 most severe in warm seasons following cool wet spring; ubiquitous pathogen present in all potato-growing regions"
+  },
+  "Potato___Late_blight": {
+    "common_name": "Potato Late Blight",
+    "cause": "Oomycete pathogen Phytophthora infestans \u2014 the pathogen that caused the Irish Famine of 1845-49; spreads explosively under cool wet conditions 10-20\u00b0C; NOT a true fungus \u2014 many fungicides effective against fungi have NO activity against late blight",
+    "severity": "high",
+    "symptoms": "Pale green to brown water-soaked lesions on leaf margins and tips that enlarge rapidly; white fluffy sporulation on underside of lesion border under humid conditions \u2014 this is the definitive field diagnosis sign; stems develop dark brown to black lesions and collapse; infected tubers develop reddish-brown dry rot that may appear normal from the outside until cut",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) every 5-7 days as primary preventive treatment \u2014 copper has genuine efficacy against Phytophthora unlike many organic options",
+      "At first sign of infection: immediately remove and destroy all infected foliage \u2014 DO NOT compost; bag and remove from field; this can prevent spread if caught early",
+      "Apply copper hydroxide (3g per litre) immediately at first symptom detection and continue every 5 days",
+      "Hill potatoes to prevent spore wash-down to tubers \u2014 earthing up protects the tuber zone"
+    ],
+    "chemical_treatment": [
+      "Metalaxyl + mancozeb (Ridomil Gold MZ 68WP) \u2014 2.5g per litre; systemic metalaxyl component penetrates plant tissue and kills Phytophthora internally; MOST EFFECTIVE option; WARNING: metalaxyl resistance is widespread \u2014 use in rotation with non-metalaxyl products; apply preventively every 14 days; pre-harvest interval 14 days",
+      "Cymoxanil + mancozeb (Curzate M8 72WP) \u2014 2.5g per litre; cymoxanil has curative activity for 2-3 days after infection; most effective when applied immediately after an infection event; pre-harvest interval 7 days",
+      "Fluopicolide + propamocarb (Infinito 687.5SC) \u2014 1.6ml per litre; highly effective modern option with dual mode of action against metalaxyl-resistant strains; apply every 7-10 days during high-risk periods; pre-harvest interval 3 days",
+      "Dimethomorph (Acrobat 50WG) \u2014 2g per litre; effective against metalaxyl-resistant strains; use in rotation; apply every 7 days during wet cool weather; pre-harvest interval 7 days",
+      "Mancozeb 75WP alone \u2014 2.5g per litre; contact-only protectant with NO curative activity; use only as preventive in combination with systemic products; pre-harvest interval 7 days"
+    ],
+    "prevention": [
+      "Monitor disease forecasting services (blight warnings) \u2014 late blight requires specific temperature-humidity combinations called Beaumont periods; spray before these periods not after",
+      "Destroy all volunteer potato plants and cull piles \u2014 these are primary inoculum sources for the following season",
+      "Plant resistant varieties \u2014 Sarpo Mira, Sarpo Axona, Orla, and others have strong late blight resistance; completely changes the economics of production",
+      "Never overhead irrigate in late afternoon \u2014 leaf wetness duration is the critical factor; wet leaves from 6pm to 8am provide ideal infection conditions",
+      "Begin preventive spray program 2 weeks after emergence \u2014 do not wait for symptoms; by the time symptoms are visible in a susceptible variety the disease is already exploding"
+    ],
+    "recovery_time": "Late blight can destroy an entire crop within 10-14 days under ideal conditions if untreated; once infection reaches 30% canopy cover yield is already substantially reduced; act immediately at first symptom",
+    "spread_risk": "CATASTROPHICALLY HIGH \u2014 under cool wet conditions 10-20\u00b0C a single infected plant can produce 300,000 spores per hour; entire field can be destroyed in 7-10 days without intervention; this is the most destructive plant disease in the world by historical impact"
+  },
+  "Potato___healthy": {
+    "common_name": "Healthy Potato Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Begin preventive late blight spray program when plants reach 15-20cm height \u2014 never wait for symptoms in susceptible varieties",
+      "Scout the entire field every 3-4 days during cool wet weather (10-20\u00b0C) \u2014 late blight can appear and spread to the whole field within one week",
+      "Check tubers at harvest for any dark internal discolouration and store only confirmed healthy tubers in cool dry ventilated conditions"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Raspberry___healthy": {
+    "common_name": "Healthy Raspberry Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Remove and destroy old fruited canes immediately after harvest each year \u2014 canes fruit once then die and become disease reservoirs for cane blight (Leptosphaeria coniothyrium) and spur blight (Didymella applanata)",
+      "Inspect for raspberry cane blight (purple-black lesions at the base of laterals) and apply copper spray at bud burst as preventive",
+      "Maintain row width below 30cm through annual pruning \u2014 dense plantings retain humidity and dramatically increase disease pressure"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Soybean___healthy": {
+    "common_name": "Healthy Soybean Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Scout fields weekly from V3 (3rd trifoliate) stage for sudden death syndrome (SDS), white mold (Sclerotinia), and frogeye leaf spot \u2014 these are the most economically important soybean diseases in most regions",
+      "Apply fungicide seed treatment at planting if field has history of Phytophthora root rot or SDS \u2014 far more cost-effective than foliar application after the fact",
+      "Maintain field drainage \u2014 waterlogged soils dramatically increase Phytophthora and SDS pressure"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Squash___Powdery_mildew": {
+    "common_name": "Squash Powdery Mildew",
+    "cause": "Fungal pathogen Podosphaera xanthii (and Erysiphe cichoracearum) \u2014 unlike most fungi, does NOT require wet leaf surfaces to infect; thrives in warm dry conditions 20-30\u00b0C with high relative humidity but DRY leaf surface; most destructive cucurbit disease worldwide",
+    "severity": "medium",
+    "symptoms": "White powdery fungal growth appearing first on upper leaf surface as circular colonies then spreading to cover entire leaf surface; severely infected leaves yellow, brown, and die; stems and petioles also infected; fruit quality and size reduced when infection is severe before or during fruit development",
+    "organic_treatment": [
+      "Apply potassium bicarbonate (10g per litre) spray every 5-7 days \u2014 directly kills powdery mildew on contact by disrupting the fungal cell membrane; safe on day of harvest; most effective organic option",
+      "Spray diluted milk (40% fresh cow's milk + 60% water) weekly \u2014 whey proteins are activated by sunlight into antiseptic compounds active against powdery mildew; research-supported organic treatment; apply in morning so foliage dries quickly",
+      "Neem oil (5ml per litre + 2ml insecticidal soap per litre) spray every 5-7 days; provides moderate suppression; apply in cooler part of day",
+      "Wettable sulfur 80WP (3g per litre) every 7 days; effective but DO NOT apply when temperature exceeds 32\u00b0C \u2014 severe phytotoxicity risk on cucurbits at high temperatures"
+    ],
+    "chemical_treatment": [
+      "Myclobutanil (Rally 40WP) \u2014 0.4g per litre; highly effective systemic DMI with curative and protectant activity; apply at first white colony appearance; max 4 applications per season before rotating; pre-harvest interval 0 days",
+      "Trifloxystrobin (Flint 50WG) \u2014 0.2g per litre; highly effective strobilurin; excellent rainfastness; limit to 2 consecutive applications before rotating to a different fungicide class to prevent resistance; pre-harvest interval 1 day",
+      "Azoxystrobin (Quadris 250SC) \u2014 1ml per litre; preventive and curative strobilurin; apply at first sign or preventively in high-pressure conditions; rotate with DMI fungicides; pre-harvest interval 1 day",
+      "Sulfur 80WP \u2014 3g per litre; contact protectant; effective and low-cost; apply every 7 days; absolute maximum temperature 30\u00b0C for application on cucurbits"
+    ],
+    "prevention": [
+      "Plant powdery mildew-resistant squash varieties \u2014 significant resistance differences exist between varieties; consult current seed catalogues; resistant varieties require far fewer sprays",
+      "Begin preventive spray program when conditions favour disease (warm dry weather after initial fruit set) \u2014 do not wait for the first white colony to appear",
+      "Remove and destroy heavily infected old leaves \u2014 reduces spore load on the plant",
+      "Maintain adequate spacing between plants \u2014 overcrowding creates humid sheltered microclimates that favour the disease despite the general rule about dry conditions"
+    ],
+    "recovery_time": "2-3 weeks of consistent program limits spread; infected leaves do not recover but new growth after treatment will be healthy",
+    "spread_risk": "Very high in warm dry seasons \u2014 spreads explosively by wind-borne spores; can travel from infected plants to clean plants 100 metres away within one day"
+  },
+  "Strawberry___Leaf_scorch": {
+    "common_name": "Strawberry Leaf Scorch",
+    "cause": "Fungal pathogen Diplocarpon earlianum \u2014 overwinters in infected leaves; spores spread by rain splash; favoured by warm wet conditions; one of the most common strawberry leaf diseases",
+    "severity": "medium",
+    "symptoms": "Small dark purple spots on upper leaf surface that enlarge and develop tan to brown centres with dark purple-red borders; multiple lesions coalesce giving leaves a scorched appearance; severely infected leaves turn brown and die; weakened plants produce fewer and smaller fruit; NOT to be confused with nutrient burn which affects leaf margins without the purple spotting",
+    "organic_treatment": [
+      "Remove and destroy all infected leaves and plant debris \u2014 do not compost strawberry debris from diseased plants",
+      "Apply copper hydroxide (3g per litre) or Bordeaux mixture every 10-14 days from early spring through harvest",
+      "Renovate matted row plantings after harvest \u2014 mow foliage to 5-8cm above the crown, thin to 30cm row width, and remove debris; this dramatically reduces disease inoculum for the following season",
+      "Avoid overhead irrigation \u2014 use drip irrigation; rain splash from soil surface is the primary spread mechanism"
+    ],
+    "chemical_treatment": [
+      "Captan 50WP \u2014 2g per litre; standard contact fungicide for strawberry leaf diseases; apply every 7-10 days from early spring through petal fall; pre-harvest interval 3 days; most economical option",
+      "Myclobutanil (Rally 40WP) \u2014 0.4g per litre; systemic with curative activity against leaf scorch; apply at first symptom detection or preventively in plantings with disease history; pre-harvest interval 1 day",
+      "Azoxystrobin (Abound 250SC) \u2014 1ml per litre; systemic strobilurin; excellent activity against leaf scorch and other strawberry diseases; limit to 2 applications before rotating; pre-harvest interval 0 days",
+      "Copper hydroxide 77WP \u2014 3g per litre; apply every 10-14 days; essential for organic production; reduce rate during fruiting to avoid fruit russet"
+    ],
+    "prevention": [
+      "Annual renovation of matted row plantings after harvest is the single most effective management practice \u2014 removes the bulk of inoculum",
+      "Plant certified disease-free runners from reputable nurseries",
+      "Replace plantings every 3-4 years \u2014 disease pressure builds over time in established beds",
+      "Select moderately resistant varieties where available \u2014 consult local extension service for current variety recommendations for your region"
+    ],
+    "recovery_time": "New growth emerging after a consistent 2-3 week fungicide program will be healthy; plant vigor recovers within 4-6 weeks",
+    "spread_risk": "Moderate \u2014 spreads steadily throughout the season during wet periods; rarely causes total crop failure but significantly reduces plant vigor and yield over time"
+  },
+  "Strawberry___healthy": {
+    "common_name": "Healthy Strawberry Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Apply preventive copper spray at early spring growth resumption \u2014 targets leaf scorch, angular leaf spot, and anthracnose before they establish",
+      "Scout weekly during flowering and fruiting for grey mold (Botrytis cinerea) \u2014 the most economically damaging strawberry disease; appears as grey fuzzy mold on flowers and fruit during wet cool weather",
+      "Maintain plant spacing to allow air circulation \u2014 strawberry beds that are too dense dramatically increase Botrytis and leaf disease pressure"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Tomato___Bacterial_spot": {
+    "common_name": "Tomato Bacterial Spot",
+    "cause": "Bacterial pathogens Xanthomonas perforans, X. euvesicatoria, X. gardneri, X. vesicatoria \u2014 seed-borne and soil-borne; spreads by rain splash, overhead irrigation, wind, insects, and contaminated tools and hands; favoured by warm wet conditions 24-30\u00b0C",
+    "severity": "high",
+    "symptoms": "Small water-soaked circular spots on leaves 1-3mm that become brown with yellow halos; centres may fall out leaving shot-holes; infected fruit develops small raised scabby brown spots that crack and provide entry points for secondary rot; severe defoliation exposes fruit to sunscald; infected green fruit is unmarketable",
+    "organic_treatment": [
+      "Apply copper hydroxide (3g copper hydroxide 77WP per litre) every 5-7 days throughout the growing season beginning at transplant \u2014 copper is the foundation of bacterial spot management",
+      "Use certified disease-free or hot water-treated seed (50\u00b0C for 25 minutes then cool immediately) \u2014 bacterial spot is seed-borne and starting clean is the most important step",
+      "Remove infected plant debris thoroughly at end of season \u2014 do not compost tomato debris",
+      "Avoid handling plants when wet \u2014 the bacterium spreads easily on hands and tools in wet conditions"
+    ],
+    "chemical_treatment": [
+      "Copper hydroxide 77WP \u2014 3g per litre; apply every 5-7 days; begin at transplant as preventive; copper resistance is widespread in Xanthomonas populations \u2014 if copper alone fails after several applications add mancozeb; pre-harvest interval 0 days",
+      "Copper + mancozeb tank mix \u2014 copper oxychloride 50WP 2g/L + mancozeb 75WP 2g/L; mancozeb overcomes copper resistance; standard industry recommendation; pre-harvest interval 5 days",
+      "Acibenzolar-S-methyl (Actigard 50WG) \u2014 0.5g per 100 square metres; SAR inducer; activates plant's systemic resistance; most effective when started before disease establishes; use in rotation with copper sprays; pre-harvest interval 7 days",
+      "Kasugamycin (Kasumin 2L) \u2014 3ml per litre; antibiotic with activity against Xanthomonas; apply during primary infection period; pre-harvest interval 24 hours; max 3 applications per season"
+    ],
+    "prevention": [
+      "Use certified disease-free transplants from nurseries with documented clean production records",
+      "Rotate tomatoes away from all solanaceous crops (pepper, eggplant, potato) for minimum 2 years",
+      "Switch from overhead to drip irrigation \u2014 eliminates the rain-splash spread mechanism from irrigation events",
+      "Stake and tie plants to improve airflow \u2014 reduces leaf wetness duration",
+      "Sanitise transplanting trays, stakes, and tools with 1% bleach solution between seasons"
+    ],
+    "recovery_time": "Disease progression slows within 1-2 weeks of consistent copper program in favourable weather; existing lesions are permanent; new growth will be healthy if weather dries and treatment continues",
+    "spread_risk": "Very high in warm wet conditions \u2014 particularly destructive in transplant production where crowded seedlings spread infection rapidly"
+  },
+  "Tomato___Early_blight": {
+    "common_name": "Tomato Early Blight",
+    "cause": "Fungal pathogen Alternaria solani \u2014 same pathogen as potato early blight; overwinters in infected crop debris and seed; favoured by warm days 24-29\u00b0C with alternating wet and dry periods; most severe on stressed or maturing plants",
+    "severity": "high",
+    "symptoms": "Dark brown to black circular lesions with distinct concentric target-board rings on lower older leaves; yellow halo surrounds lesion; lower leaves infected first progressing upward; stem lesions (collar rot) on young transplants cause damping-off; fruit lesions at stem end are dark, sunken, and leathery",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) every 7-10 days beginning 2 weeks after transplant",
+      "Mulch heavily around plants to prevent soil splash carrying spores from infected debris to leaves \u2014 this alone can reduce early blight by 30-50%",
+      "Remove infected lower leaves immediately \u2014 removes established inoculum and improves spray penetration",
+      "Avoid water stress \u2014 irrigate consistently; drought-stressed plants are far more susceptible"
+    ],
+    "chemical_treatment": [
+      "Mancozeb 75WP \u2014 2.5g per litre; standard preventive contact fungicide; begin 2 weeks after transplant and continue every 7-10 days; pre-harvest interval 5 days",
+      "Chlorothalonil 75WP \u2014 2g per litre; broad-spectrum contact protectant; effective and economical; apply every 7 days during wet periods; pre-harvest interval 7 days",
+      "Azoxystrobin (Amistar 250SC) \u2014 1ml per litre; systemic curative and protectant; highly effective but limit to 4 applications per season; rotate with contact fungicides; pre-harvest interval 0 days",
+      "Difenoconazole 25EC (Score 250EC) \u2014 0.5ml per litre; systemic DMI with curative action up to 3 days after infection; apply at first symptom detection; rotate with strobilurins; pre-harvest interval 7 days"
+    ],
+    "prevention": [
+      "Maintain consistent soil fertility \u2014 particularly nitrogen and potassium; deficient plants develop early blight far earlier and more severely",
+      "Use drip irrigation and mulch \u2014 reduces both water stress and soil splash inoculum",
+      "Remove and destroy all infected plant residue at season end \u2014 do not compost",
+      "Rotate with non-solanaceous crops for 2 years",
+      "Start fungicide program preventively 2 weeks after transplant rather than waiting for first symptoms"
+    ],
+    "recovery_time": "2-3 weeks of consistent program halts spread; early intervention before disease reaches the middle canopy prevents significant defoliation",
+    "spread_risk": "High \u2014 ubiquitous in all tomato-growing regions; virtually always present at some level; becomes economically damaging in stressed plants during warm humid periods"
+  },
+  "Tomato___Late_blight": {
+    "common_name": "Tomato Late Blight",
+    "cause": "Oomycete pathogen Phytophthora infestans \u2014 same pathogen as potato late blight; NOT a true fungus; spreads by wind-borne spores; can travel 40+ km from infected fields during storms; cool wet conditions 10-20\u00b0C are ideal; warm dry weather halts disease spread",
+    "severity": "high",
+    "symptoms": "Large irregular water-soaked greasy-looking lesions on leaves rapidly turning dark brown to black; white fuzzy sporulation on border of lesions on underside of leaf in high humidity \u2014 definitive field sign; dark brown streaking on stems; infected fruit shows firm dark brown greasy lesions that expand rapidly; entire plant can collapse within 1 week",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) every 5-7 days as preventive treatment \u2014 copper has genuine efficacy against Phytophthora",
+      "Remove ALL infected plant tissue immediately at first sign \u2014 bag and remove from field; do not compost; this is the most important immediate action",
+      "Stake and train plants to keep foliage off the ground \u2014 reduces humidity in the lower canopy",
+      "Avoid overhead irrigation entirely during cool wet periods"
+    ],
+    "chemical_treatment": [
+      "Metalaxyl + mancozeb (Ridomil Gold MZ 68WP) \u2014 2.5g per litre; systemic metalaxyl penetrates tissue and kills Phytophthora; WARNING: metalaxyl resistance is widespread \u2014 confirm local susceptibility before relying on this product; rotate with non-metalaxyl products; pre-harvest interval 14 days",
+      "Cymoxanil + mancozeb (Curzate M8 72WP) \u2014 2.5g per litre; cymoxanil provides curative activity for 2-3 days post-infection; apply immediately after infection events (rain + cool temperatures); pre-harvest interval 7 days",
+      "Fluopicolide + propamocarb (Infinito 687.5SC) \u2014 1.6ml per litre; highly effective modern oomycide with dual mode of action; effective against metalaxyl-resistant strains; pre-harvest interval 3 days",
+      "Ametoctradin + dimethomorph (Zampro 300SC) \u2014 2ml per litre; novel combination with excellent activity against metalaxyl-resistant strains; apply preventively every 7 days during high-risk periods; pre-harvest interval 3 days"
+    ],
+    "prevention": [
+      "Monitor late blight forecast services and regional disease alerts \u2014 begin spray program before infection periods are forecast; preventive application is essential",
+      "Never plant tomatoes adjacent to potato fields \u2014 the two crops share this pathogen and simultaneous infection is common",
+      "Destroy all volunteer tomato and potato plants \u2014 primary inoculum sources",
+      "Begin preventive spray program 3 weeks after transplant or immediately when regional late blight alerts are issued",
+      "Plant resistant varieties where available \u2014 Mountain Magic, Defiant, and others have useful late blight resistance"
+    ],
+    "recovery_time": "Under cool wet conditions an infected tomato field can be a total loss within 7-10 days if untreated; every 24-hour delay in treatment when conditions are ideal for the disease dramatically worsens the outcome",
+    "spread_risk": "CATASTROPHICALLY HIGH in cool wet conditions \u2014 single most destructive tomato disease in temperate and high-altitude tropical regions; act immediately at first symptom or regional warning"
+  },
+  "Tomato___Leaf_Mold": {
+    "common_name": "Tomato Leaf Mold",
+    "cause": "Fungal pathogen Passalora fulva (formerly Cladosporium fulvum) \u2014 primarily a problem in protected cultivation (greenhouse and high tunnel); requires high relative humidity above 85% and temperatures 22-25\u00b0C; does not survive well outdoors in dry conditions",
+    "severity": "medium",
+    "symptoms": "Pale yellowish-green spots on upper leaf surface; characteristic olive-green to grey-brown velvety mold growth on the corresponding lower leaf surface directly below the yellow spots \u2014 the underside growth is the definitive diagnostic sign; infected leaves curl, turn yellow, and drop; fruit infection rare but possible causing dark leathery stem-end rot",
+    "organic_treatment": [
+      "Reduce greenhouse humidity below 85% through ventilation \u2014 this is the MOST important management practice; leaf mold cannot establish at low humidity; open vents, increase air circulation, reduce irrigation frequency",
+      "Apply copper hydroxide (3g per litre) every 10-14 days as preventive in high-humidity conditions",
+      "Remove and destroy infected leaves immediately \u2014 reduces spore load dramatically",
+      "Space plants wider and remove lower leaves to improve airflow in the canopy"
+    ],
+    "chemical_treatment": [
+      "Chlorothalonil 75WP \u2014 2g per litre; effective contact protectant; apply every 7 days in high-humidity conditions; pre-harvest interval 7 days",
+      "Azoxystrobin (Amistar 250SC) \u2014 1ml per litre; systemic with curative activity; highly effective; limit to 4 applications per season; rotate with contact fungicides to prevent resistance; pre-harvest interval 0 days",
+      "Myclobutanil (Rally 40WP) \u2014 0.4g per litre; systemic DMI with curative action; apply at first symptom detection; pre-harvest interval 1 day",
+      "Copper hydroxide 77WP \u2014 3g per litre; apply every 10-14 days as preventive measure in high-humidity greenhouse conditions; pre-harvest interval 0 days"
+    ],
+    "prevention": [
+      "Maintain greenhouse relative humidity below 85% at all times \u2014 leaf mold is primarily a humidity management problem; improve ventilation infrastructure if humidity cannot be controlled",
+      "Water in the morning so foliage dries before cool humid nights",
+      "Plant resistant tomato varieties \u2014 many modern greenhouse varieties have Cf-resistance genes (Cf-4, Cf-9) that provide excellent resistance to specific leaf mold races; check with your seed supplier",
+      "Sanitise greenhouse structure between crop cycles with copper sulfate solution to destroy spores on structure"
+    ],
+    "recovery_time": "Once humidity is brought under control new growth will be healthy within 2-3 weeks; infected leaves do not recover",
+    "spread_risk": "High in unventilated greenhouses \u2014 an entire greenhouse crop can be severely defoliated within 3 weeks in uncontrolled humidity; low risk in open-field production"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "common_name": "Tomato Septoria Leaf Spot",
+    "cause": "Fungal pathogen Septoria lycopersici \u2014 overwinters in infected tomato debris; spread by rain splash and overhead irrigation; favoured by warm humid weather 20-25\u00b0C; one of the most common tomato foliage diseases in temperate regions",
+    "severity": "medium",
+    "symptoms": "Circular spots 3-6mm with dark brown border and tan or grey centre with a dark edge; distinguishing feature: small black dot-like pycnidia (fruiting bodies) visible in the centre of lesions with a hand lens; lower leaves infected first then progresses upward; severe defoliation weakens plant and exposes fruit to sunscald; does NOT infect fruit directly",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) or copper hydroxide (3g per litre) every 7-10 days beginning at first symptom detection",
+      "Remove and destroy infected lower leaves immediately at first detection \u2014 removes established inoculum before it can splash to upper leaves",
+      "Apply heavy organic mulch around plants to prevent soil splash \u2014 infected debris on the soil surface is the primary inoculum source",
+      "Use drip irrigation \u2014 eliminates the splash spread from irrigation"
+    ],
+    "chemical_treatment": [
+      "Chlorothalonil 75WP \u2014 2g per litre; excellent contact protectant against Septoria; apply every 7 days during wet warm weather; begin at transplant as preventive; pre-harvest interval 7 days",
+      "Mancozeb 75WP \u2014 2.5g per litre; standard contact fungicide for Septoria; apply every 7-10 days; pre-harvest interval 5 days",
+      "Azoxystrobin (Amistar 250SC) \u2014 1ml per litre; systemic with curative activity; highly effective but limit to 4 applications per season; rotate with contact fungicides; pre-harvest interval 0 days",
+      "Difenoconazole 25EC \u2014 0.5ml per litre; systemic DMI with curative activity; apply at first symptom detection; rotate with strobilurins; pre-harvest interval 7 days"
+    ],
+    "prevention": [
+      "Remove all tomato crop debris at season end and till into soil \u2014 Septoria survives on the soil surface in debris but not deep in the soil",
+      "Rotate tomatoes with non-solanaceous crops for 2 years",
+      "Use drip irrigation and mulch as a preventive system \u2014 far more cost-effective than fungicide alone",
+      "Stake plants and avoid excessive nitrogen that creates dense overcrowded canopy",
+      "Begin fungicide program at transplant in fields with history of Septoria \u2014 do not wait for first lesion to appear"
+    ],
+    "recovery_time": "2-3 weeks of consistent program halts new infection; existing lesions are permanent; new growth will be healthy if treatment continues",
+    "spread_risk": "High in wet seasons \u2014 can cause near-total defoliation from the ground up if untreated; very common and nearly universal in tomato fields during wet warm summers"
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "common_name": "Two-Spotted Spider Mite on Tomato",
+    "cause": "Arachnid pest Tetranychus urticae \u2014 NOT a fungal or bacterial disease; a tiny 8-legged mite (0.5mm); thrives in hot dry conditions above 27\u00b0C with low humidity; populations can explode to damaging levels within 5-7 days under ideal conditions; commonly occurs after broad-spectrum insecticide applications that kill natural predators",
+    "severity": "high",
+    "symptoms": "Fine yellow stippling (tiny dots) on upper leaf surface caused by mite feeding on leaf cells; stippling coalesces into large yellow to bronze patches; fine webbing visible on underside of leaves and between stems in heavy infestations; use a hand lens to see tiny moving mites and their eggs on the leaf underside; leaves eventually die and drop; yield loss from premature defoliation",
+    "organic_treatment": [
+      "Apply insecticidal soap (potassium soap 5g per litre) spray every 3-5 days to the underside of leaves where mites live \u2014 contact kill only, no residual activity; cover leaf undersides thoroughly",
+      "Neem oil (5ml per litre + 2ml insecticidal soap per litre) applied to leaf undersides every 5-7 days \u2014 neem disrupts mite development and reproduction as well as providing contact kill",
+      "Strong water jet from hose directly on leaf undersides daily \u2014 physically removes mites and disrupts colonies; most effective as supplement to other treatments",
+      "Release predatory mites (Phytoseiulus persimilis or Neoseiulus californicus) \u2014 highly effective biological control especially in greenhouse; 50-100 predators per plant; available from commercial biocontrol suppliers",
+      "Increase irrigation \u2014 mites thrive in dry conditions; maintaining adequate soil moisture and misting foliage reduces population growth"
+    ],
+    "chemical_treatment": [
+      "Abamectin (Vertimec 18EC) \u2014 1ml per litre; derived from soil bacterium; highly effective miticide; penetrates leaf tissue to kill feeding mites; add 0.5ml per litre horticultural oil as spreader; apply to leaf undersides; pre-harvest interval 7 days; max 2 applications before rotating",
+      "Spiromesifen (Oberon 240SC) \u2014 1ml per litre; disrupts mite lipid biosynthesis; effective against eggs, larvae, and adults; slower acting but longer residual; pre-harvest interval 7 days",
+      "Etoxazole (Zeal 72WP) \u2014 0.5g per litre; ovicide and larvicide \u2014 kills eggs and young mites but NOT adults; use in combination with adulticide; long residual control; pre-harvest interval 7 days",
+      "Hexythiazox (Nissorun 10WP) \u2014 0.5g per litre; effective against eggs and young mites; excellent resistance profile; use when adult populations are already controlled by another product; pre-harvest interval 7 days",
+      "WARNING: DO NOT use broad-spectrum pyrethroid insecticides to control spider mites \u2014 pyrethroids kill natural predators and almost always WORSEN mite outbreaks; this is a common and costly mistake"
+    ],
+    "prevention": [
+      "Monitor leaf undersides weekly with a hand lens from transplant onward \u2014 by the time stippling is visible without magnification the population may already be very large",
+      "Economic threshold is approximately 5-10 mites per leaf \u2014 treat before this threshold is reached during hot dry weather when populations can double daily",
+      "Avoid broad-spectrum insecticides (pyrethroids, organophosphates) unless absolutely necessary \u2014 these kill natural predators and trigger mite outbreaks; use targeted insecticides only",
+      "Maintain good irrigation and avoid plant water stress \u2014 drought-stressed plants are significantly more susceptible",
+      "Remove and destroy severely infested plants or plant parts before the population spreads to adjacent plants"
+    ],
+    "recovery_time": "Population collapses within 7-10 days of effective miticide treatment; stippled leaves do not recover but new growth will be healthy; plants recover quickly if defoliation was not severe",
+    "spread_risk": "Extremely high in hot dry conditions \u2014 populations can increase 10-fold per week at 30\u00b0C; a small initial population can cause economic damage across an entire greenhouse or field within 2-3 weeks"
+  },
+  "Tomato___Target_Spot": {
+    "common_name": "Tomato Target Spot",
+    "cause": "Fungal pathogen Corynespora cassiicola \u2014 primarily a problem in tropical and subtropical regions and in greenhouse production; favoured by warm humid conditions 23-30\u00b0C; significant problem in South and Southeast Asia, Caribbean, and greenhouse production worldwide",
+    "severity": "medium",
+    "symptoms": "Circular lesions 10-15mm with concentric rings forming a target-board pattern on leaves \u2014 similar to early blight but target spot lesions have a more distinct water-soaked initial appearance and are larger; lesions have yellow halos; also infects stems, petioles, and fruit; fruit lesions are circular, sunken, and dark brown; lower canopy infected first progressing upward",
+    "organic_treatment": [
+      "Apply copper hydroxide (3g per litre) or copper-based Bordeaux mixture every 7-10 days from first symptom detection",
+      "Remove infected lower leaves immediately \u2014 reduces inoculum load in the lower canopy",
+      "Improve canopy airflow through staking and pruning of suckers",
+      "Use drip irrigation and mulch to reduce leaf wetness and soil splash"
+    ],
+    "chemical_treatment": [
+      "Chlorothalonil 75WP \u2014 2g per litre; effective contact protectant; apply every 7 days; pre-harvest interval 7 days",
+      "Azoxystrobin (Amistar 250SC) \u2014 1ml per litre; systemic with curative activity; highly effective against C. cassiicola; rotate with contact fungicides; pre-harvest interval 0 days",
+      "Fluxapyroxad + pyraclostrobin (Merivon 500SC) \u2014 0.5ml per litre; premium SDHI + strobilurin combination with excellent activity against target spot; pre-harvest interval 1 day",
+      "Boscalid (Endura 70WG) \u2014 1g per litre; SDHI fungicide; effective systemic; rotate with non-SDHI products; pre-harvest interval 7 days"
+    ],
+    "prevention": [
+      "Begin fungicide program at first appearance \u2014 target spot can progress rapidly once established in warm humid conditions",
+      "Maintain consistent spray program through the entire growing season \u2014 do not stop fungicide applications after fruit set as the lower canopy remains highly susceptible",
+      "Remove and destroy all crop residue at season end",
+      "Rotate with non-solanaceous crops for 1-2 years to reduce soilborne inoculum"
+    ],
+    "recovery_time": "2-3 weeks of consistent treatment stabilises the disease; infection does not spread as rapidly as late blight giving more time to respond",
+    "spread_risk": "Moderate to high in warm humid tropical conditions \u2014 most destructive when warm wet conditions persist throughout the growing season"
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "common_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "cause": "Begomovirus transmitted exclusively by the silverleaf whitefly (Bemisia tabaci biotype B) \u2014 NOT transmitted through soil, tools, or contact; every infection requires a viruliferous whitefly; once a plant is infected there is NO cure; one of the most destructive tomato viruses worldwide",
+    "severity": "high",
+    "symptoms": "Upward curling and cupping of leaves with interveinal chlorosis (yellowing between veins); leaves become thick, leathery, and small; severe stunting of the entire plant; plants infected before flowering produce little to no fruit; older infected plants show less stunting but still have significantly reduced yield; symptoms most severe in young plants",
+    "organic_treatment": [
+      "There is NO cure for TYLCV-infected plants \u2014 infected plants must be removed and destroyed immediately to prevent whiteflies from feeding on them and spreading the virus to healthy plants",
+      "Install UV-reflective silver mulch on the soil surface around transplants \u2014 repels whiteflies from landing; very effective at reducing early-season virus transmission",
+      "Apply yellow sticky traps at crop canopy height (1 trap per 10 square metres) to monitor and reduce whitefly populations",
+      "Use insect-proof mesh (50 mesh or finer) row covers over young transplants for the first 3-4 weeks after transplant \u2014 the most vulnerable period",
+      "Apply neem oil (5ml per litre) every 5-7 days to repel whiteflies and kill nymphs on leaf undersides"
+    ],
+    "chemical_treatment": [
+      "Imidacloprid (Confidor 200SL) \u2014 soil drench at transplant: 5ml per litre, apply 50ml per transplant hole; provides 3-4 weeks of systemic whitefly control during the most critical period; DO NOT apply as foliar spray during flowering \u2014 bee toxicity risk; the goal is vector control NOT virus cure",
+      "Thiamethoxam (Actara 25WG) \u2014 0.4g per litre foliar spray; apply every 7 days; systemic neonicotinoid for whitefly control; DO NOT apply during flowering; pre-harvest interval 3 days",
+      "Spiromesifen (Oberon 240SC) \u2014 1ml per litre; highly effective against whitefly nymphs on leaf undersides; apply every 7-10 days; safe to use near flowering; pre-harvest interval 7 days",
+      "Pyriproxyfen (Admiral 100EC) \u2014 1ml per litre; juvenile hormone analogue; disrupts whitefly development and reproduction; does not kill adults rapidly \u2014 use in combination with adulticide; pre-harvest interval 7 days",
+      "IMPORTANT: Rotate insecticide classes every 2-3 applications \u2014 whitefly resistance to neonicotinoids is widespread in many regions; alternating with spiromesifen, pyriproxyfen, or spirotetramat is essential"
+    ],
+    "prevention": [
+      "Plant TYLCV-resistant or tolerant varieties \u2014 varieties with the Ty-1, Ty-2, Ty-3 resistance genes are commercially available and dramatically reduce economic losses; this is the MOST effective prevention strategy",
+      "Establish whitefly-free transplants using insect-proof mesh nurseries \u2014 transplanting whitefly-infested seedlings introduces both vectors and potentially infected plants into the field",
+      "Rogue out (remove and destroy) all symptomatic plants immediately \u2014 do not delay; each infected plant is a virus reservoir that whiteflies can acquire and transmit within 30 minutes of feeding",
+      "Avoid planting adjacent to older infected tomato crops or other whitefly host crops (eggplant, pepper, cassava, sweet potato)",
+      "Destroy old crop residue immediately after final harvest \u2014 do not leave standing infected plants that serve as virus reservoirs for the next planting cycle"
+    ],
+    "recovery_time": "NO recovery \u2014 infected plants should be removed; yield loss of 50-100% in early-infected fields without resistant varieties",
+    "spread_risk": "Extremely high in warm seasons with high whitefly pressure \u2014 entire fields can be infected within 2-3 weeks in whitefly-infested areas without resistant varieties or vector management"
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "common_name": "Tomato Mosaic Virus (ToMV)",
+    "cause": "Tobamovirus in the Virgaviridae family \u2014 one of the most stable plant viruses known; survives on contaminated tools, hands, soil, and plant debris for years; primarily spread by mechanical contact during cultural operations (pruning, transplanting, tying); NOT transmitted by insects or soil organisms; can survive on dried plant debris for 2 years or more",
+    "severity": "medium",
+    "symptoms": "Mosaic pattern of light and dark green (or yellow and green) mottling on leaves; leaf distortion, blistering, and irregular shape; stunting of new growth; fruit may show internal browning or uneven ripening; colour break on fruit (irregular yellow patches); symptoms can be mild in resistant varieties; may be confused with herbicide drift or nutrient deficiency but mosaic pattern is distinctive",
+    "organic_treatment": [
+      "There is NO cure for ToMV-infected plants \u2014 remove and destroy symptomatic plants if infection is early and severe; in later infection with mild symptoms the plant can continue to produce",
+      "Wash hands thoroughly with soap and water for 20 seconds before and after handling plants \u2014 this is the PRIMARY spread prevention measure; the virus is on your hands from touching infected plants",
+      "Soak all pruning tools and stakes in 10% bleach solution (1 part bleach + 9 parts water) for 10 minutes between plants \u2014 the virus survives on metal surfaces",
+      "Do not handle plants after smoking tobacco \u2014 TMV (closely related) survives in processed tobacco and can be introduced via hands from cigarettes"
+    ],
+    "chemical_treatment": [
+      "There are NO effective chemical treatments for any plant virus including ToMV \u2014 antiviral chemicals do not exist for practical use in field or greenhouse crops",
+      "Disodium phosphate (10% solution) used as a tool disinfectant is effective at inactivating ToMV on surfaces \u2014 use for tool sanitisation between plants",
+      "Milk (full-fat fresh milk, undiluted) applied to hands and tools is a documented method for inactivating ToMV \u2014 proteins in milk bind and inactivate virus particles on surfaces; historically used before bleach was widely available"
+    ],
+    "prevention": [
+      "Plant ToMV-resistant varieties \u2014 resistance genes Tm-2 and Tm-2(2) are available in many commercial varieties and provide complete protection against most ToMV strains; this eliminates the disease entirely in field conditions",
+      "Use only certified virus-tested seed \u2014 ToMV is seed-borne; hot water seed treatment (50\u00b0C for 25 minutes) or trisodium phosphate seed treatment inactivates seed-borne ToMV",
+      "Establish a strict no-smoking policy in greenhouses and fields \u2014 tobacco products are major ToMV sources",
+      "Never bring old contaminated soil, stakes, or tools into new plantings without thorough disinfection",
+      "Train workers to sanitise hands with soap or milk solution before touching plants after any break or after handling suspect material"
+    ],
+    "recovery_time": "Infected plants do not recover but can continue producing; yield impact varies from minimal to 50% depending on growth stage at infection; early-infected plants are most affected",
+    "spread_risk": "High in greenhouse production where plants are handled frequently \u2014 a single infected plant touched by a worker can spread the virus to dozens of plants in one working day without proper sanitation"
+  },
+  "Tomato___healthy": {
+    "common_name": "Healthy Tomato Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy with normal green colour and no lesions, spots, mottling, or deformation",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Begin preventive copper spray program at transplant and continue every 7-10 days through mid-season \u2014 targets bacterial spot, early blight, and Septoria leaf spot before they establish",
+      "Scout plants twice weekly from transplant through harvest \u2014 check leaf undersides for mites and whiteflies, check lower leaves for early blight and Septoria, check stems for late blight water-soaking",
+      "Maintain consistent drip irrigation and mulch \u2014 reduces most soilborne and splash-spread diseases simultaneously",
+      "Keep records of disease history in each field \u2014 fields with late blight or bacterial wilt history need different management than clean fields"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Cashew__anthracnose": {
+    "common_name": "Cashew Anthracnose",
+    "cause": "Fungal pathogen Colletotrichum gloeosporioides \u2014 the most economically damaging cashew disease worldwide; overwinters in infected plant debris and mummified fruit; spreads rapidly by rain splash and wind during warm humid conditions 25-30\u00b0C",
+    "severity": "high",
+    "symptoms": "Dark brown to black water-soaked lesions on young leaves, shoots, panicles, and developing nuts; infected young leaves curl, shrivel, and die; black lesions on panicles cause flower drop and massive yield loss; infected nuts develop sunken dark lesions and drop prematurely; in humid conditions salmon-pink spore masses visible on lesion surface",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) every 10-14 days beginning at early flush emergence \u2014 new flush and panicles are the most susceptible stages",
+      "Remove and destroy all infected shoots, panicles, and mummified nuts immediately \u2014 do not leave infected material on or under the tree",
+      "Apply neem oil (5ml per litre + 2ml soap per litre) every 7 days as supplemental spray during high humidity periods",
+      "Prune trees to open canopy after harvest \u2014 improves air circulation and reduces humidity that the pathogen requires"
+    ],
+    "chemical_treatment": [
+      "Mancozeb 75WP \u2014 2.5g per litre; begin at early bud emergence and apply every 10 days through fruit set; most economical option; pre-harvest interval 7 days",
+      "Carbendazim 50WP \u2014 1g per litre; systemic benzimidazole with curative activity against Colletotrichum; apply at first symptom detection; pre-harvest interval 7 days; WARNING: resistance to carbendazim is widespread in C. gloeosporioides populations \u2014 rotate with copper or mancozeb",
+      "Azoxystrobin (Amistar 250SC) \u2014 1ml per litre; highly effective strobilurin; apply at panicle emergence and repeat at full panicle; limit to 2 consecutive applications before rotating; pre-harvest interval 14 days",
+      "Copper oxychloride 50WP + carbendazim 12WP (combination) \u2014 copper 2g/L + carbendazim 0.5g/L; tank mix providing both protectant and curative activity; standard recommendation in major cashew-producing regions"
+    ],
+    "prevention": [
+      "Apply preventive copper spray at the first sign of new flush each season \u2014 do not wait for symptoms; by the time lesions appear infection is already established in the canopy",
+      "Harvest nuts promptly as they mature \u2014 do not leave mature nuts on the tree as they become infection sites",
+      "Maintain orchard hygiene \u2014 remove all crop debris, mummified nuts, and infected shoots immediately after each harvest season",
+      "Select planting material from certified anthracnose-tolerant cashew clones where available from your regional agricultural research institute"
+    ],
+    "recovery_time": "New flush and panicles emerging after a consistent spray program will be healthy; existing infected panicles will not recover \u2014 fruit set from infected panicles is lost",
+    "spread_risk": "Extremely high during warm humid periods when new flush coincides with rain \u2014 entire orchard can lose the season's panicle crop within 2-3 weeks without intervention"
+  },
+  "Cashew__gumosis": {
+    "common_name": "Cashew Gummosis (Gumosis)",
+    "cause": "Caused by a complex of fungal pathogens primarily Lasiodiplodia theobromae (also called Botryodiplodia theobromae) along with Phytophthora species \u2014 enters through wounds, pruning cuts, sunscald damage, and insect feeding sites; stress factors including drought, waterlogging, and nutrient deficiency predispose trees to infection",
+    "severity": "medium",
+    "symptoms": "Profuse gum exudation from bark of trunk and major branches \u2014 amber to dark brown sticky gum oozes from affected areas; bark beneath the gum is dark brown and water-soaked; affected bark eventually cracks, dries, and peels away exposing dead wood; cankers enlarge progressively girdling branches or the main trunk; girdled branches wilt and die (dieback); severely affected trees show crown dieback and overall decline",
+    "organic_treatment": [
+      "Scrape away all gum deposits and diseased bark with a clean sharp knife or blade \u2014 cut back to healthy cream-coloured wood; sterilise the tool with 70% alcohol between trees",
+      "Apply Bordeaux paste (thick paste made from 10g copper sulfate + 10g lime + minimum water) directly onto all scraped wound surfaces immediately after cleaning \u2014 this provides both physical protection and copper-based antimicrobial activity",
+      "Improve drainage around affected trees immediately \u2014 Phytophthora-related gummosis is strongly associated with waterlogged soils; create drainage channels if needed",
+      "Apply organic mulch away from the trunk (keep 30cm clear of bark) to maintain consistent soil moisture without waterlogging"
+    ],
+    "chemical_treatment": [
+      "Metalaxyl + mancozeb (Ridomil Gold MZ) \u2014 2.5g per litre soil drench around the root zone; targets Phytophthora component; apply 2-3 litres per tree; repeat every 3 months in high-risk wet seasons; pre-harvest interval 14 days",
+      "Copper oxychloride 50WP \u2014 5g per litre; paint or spray directly onto scraped wound surfaces after cleaning; provides protective and bactericidal/fungicidal barrier; reapply after heavy rain",
+      "Thiophanate-methyl (Topsin-M 70WP) \u2014 2g per litre; apply as wound paint after bark removal; systemic activity against Lasiodiplodia; mix with copper paste for broader spectrum",
+      "Fosetyl-aluminium (Aliette 80WP) \u2014 3g per litre; systemic against Phytophthora; foliar spray taken up and translocated to roots; apply every 60 days during wet season; pre-harvest interval 21 days"
+    ],
+    "prevention": [
+      "Avoid all unnecessary wounds to the trunk and branches \u2014 gummosis pathogens are wound pathogens and cannot infect healthy intact bark",
+      "Apply copper paste immediately to all pruning cuts regardless of size \u2014 never leave an unprotected cut on a cashew tree",
+      "Maintain adequate soil fertility particularly potassium and calcium \u2014 deficient trees are far more susceptible to bark infection",
+      "Do not plant cashew in low-lying waterlogged areas \u2014 site selection is the most important prevention tool for Phytophthora gummosis",
+      "Control bark-boring insects (Plocaederus ferrugineus stem borer) which create entry wounds for gummosis pathogens \u2014 apply chlorpyrifos paste to trunk if borers are present"
+    ],
+    "recovery_time": "Individual cankers stabilise within 4-6 weeks of treatment if caught before girdling; trees with girdled main trunk rarely recover fully; early intervention is critical",
+    "spread_risk": "Moderate \u2014 spreads slowly within a tree over months to years; between-tree spread occurs via soil water movement and infected root contact in waterlogged conditions"
+  },
+  "Cashew__healthy": {
+    "common_name": "Healthy Cashew Leaf",
+    "cause": null,
+    "severity": "none",
+    "symptoms": "No disease detected \u2014 leaf appears healthy with normal dark green colour and no lesions, gum exudation, or deformations",
+    "organic_treatment": [],
+    "chemical_treatment": [],
+    "prevention": [
+      "Apply preventive copper spray (Bordeaux mixture 1%) at the start of each new flush emergence \u2014 new flush is the most susceptible stage for anthracnose infection which is the primary cashew disease",
+      "Inspect trees monthly for early gummosis signs (small gum beads on bark) and treat immediately \u2014 early intervention prevents canker expansion",
+      "Maintain orchard floor hygiene by removing fallen leaves, mummified nuts, and pruning debris which harbour disease inoculum between seasons",
+      "Ensure adequate soil nutrition with annual soil testing \u2014 balanced N-P-K with adequate calcium and magnesium maintains tree vigor and disease resistance"
+    ],
+    "recovery_time": null,
+    "spread_risk": "none"
+  },
+  "Cashew__leaf_miner": {
+    "common_name": "Cashew Leaf Miner",
+    "cause": "Insect pest \u2014 larvae of the moth Acrocercops syngramma (family Gracillariidae); adult moths lay eggs on young flush leaves; hatched larvae tunnel (mine) between the upper and lower leaf surfaces feeding on internal leaf tissue; most severe on young tender flush growth",
+    "severity": "medium",
+    "symptoms": "Characteristic silvery or whitish blister-like mines on young leaves following the leaf vein pattern; mines are irregular winding tunnels visible as raised blotchy patches on the leaf surface; severely mined leaves curl, blister, turn brown, and dry up; young flush may be almost entirely destroyed in heavy infestations; black frass (droppings) visible inside mines when held to light; damage confined to young flush \u2014 mature hardened leaves are not attacked",
+    "organic_treatment": [
+      "Apply neem oil (5ml per litre + 2ml insecticidal soap per litre) spray on young flush every 5-7 days \u2014 neem disrupts larval development and acts as oviposition deterrent for egg-laying adults",
+      "Apply spinosad (Tracer 45SC) \u2014 0.5ml per litre; derived from soil bacterium Saccharopolyspora spinosa; highly effective against lepidopteran leaf miners; pre-harvest interval 1 day; safe to most beneficial insects",
+      "Remove and destroy heavily mined young shoots \u2014 reduces larval population before adults emerge and lay eggs on the next flush",
+      "Monitor adult moth activity with pheromone traps and time sprays to coincide with peak egg-laying periods"
+    ],
+    "chemical_treatment": [
+      "Imidacloprid (Confidor 200SL) \u2014 0.5ml per litre; systemic neonicotinoid taken up by the plant; larvae feeding on treated tissue are killed; apply at bud burst before mines appear; pre-harvest interval 21 days; DO NOT apply during flowering \u2014 bee toxicity risk",
+      "Chlorpyrifos 20EC \u2014 2ml per litre; contact and stomach poison; spray on young flush at first sign of adult moth activity or egg hatch; pre-harvest interval 21 days; apply in evening when bees are not active",
+      "Lambda-cyhalothrin (Karate 5EC) \u2014 0.5ml per litre; pyrethroid contact insecticide; effective against early instar larvae before they enter the leaf; apply at flush emergence; pre-harvest interval 7 days",
+      "Abamectin (Vertimec 18EC) \u2014 1ml per litre; translaminar activity penetrates leaf tissue to reach mining larvae; most effective option once larvae are inside the leaf; pre-harvest interval 7 days"
+    ],
+    "prevention": [
+      "Time insecticide applications to coincide with flush emergence \u2014 this is the only window when eggs and newly hatched larvae on the leaf surface can be controlled; once larvae enter the leaf contact insecticides are ineffective",
+      "Monitor for adult moths using light traps or pheromone traps \u2014 increased trap catch signals imminent egg laying on the next flush",
+      "Encourage natural parasitoid wasps (Sympiesis species) by avoiding broad-spectrum insecticides outside of essential spray timings",
+      "Maintain tree vigor \u2014 vigorous trees produce faster-hardening flush that is less susceptible to leaf miner attack; stressed trees produce slow-hardening flush that remains susceptible longer"
+    ],
+    "recovery_time": "Damaged flush does not recover \u2014 it will brown and drop; subsequent healthy flush will emerge after effective treatment; trees recover within 4-6 weeks with new clean growth",
+    "spread_risk": "High during flush periods \u2014 adult moths are highly mobile and can infest all trees in an orchard simultaneously when conditions favour large adult populations"
+  },
+  "Cashew__red_rust": {
+    "common_name": "Cashew Red Rust (Algal Leaf Spot)",
+    "cause": "NOT a fungal disease \u2014 caused by the parasitic green alga Cephaleuros virescens; the only alga known to parasitise plant tissue directly; thrives in warm humid tropical conditions with high rainfall; more common on older neglected trees with dense canopy",
+    "severity": "low",
+    "symptoms": "Circular to irregular rusty-red or orange-red velvety felt-like patches on the upper surface of mature leaves \u2014 the orange-red colour comes from the alga's reproductive structures (sporangiophores); patches 5-20mm diameter with irregular edges; severely affected leaves may yellow and drop prematurely; can also infect young stems and branches causing rough rusty patches on bark; rarely causes serious economic damage in well-managed orchards but indicates poor canopy management",
+    "organic_treatment": [
+      "Apply copper-based Bordeaux mixture (10g copper sulfate + 10g lime per litre) every 21 days \u2014 copper is highly effective against algal pathogens; 2-3 applications during the wet season are usually sufficient to control the outbreak",
+      "Prune the tree canopy to improve light penetration and air circulation \u2014 Cephaleuros thrives in shaded humid conditions within dense canopies; opening the canopy often eliminates the problem without chemical treatment",
+      "Remove and destroy heavily infected leaves during pruning \u2014 reduces algal population on the tree"
+    ],
+    "chemical_treatment": [
+      "Copper oxychloride 50WP \u2014 3g per litre; spray on infected leaves and stems every 21 days for 2-3 applications; copper directly kills the algal cells; pre-harvest interval 7 days; this is the primary and usually sufficient treatment",
+      "Copper hydroxide 77WP \u2014 2g per litre; slightly more soluble than copper oxychloride; good coverage on the waxy leaf surface; add 0.5ml per litre spreader-sticker for better adhesion to waxy cashew leaves; pre-harvest interval 0 days",
+      "Mancozeb 75WP \u2014 2.5g per litre; has some activity against algal pathogens; useful as tank mix with copper for simultaneous control of red rust and fungal diseases; pre-harvest interval 7 days",
+      "NOTE: Unlike true fungal diseases, red rust rarely justifies a dedicated chemical program in otherwise healthy orchards \u2014 if copper is already being sprayed for anthracnose management it will simultaneously control red rust"
+    ],
+    "prevention": [
+      "Annual canopy pruning to maintain open tree architecture \u2014 red rust is primarily a problem of overcrowded dense canopies with poor air circulation and light penetration; well-pruned trees rarely develop significant red rust",
+      "Avoid excessive nitrogen fertilisation which promotes dense vegetative growth that creates ideal conditions for algal growth",
+      "The copper spray program for anthracnose management (applied at flush emergence) provides simultaneous protection against red rust \u2014 no additional sprays are usually needed if anthracnose is managed correctly",
+      "Maintain tree spacing at planting \u2014 overcrowded orchards develop red rust pressure faster than properly spaced ones"
+    ],
+    "recovery_time": "Algal patches stop expanding within 2 weeks of copper treatment; existing patches dry and flake off within 3-4 weeks; trees recover fully",
+    "spread_risk": "Low \u2014 spreads slowly by rain splash and wind; does not cause the rapid devastating losses seen with anthracnose; most significant in neglected high-density orchards during wet seasons"
+  }
+}

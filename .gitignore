@@ -1,0 +1,39 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Machine learning model weights
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+
+# Local datasets and user-generated data
+data/
+datasets/
+uploads/
+logs/
+*.log
+*.sqlite
+*.db
+
+# Testing and notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store

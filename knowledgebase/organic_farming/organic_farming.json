@@ -1,0 +1,256 @@
+{
+  "bell pepper": {
+    "crop": "Bell pepper",
+    "guidance": "Mulch warm soil with clean straw to reduce weeds and soil splash.",
+    "field_practice": "Rotate the bed away from peppers, potatoes and tomatoes. Remove spoiled fruit during picking.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Peppers",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+      }
+    ]
+  },
+  "blueberry": {
+    "crop": "Blueberry",
+    "guidance": "Keep a surface mulch of pine needles or suitable wood chips to protect shallow roots.",
+    "field_practice": "Hand weed through gaps in the mulch and remove spoiled berries as you pick.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Blueberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-blueberries-in-the-home-garden"
+      }
+    ]
+  },
+  "cashew": {
+    "crop": "Cashew",
+    "guidance": "Use local organic mulch on bare ground to conserve moisture and protect the soil.",
+    "field_practice": "Where suitable, maintain a low legume cover between rows. Keep it from competing with young grafts.",
+    "sources": [
+      {
+        "title": "NABARD · Cashew cultivation",
+        "url": "https://agritech.tnau.ac.in/banking/nabard_pdf/Plantation%20and%20Horticulture/2.%20Cashewnut_Cultivation.pdf"
+      }
+    ]
+  },
+  "orange": {
+    "crop": "Orange",
+    "guidance": "Ask about short-duration pulses between rows in a young orchard where space and water permit.",
+    "field_practice": "Keep intercrops away from the trunk. Remove fallen spoiled fruit and inspect new shoots regularly.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      }
+    ]
+  },
+  "raspberry": {
+    "crop": "Raspberry",
+    "guidance": "Apply a loose surface mulch of clean leaves or wood chips to limit weeds.",
+    "field_practice": "Remove weeds early, support canes off the ground and collect spoiled berries during each picking.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Raspberries",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-raspberries-in-the-home-garden"
+      },
+      {
+        "title": "University of Minnesota Extension · Water and nutrients for raspberries",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/raspberry-farming/irrigation-and-nutrient-management-for-raspberries"
+      }
+    ]
+  },
+  "soybean": {
+    "crop": "Soybean",
+    "guidance": "Use a suitable preceding green manure when the planting calendar allows.",
+    "field_practice": "Plan early hand weeding between rows. Check the crop after heavy rain for soil erosion and weed escapes.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Soybean growth stages",
+        "url": "https://extension.umn.edu/agriculture/crop-production/soybean/soybean-growth-stages"
+      }
+    ]
+  },
+  "squash": {
+    "crop": "Squash",
+    "guidance": "Lay clean straw on warmed soil to suppress weeds and keep fruit off damp ground.",
+    "field_practice": "Weed shallowly around seedlings. Keep flowering plants accessible to bees and remove spoiled fruit.",
+    "sources": [
+      {
+        "title": "University of Minnesota Extension · Summer squash",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini"
+      }
+    ]
+  },
+  "strawberry": {
+    "crop": "Strawberry",
+    "guidance": "Use clean straw mulch to suppress weeds and keep ripening berries off the soil.",
+    "field_practice": "Keep crowns free of mulch. Remove spoiled berries promptly and avoid splashing water onto fruit.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      }
+    ]
+  },
+  "tomato": {
+    "crop": "Tomato",
+    "guidance": "Place clean straw beneath established plants to reduce soil splash onto leaves.",
+    "field_practice": "Rotate with crops outside the tomato and potato family. Remove volunteer tomatoes between crops.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      }
+    ]
+  },
+  "maize": {
+    "crop": "Maize",
+    "guidance": "Work mature compost into the field before sowing. Count it in the nutrient plan.",
+    "field_practice": "Ask whether a pulse such as green gram fits your local maize system. Leave room for early hand weeding.",
+    "biofertilizers": "Ask a local extension adviser which biofertilizers are suitable for this crop and soil. Check the product label and certification rules.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "ICAR · Crop residue management",
+        "url": "https://icar.gov.in/sites/default/files/2022-06/Ex-Situ-Crop-Residue-Management.pdf"
+      },
+      {
+        "title": "ICAR · Biofertilizers",
+        "url": "https://icar.gov.in/sites/default/files/2022-06/ICAR-technologies-Biofertilizers.pdf"
+      }
+    ]
+  },
+  "potato": {
+    "crop": "Potato",
+    "guidance": "Rotate the bed away from tomato, pepper and other related crops. Start with certified seed tubers.",
+    "field_practice": "Keep tubers covered by earthing up. Remove volunteer potato plants in the next crop.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Vegetable crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Potatoes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes"
+      },
+      {
+        "title": "University of Minnesota Extension · Early blight",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+      }
+    ]
+  },
+  "apple": {
+    "crop": "Apple",
+    "guidance": "Use clean straw or grass mulch to slow moisture loss and suppress weeds.",
+    "field_practice": "Leave a gap around the trunk. Check beneath the mulch for weeds and signs of rodent damage.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Apples",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-apples"
+      }
+    ]
+  },
+  "grape": {
+    "crop": "Grape",
+    "guidance": "Consider mature compost for young vines after reviewing growth and soil results.",
+    "field_practice": "Clear fallen berries and old leaves beneath the trellis. In cold soils, discuss mulch timing before covering the vine row.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Grapes",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-grapes-in-the-home-garden"
+      }
+    ]
+  },
+  "peach": {
+    "crop": "Peach",
+    "guidance": "Apply a surface layer of mature compost or wood chips around young trees, leaving the trunk clear.",
+    "field_practice": "Hand weed near the tree and renew mulch where grass is returning. Keep the trunk base dry.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Fruit crops",
+        "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      }
+    ]
+  },
+  "cherry": {
+    "crop": "Cherry",
+    "guidance": "Use organic mulch for weed suppression and hand weed close to young trees.",
+    "field_practice": "Keep mulch away from bark. Inspect ripening fruit regularly and remove spoiled fruit from the orchard floor.",
+    "sources": [
+      {
+        "title": "National Horticulture Board · Cherry",
+        "url": "https://www.nhb.gov.in/NHBDPR/Cherry_DPR.pdf"
+      },
+      {
+        "title": "University of Minnesota Extension · Stone fruits",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+      }
+    ]
+  },
+  "rice": {
+    "crop": "Rice",
+    "guidance": "Where the planting calendar allows, grow dhaincha as green manure before rice.",
+    "field_practice": "Allow incorporated material time to break down before transplanting. Ask how to credit it in the nutrient plan.",
+    "biofertilizers": "Ask a local extension adviser which biofertilizers are suitable for this crop and soil. Check the product label and certification rules.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Kharif crops",
+        "url": "https://www.skuast.org/admin/backend/news/1646993885pop-kharif.pdf.pdf"
+      },
+      {
+        "title": "ICAR · Crop residue management",
+        "url": "https://icar.gov.in/sites/default/files/2022-06/Ex-Situ-Crop-Residue-Management.pdf"
+      },
+      {
+        "title": "ICAR · Biofertilizers",
+        "url": "https://icar.gov.in/sites/default/files/2022-06/ICAR-technologies-Biofertilizers.pdf"
+      }
+    ]
+  },
+  "wheat": {
+    "crop": "Wheat",
+    "guidance": "Plan for rice straw before sowing wheat. Options include suitable residue-handling drills or composting collected straw.",
+    "field_practice": "Check for even emergence across residue patches. Ask about a locally suitable rotation that includes a pulse.",
+    "biofertilizers": "Ask a local extension adviser which biofertilizers are suitable for this crop and soil. Check the product label and certification rules.",
+    "sources": [
+      {
+        "title": "SKUAST-Jammu · Rabi crops",
+        "url": "https://www.skuast.org/admin/backend/news/1693218114POP%20Rabi%20POP%202020%20SKUAST-Jammu.pdf.pdf"
+      },
+      {
+        "title": "ICAR · Crop residue management",
+        "url": "https://icar.gov.in/sites/default/files/2022-06/Ex-Situ-Crop-Residue-Management.pdf"
+      },
+      {
+        "title": "ICAR · Biofertilizers",
+        "url": "https://icar.gov.in/sites/default/files/2022-06/ICAR-technologies-Biofertilizers.pdf"
+      }
+    ]
+  }
+}

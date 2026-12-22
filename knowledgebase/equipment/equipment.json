@@ -1,0 +1,119 @@
+{
+  "module_status": "reference",
+  "note": "Check the FARMS service for custom hiring centres in your area. Confirm the rate, date and operator with the centre. This guide has no live rental listings.",
+  "hiring_service": {
+    "title": "Find a custom hiring centre on FARMS",
+    "url": "https://agrimachinery.nic.in/Index/farmsapp"
+  },
+  "items": [
+    {
+      "name": "Seed drill",
+      "category": "Sowing",
+      "crops": [
+        "Wheat"
+      ],
+      "use": "Places seed in rows at a consistent depth.",
+      "check": "Ask which drill can work in your field’s soil and remaining rice straw.",
+      "sources": [
+        {
+          "title": "SKUAST-Jammu · Rabi crops",
+          "url": "https://www.skuast.org/admin/backend/news/1693218114POP%20Rabi%20POP%202020%20SKUAST-Jammu.pdf.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Manual rice transplanter",
+      "category": "Planting",
+      "crops": [
+        "Rice"
+      ],
+      "use": "Places young rice seedlings in rows in a prepared field.",
+      "check": "Check that the machine takes the type of seedling mat you have raised.",
+      "sources": [
+        {
+          "title": "TNAU · Rice transplanter",
+          "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_fmp_sowing_rice_transplanter.html"
+        }
+      ]
+    },
+    {
+      "name": "Maize husker sheller",
+      "category": "Post-harvest",
+      "crops": [
+        "Maize"
+      ],
+      "use": "Removes husks and separates grain from harvested cobs.",
+      "check": "Confirm cob moisture requirements and the power source with the operator.",
+      "sources": [
+        {
+          "title": "TNAU · Maize husker sheller",
+          "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_fmp_harvesting_maize_husk_sheller.html"
+        }
+      ]
+    },
+    {
+      "name": "Combine harvester",
+      "category": "Harvesting",
+      "crops": [
+        "Wheat"
+      ],
+      "use": "Cuts the standing crop, threshes it and separates the grain.",
+      "check": "Check field access, travel charges and how the straw will be handled.",
+      "sources": [
+        {
+          "title": "SKUAST-Jammu · Rabi crops",
+          "url": "https://www.skuast.org/admin/backend/news/1693218114POP%20Rabi%20POP%202020%20SKUAST-Jammu.pdf.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Drip irrigation system",
+      "category": "Irrigation",
+      "crops": [
+        "Tomato",
+        "Grape",
+        "Apple",
+        "Peach",
+        "Cherry"
+      ],
+      "use": "Supplies water near the roots through emitters along the row.",
+      "check": "Ask about the water supply, filter, emitter spacing and row layout.",
+      "sources": [
+        {
+          "title": "SKUAST-Jammu · Fruit crops",
+          "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+        },
+        {
+          "title": "SKUAST-Jammu · Vegetable crops",
+          "url": "https://www.skuast.org/admin/backend/news/1693218037POP%20Vegetable%20POP%202020.pdf.pdf"
+        },
+        {
+          "title": "National Horticulture Board · Cherry",
+          "url": "https://www.nhb.gov.in/NHBDPR/Cherry_DPR.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Pruning shears",
+      "category": "Orchard care",
+      "crops": [
+        "Apple",
+        "Grape",
+        "Cherry",
+        "Peach"
+      ],
+      "use": "Cuts small shoots when training and pruning trees or vines.",
+      "check": "Check the cutting capacity. Confirm pruning time for the variety with a local adviser.",
+      "sources": [
+        {
+          "title": "SKUAST-Jammu · Fruit crops",
+          "url": "https://skuast.org/admin/backend/news/1693217860POP%20Fruit%20Science%202020.pdf.pdf"
+        },
+        {
+          "title": "University of Minnesota Extension · Stone fruits",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden"
+        }
+      ]
+    }
+  ]
+}
