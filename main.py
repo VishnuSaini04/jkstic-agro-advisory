@@ -58,6 +58,7 @@ def home(request: Request):
         "guide_crop_key": guide_crop_key,
         "guide_conditions": {guide_crop_key(name): labels for name, labels in screening.items()},
         "label_count": len(class_names),
+        "storage_backend": settings.storage_backend,
         "guide_crops": {guide: crops_index(guide) for guide in GUIDES},
         "max_bytes": settings.max_upload_bytes,
         "max_pixels": settings.max_image_pixels,

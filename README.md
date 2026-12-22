@@ -57,11 +57,10 @@ Use local soil testing for fertilizer rates.
 
 After a successful or uncertain scan, **Give feedback** passes the screening
 UUID through the existing `image_id` field of `POST /feedback`. The page
-prevents a second submission for that scan while it stays open. Database
-constraints and authenticated reviews are future work. **Print / save PDF**
+prevents a second submission for that scan while it stays open. Supabase
+also enforces a single rating per prediction. **Print / save PDF**
 opens the browser's print dialog. PDF availability depends on the device.
-Predictions and feedback use local JSONL files in `backend/database/`.
-Container replacement can discard these files.
+Container replacement can discard records stored in local mode.
 
 Before public deployment, verify the website usage rights for the supplied
 field photo. The matching [Vecteezy listing](https://www.vecteezy.com/photo/7520273-green-rice-field-with-cottages-and-early-morning-trees)
@@ -96,6 +95,142 @@ BOTTOM RIGHT at 83.33% x 75%: a small open cream field notebook with a green cov
 Plain transparent background with true alpha. Keep everything wholly inside its own cell. No glow, border, or frame.
 ```
 </details>
+
+## Step 8 — Supabase storage
+
+The default `local` mode writes JSONL files under `backend/database/`.
+Switching to `supabase` sends new scan summaries and feedback to PostgreSQL
+through the Supabase Data API. Older local records stay on your computer.
+The crop guides continue to use the JSON knowledge base.
+
+### 1. Choose one way to create the tables
+
+Open the [Supabase dashboard](https://supabase.com/dashboard) and check the
+project and branch shown in the top bar. A GitHub link alone does not give
+FastAPI access to the database. Check **Project Settings → Integrations →
+GitHub** before pushing. This repository uses working directory `.`.
+
+Review the [migration](supabase/migrations/20261222000000_screening_storage.sql).
+It creates four new tables. Check Table Editor for existing tables with the
+same names first. If they exist, compare the schemas before continuing.
+
+| Table | Purpose |
+| --- | --- |
+| `profiles` | Links a future user, expert or administrator to Supabase Auth. |
+| `predictions` | Uses the scan UUID as its primary key. Stores the best class and score and a small list of matches. |
+| `feedback` | Links one rating and optional comments and location to a prediction. |
+| `expert_reviews` | Reserves separate review records for a future authenticated expert workflow. |
+
+- **GitHub deployment enabled** — A push or merge to the configured production
+  branch can run pending migrations. Review the change before pushing, then
+  verify the deployment in Supabase. Skip the manual SQL step.
+- **Manual SQL Editor** — Keep automatic production deployment off. In
+  PowerShell, copy the SQL with the command below. In the correct project,
+  choose **SQL Editor → New query**, paste the SQL, review it and run once.
+  This route does not register a CLI migration version. Reconcile migration
+  history before enabling automatic deployment later.
+
+```powershell
+Get-Content -Raw -Encoding UTF8 -LiteralPath .\supabase\migrations\20261222000000_screening_storage.sql | Set-Clipboard
+```
+
+Check the four tables in Table Editor. The migration enables row level
+security, revokes direct access for browser roles, and grants the backend
+role inserts on the required prediction and feedback columns. The app has
+no public history reader. Neither a scan ID nor an API key establishes user
+identity. Until login is added, anyone with a valid scan ID could submit the
+first rating for it. Treat scan IDs as private. Expert and profile writes
+are outside this step.
+
+### 2. Start the backend from PowerShell
+
+Confirm the Data API is enabled for the public schema. Copy the project URL
+from the project home page. Under **Project Settings → API Keys**, use a
+dedicated backend secret key starting with `sb_secret_`. Keep the key in the
+server process. Never paste it into chat, GitHub, HTML, screenshots or a
+command line. The application reads process environment variables at startup.
+`.env.example` documents the names and is not loaded automatically.
+
+Run from the project root in a fresh PowerShell session. The URL prompt takes
+the HTTPS project URL without a path. Paste the key only at the masked prompt.
+If the existing server occupies port 8000, stop it with Ctrl+C first.
+
+```powershell
+$env:SUPABASE_URL = Read-Host 'Supabase project URL'
+$secret = Read-Host 'Supabase server secret key' -AsSecureString
+try {
+    $env:SUPABASE_KEY = [System.Net.NetworkCredential]::new('', $secret).Password
+    $env:STORAGE_BACKEND = 'supabase'
+    .\.venv\Scripts\python.exe -B -m uvicorn main:app --host 127.0.0.1 --port 8000
+} finally {
+    Remove-Item Env:SUPABASE_KEY, Env:SUPABASE_URL, Env:STORAGE_BACKEND -ErrorAction SilentlyContinue
+    $secret.Dispose()
+}
+```
+
+The process uses the installed HTTPX client. No Supabase SDK or database
+password is needed. Set `MODEL_VERSION` before startup only when you know
+which trained checkpoint version is running. Otherwise the field is null.
+To return to local mode, stop this server and start the application in a
+fresh terminal with `STORAGE_BACKEND=local`.
+
+### 3. Verify a real write
+
+In a second PowerShell window, check the active mode.
+
+```powershell
+Invoke-RestMethod -Uri 'http://127.0.0.1:8000/health' | Select-Object status, model_status, storage_backend
+```
+
+The health response shows configuration only. To verify persistence, open
+the [leaf scanner](http://127.0.0.1:8000/#detect), run one accepted or
+uncertain scan, note its scan ID and submit one rating with no personal
+information. In SQL Editor replace the placeholder with that ID.
+
+```sql
+select p.id, p.created_at, p.confidence_level, f.feedback_type
+from public.predictions as p
+left join public.feedback as f on f.prediction_id = p.id
+where p.id = 'PASTE-SCAN-UUID-HERE'::uuid;
+```
+
+Expect one row and the chosen feedback type. A rejected image has no scan
+ID. The following read-only check should show four rows with RLS enabled
+and no anonymous or signed-in client privileges.
+
+```sql
+select relname, relrowsecurity,
+       has_any_column_privilege('anon', oid, 'SELECT, INSERT, UPDATE') as anon_access,
+       has_any_column_privilege('authenticated', oid, 'SELECT, INSERT, UPDATE') as client_access
+from pg_class
+where relnamespace = 'public'::regnamespace
+  and relname in ('profiles', 'predictions', 'feedback', 'expert_reviews');
+```
+
+### Failure handling and retention
+
+- Only the server sends an API key. Photos, filenames, heatmaps and treatment
+  text are excluded from scan history. For uncertain or multiple results the
+  single crop, diagnosis and health fields are null. The top model class
+  remains available as a score label.
+- A write failure leaves the screening result visible with
+  `history_saved=false`. Feedback is unavailable for that scan. Failed
+  Supabase writes never switch to local files. A timeout can leave the final
+  database state unknown. Check the scan ID before retrying.
+- Feedback requires a matching ID and one of the four website ratings. In
+  Supabase mode, a missing or duplicate scan returns HTTP 409. A storage
+  outage returns HTTP 503. Comments are limited to 500 characters.
+- There is no automatic expiry. Operators retain records until they choose
+  to remove them. Deleting a prediction also removes linked feedback and
+  reviews. Removing a profile clears its links to stored scans and reviews.
+  Review retention and privacy requirements before accepting public data.
+- Run `.\.venv\Scripts\python.exe -B -m pytest -q -p no:cacheprovider` in
+  local mode. Tests simulate database responses and do not prove a hosted
+  connection.
+
+See the Supabase guides on [GitHub deployments](https://supabase.com/docs/guides/deployment/branching/github-integration),
+[server keys](https://supabase.com/docs/guides/getting-started/api-keys)
+and [Data API grants](https://supabase.com/docs/guides/api/securing-your-api).
 
 ## Installation
 Use Python 3.11 for the Docker CPU build. Docker and local FastAPI use the
@@ -182,7 +317,7 @@ then open [the homepage](http://127.0.0.1:8000/). Stop the preview with Ctrl+C.
 
 1. Check the navigation and all six topics at desktop and phone widths. Try wheat under fertilizers and rice under organic farming.
 2. Choose **Scan a leaf**. Try drag-and-drop, browsing, an invalid file and changing the photo during analysis.
-3. With representative leaf photos, compare the original and heatmap, inspect the scores and open print preview. Completed scans write local history. Submitting feedback also creates a local record.
+3. With representative leaf photos, compare the original and heatmap, inspect the scores and open print preview. Verify completed scans and feedback in the configured storage backend.
 4. Check camera capture on a phone during the HTTPS demonstration. The local address above only serves the computer running the app.
 
 ## Model Placement

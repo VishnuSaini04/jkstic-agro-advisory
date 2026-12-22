@@ -41,6 +41,7 @@ class PredictionCard(BaseModel):
 
 class PredictResponse(BaseModel):
     prediction_id: UUID4
+    history_saved: bool
     status: Literal["success", "uncertain"]
     message: str | None = None
     predicted_class: str

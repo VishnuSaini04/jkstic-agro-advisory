@@ -17,4 +17,6 @@ uvicorn==0.47.0
 pydantic==2.13.4
 python-multipart==0.0.29
 Jinja2==3.1.6
+# Supabase REST writes and FastAPI's TestClient
+httpx==0.28.1
 

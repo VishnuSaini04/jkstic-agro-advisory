@@ -190,7 +190,7 @@
           <div id="loading" role="status" hidden><span class="spinner"></span> Analysing leaf…</div>
           <button id="reset" class="button secondary">Change photo</button>
         </div>
-        <p class="privacy">{{ icon('shield') }} We save the scan result without your photo or filename.</p>
+        <p class="privacy">{{ icon('shield') }} We save scan summaries {{ 'in Supabase' if storage_backend == 'supabase' else 'on this server' }} without your photo or filename.</p>
       </div>
       <aside id="tips" class="panel">
         <h2>Tips for a clear photo</h2>
@@ -242,7 +242,7 @@
       </select>
     </label>
     <label>Comments (optional)<textarea name="remarks" rows="3" maxlength="500" placeholder="What did you notice on the plant?"></textarea></label>
-    <p class="privacy">Feedback is stored locally with this scan ID. Please leave out personal information.</p>
+    <p class="privacy">Feedback is saved {{ 'in Supabase' if storage_backend == 'supabase' else 'on this server' }} with this scan ID. Please leave out personal information.</p>
     <button class="button primary" type="submit">Send feedback</button>
   </form>
 </dialog>
@@ -661,15 +661,18 @@ function showResult(data) {
   if (data.prediction_id && ['success','uncertain'].includes(data.status)) {
     screening = data;
     byId('reset').textContent = 'Analyse another photo';
+    if (data.history_saved === false) {
+      html += '<p class="notice">We could not confirm this scan was saved. You can still print the result. Feedback is unavailable for this scan.</p>';
+    }
     html += `<p class="privacy">Scan ID · ${escapeText(data.prediction_id)}</p>
       <div class="action-btns">
-        <button id="rate" class="button primary">${icon('chat')} Give feedback</button>
+        ${data.history_saved === false ? '' : `<button id="rate" class="button primary">${icon('chat')} Give feedback</button>`}
         <button id="print" class="button secondary">${icon('print')} Print / save PDF</button>
       </div>`;
   }
   result.innerHTML = html;
   if (screening) {
-    byId('rate').onclick = openFeedback;
+    if (byId('rate')) byId('rate').onclick = openFeedback;
     byId('print').onclick = () => window.print();
   }
   byId('tips').hidden = true;
@@ -686,9 +689,12 @@ let sending = false;
 let ratedId;
 function openFeedback() {
   const sent = screening && ratedId === screening.prediction_id;
-  byId('feedbackScan').hidden = Boolean(screening);
-  feedbackForm.hidden = !screening || sent;
+  const unavailable = screening?.history_saved === false || screening?.feedbackClosed;
+  byId('feedbackScan').hidden = Boolean(screening) && !unavailable;
+  feedbackForm.hidden = !screening || sent || unavailable;
   feedbackContext.textContent = !screening ? 'Complete a leaf scan to share feedback on its result.'
+    : screening.feedbackClosed ? 'This scan is unavailable or already has feedback. You can submit feedback for a new scan.'
+    : unavailable ? 'We could not confirm this scan was saved. Try another scan to give feedback.'
     : sent ? 'Thanks. Your feedback for this scan has been saved.'
     : screening.uncertain ? 'Your latest scan had low confidence.' : screening.readable_label;
   feedback.showModal();
@@ -697,7 +703,7 @@ document.querySelectorAll('[data-feedback]').forEach(button => button.onclick = 
 byId('feedbackScan').onclick = () => feedback.close();
 feedbackForm.onsubmit = async event => {
   event.preventDefault();
-  if (!screening || sending || ratedId === screening.prediction_id) return;
+  if (!screening || screening.history_saved === false || screening.feedbackClosed || sending || ratedId === screening.prediction_id) return;
   const current = screening;
   const submit = feedbackForm.querySelector('button');
   sending = submit.disabled = true;
@@ -707,6 +713,15 @@ feedbackForm.onsubmit = async event => {
   };
   try {
     const response = await fetch('/feedback', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)});
+    if (response.status === 409) {
+      current.feedbackClosed = true;
+      if (current === screening) {
+        feedbackContext.textContent = 'This scan is unavailable or already has feedback. You can submit feedback for a new scan.';
+        feedbackForm.hidden = true;
+        byId('feedbackScan').hidden = false;
+      }
+      return;
+    }
     if (!response.ok || (await response.json()).status !== 'saved') throw new Error('Could not save feedback');
     ratedId = current.prediction_id;
     if (current === screening) {

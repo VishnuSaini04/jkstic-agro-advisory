@@ -18,6 +18,9 @@ __pycache__/
 *.ckpt
 
 # Local datasets and user-generated data
+backend/database/*.jsonl
+supabase/.temp/
+supabase/.branches/
 data/
 datasets/
 uploads/

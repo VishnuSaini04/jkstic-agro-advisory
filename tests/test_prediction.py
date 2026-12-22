@@ -83,6 +83,7 @@ def test_unified_prediction_response(monkeypatch, threshold, expected):
     assert r.status_code == 200
     result = r.json()
     assert result['status'] == expected
+    assert result['history_saved'] is True
     assert UUID(result['prediction_id']).version == 4
     assert result['count'] == len(result['predictions'])
     assert result['multi_leaf'] is False
@@ -93,12 +94,16 @@ def test_unified_prediction_response(monkeypatch, threshold, expected):
     assert 'filename' not in logs[0]
     assert 'heatmap' not in json.dumps(logs[0])
     if expected == 'uncertain':
+        assert logs[0]['crop_name'] is logs[0]['is_healthy'] is logs[0]['disease_name'] is None
         assert result['uncertain'] and result['message']
         assert result['confidence_level'] == 'Low'
         assert result['predictions'] == logs[0]['matches'] == []
         assert result['advisory']['condition'] == 'Uncertain condition'
     else:
         card = result['predictions'][0]
+        assert logs[0]['crop_name'] == card['plant']
+        assert logs[0]['is_healthy'] == card['is_healthy']
+        assert logs[0]['disease_name'] == (None if card['is_healthy'] else card['disease'])
         assert card['raw_class'] == result['predicted_class']
         assert card['confidence'] == f"{result['confidence']:.1%}"
         assert card['confidence_score'] == result['confidence']
@@ -167,6 +172,7 @@ def test_distinct_matches_keep_best_region_and_its_own_ranking(monkeypatch):
     assert second["confidence_level"] == "Moderate"
     assert [call.kwargs["class_idx"] for call in generate.call_args_list] == [7, 35]
     assert len(logs) == 1 and len(logs[0]["matches"]) == 2
+    assert logs[0]["crop_name"] is logs[0]["disease_name"] is logs[0]["is_healthy"] is None
     for match, card in zip(logs[0]["matches"], result["predictions"]):
         assert match["raw_class"] == card["raw_class"] == card["top_3"][0]["class"]
         assert match["confidence"] == card["confidence_score"] == card["top_3"][0]["confidence"]
@@ -181,11 +187,13 @@ def test_repeat_upload_gets_new_id_even_if_storage_fails(monkeypatch, caplog):
     files = {"file": ("photo.png", _sample_png(), "image/png")}
     first, second = [client.post("/predict", files=files).json() for _ in range(2)]
     assert first["status"] == second["status"] == "uncertain"
+    assert first["history_saved"] is second["history_saved"] is False
     assert first["prediction_id"] != second["prediction_id"]
     assert first["prediction_id"] in caplog.text
 
 
-def test_jsonl_appends_one_utc_record_without_changing_payload():
+def test_jsonl_appends_one_utc_record_without_changing_payload(monkeypatch):
+    monkeypatch.setattr(settings, 'storage_backend', 'local')
     store = Mock()
     store.open = mock_open()
     record = {"prediction_id": "sample", "count": 0}

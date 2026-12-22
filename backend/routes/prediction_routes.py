@@ -7,6 +7,7 @@ from backend.config import settings
 from backend.schemas.common import PredictionError, PredictResponse
 from backend.services.prediction_log_service import prediction_log_entry, save_prediction_log
 from backend.services.prediction_service import PredictionRejected, class_names, predict_image
+from backend.services.supabase_store import StorageUnavailable
 
 
 router = APIRouter()
@@ -51,7 +52,9 @@ def predict(file: UploadFile = File(...)):
 
     try:
         save_prediction_log(prediction_log_entry(result), settings.prediction_store)
-    except OSError:
+        result["history_saved"] = True
+    except (OSError, StorageUnavailable) as exc:
         # A temporary storage problem should not discard a completed screening.
-        logger.exception("Could not log prediction %s", result["prediction_id"])
+        result["history_saved"] = False
+        logger.warning("Could not log prediction %s (%s)", result["prediction_id"], type(exc).__name__)
     return result

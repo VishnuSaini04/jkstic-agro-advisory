@@ -12,6 +12,7 @@ def health():
         'status': 'ok',
         'message': 'Plant Disease Detector is running',
         'model_status': model_status,
+        'storage_backend': settings.storage_backend,
         'version': settings.version,
         'timestamp': datetime.now(timezone.utc).isoformat(),
     }
