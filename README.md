@@ -581,10 +581,50 @@ window spacing. Treatment information in `solutions.json` awaits expert review.
 ## Dataset/Training/Evaluation
 Training modules are scaffolded under `training/`; extend `train.py` and `evaluate.py` with your data pipeline and metrics.
 
-## Docker
-```bash
-docker compose up --build
+## Production preparation and Docker
+
+The Docker build includes the two PyTorch checkpoints listed under Model
+Placement. Commit both with the application so a fresh clone can build the
+same model version. Anyone with repository or image access can extract them.
+Keep other training checkpoints, ONNX exports and credentials out of Git.
+
+The Linux CPU container runs as UID 10001 with one Uvicorn worker. A single
+worker keeps staff sessions in one process and avoids duplicate model loads.
+The image defaults to production. Compose defaults to local development and
+publishes the app on loopback only. Its named volume keeps local history
+separate from the Windows checkout.
+
+### Local container check
+
+Use a new PowerShell window in the project root with Docker Compose available.
+These commands explicitly select local storage for this session.
+
+```powershell
+$env:APP_ENV = "development"
+$env:STORAGE_BACKEND = "local"
+$env:PORT = "8000"
+docker compose config --quiet
+docker compose up --build --detach --wait
+docker compose ps
+Invoke-RestMethod "http://127.0.0.1:$env:PORT/health"
+docker compose down
 ```
+
+Expect `status=ok`, `model_status=loaded` and `storage_backend=local`.
+The health check confirms application startup and model loading. It does
+not make a database request.
+
+### Hosting settings
+
+- Set `APP_ENV=production` and `STORAGE_BACKEND=supabase`. Use the host's
+  runtime settings for `SUPABASE_URL` and secret storage for `SUPABASE_KEY`.
+  Production startup rejects missing credentials and local storage.
+- Route traffic to the container's `PORT` (default 8000). Use HTTPS for the
+  public site. When a proxy terminates TLS, set `FORWARDED_ALLOW_IPS` to
+  trusted proxy addresses and have the proxy set the forwarded scheme.
+  The staff page rejects plain HTTP in production.
+- Set an upload limit at the proxy that allows 5 MiB plus multipart overhead.
+  Check memory during simultaneous scans and test staff login after deployment.
 
 ## Limitations
 AI-assisted screening only. Expert validation and field testing are mandatory.

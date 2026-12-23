@@ -11,6 +11,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 class Settings(BaseModel):
     model_config = ConfigDict(hide_input_in_errors=True)
     app_name: str = "JKSTIC Agro-Advisory API"
+    app_env: Literal["development", "production"] = "development"
     version: str = "0.1.0"
     model_path: Path = PROJECT_ROOT / "models/best_model.pth"
     class_names_path: Path = PROJECT_ROOT / "class_names.json"
@@ -34,10 +35,17 @@ class Settings(BaseModel):
         if backend == "supabase":
             options["supabase_url"] = os.getenv("SUPABASE_URL", "").strip().rstrip("/")
             options["supabase_key"] = os.getenv("SUPABASE_KEY", "").strip()
-        return cls(storage_backend=backend, model_version=os.getenv("MODEL_VERSION") or None, **options)
+        return cls(
+            app_env=os.getenv("APP_ENV", "development").strip().lower(),
+            storage_backend=backend,
+            model_version=os.getenv("MODEL_VERSION") or None,
+            **options,
+        )
 
     @model_validator(mode="after")
     def check_database(self):
+        if self.app_env == "production" and self.storage_backend != "supabase":
+            raise ValueError("Production requires STORAGE_BACKEND=supabase.")
         if self.storage_backend == "supabase":
             # Never forward the backend key to an arbitrary hostname or URL path.
             if not re.fullmatch(r"https://[a-z0-9]+\.supabase\.co", self.supabase_url):

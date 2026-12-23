@@ -4,6 +4,17 @@ services:
       context: .
       dockerfile: docker/Dockerfile
     ports:
-      - "8000:8000"
+      - "127.0.0.1:${PORT:-8000}:${PORT:-8000}"
     environment:
-      - PYTHONUNBUFFERED=1
+      APP_ENV: ${APP_ENV:-development}
+      PORT: ${PORT:-8000}
+      STORAGE_BACKEND: ${STORAGE_BACKEND:-local}
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_KEY: ${SUPABASE_KEY:-}
+      MODEL_VERSION: ${MODEL_VERSION:-}
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-127.0.0.1}
+    volumes:
+      - local-history:/app/backend/database
+
+volumes:
+  local-history:

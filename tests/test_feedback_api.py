@@ -119,6 +119,20 @@ def test_reject_unsafe_supabase_config(monkeypatch, url, key):
         assert key not in str(error.value)
 
 
+def test_production_requires_configured_database(monkeypatch):
+    monkeypatch.setenv("APP_ENV", "production")
+    monkeypatch.delenv("STORAGE_BACKEND", raising=False)
+    with pytest.raises(ValueError, match="Production requires"):
+        Settings.from_environment()
+    monkeypatch.setenv("STORAGE_BACKEND", "supabase")
+    monkeypatch.setenv("SUPABASE_URL", "https://example.supabase.co")
+    monkeypatch.setenv("SUPABASE_KEY", "")
+    with pytest.raises(ValueError, match="SUPABASE_KEY"):
+        Settings.from_environment()
+    monkeypatch.setenv("SUPABASE_KEY", "sb_secret_example")
+    assert Settings.from_environment().app_env == "production"
+
+
 def test_explicit_environment_selection(monkeypatch):
     monkeypatch.delenv('STORAGE_BACKEND', raising=False)
     monkeypatch.setenv('SUPABASE_URL', 'https://example.supabase.co/')

@@ -29,7 +29,7 @@ def page(request, code=200, **values):
 
 @staff_app.middleware("http")
 async def protect(request, call_next):
-    local = request.url.hostname in ("127.0.0.1", "localhost", "::1")
+    local = settings.app_env == "development" and request.url.hostname in ("127.0.0.1", "localhost", "::1")
     if request.url.scheme != "https" and not local:
         response = HTMLResponse("Use HTTPS to open staff access.", 403)
     elif request.method == "POST" and request.headers.get("origin") != f"{request.url.scheme}://{request.url.netloc}":

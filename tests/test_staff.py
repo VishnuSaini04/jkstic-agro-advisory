@@ -41,6 +41,15 @@ def test_anonymous_and_cross_site():
     assert "Enter as Demo Expert" in browser.get("/staff/").text
 
 
+def test_local_http_exception_is_development_only(monkeypatch):
+    browser = TestClient(app, base_url="http://localhost")
+    monkeypatch.setattr(settings, "app_env", "development")
+    assert browser.get("/staff/").status_code == 200
+    monkeypatch.setattr(settings, "app_env", "production")
+    assert browser.get("/staff/").status_code == 403
+    assert client().get("/staff/").status_code == 200
+
+
 def test_demo_is_disposable_and_separate():
     a, b = client(), client()
     first = a.post("/staff/demo", follow_redirects=False)
