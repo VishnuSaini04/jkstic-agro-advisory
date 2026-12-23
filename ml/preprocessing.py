@@ -1,7 +1,8 @@
 from io import BytesIO
 
-import albumentations as A
-from albumentations.pytorch import ToTensorV2
+import cv2
+import numpy as np
+import torch
 from PIL import Image, ImageOps, ImageStat
 
 from backend.config import settings
@@ -32,12 +33,22 @@ def validate_and_load_image(content: bytes, min_size: int = 64) -> Image.Image:
     return image
 
 
-def _inference_transform(size: int) -> A.Compose:
-    return A.Compose([
-        A.Resize(size, size),
-        A.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
-        ToTensorV2(),
-    ])
+# Match the trained RGB transform's float32 operation order in byte space.
+_MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32) * 255
+_INV_STD = 1 / (np.array([0.229, 0.224, 0.225], dtype=np.float32) * 255)
+
+
+def _inference_transform(size: int):
+    def transform(*, image: np.ndarray) -> dict[str, torch.Tensor]:
+        if image.shape[:2] != (size, size):
+            image = cv2.resize(image, (size, size), interpolation=cv2.INTER_LINEAR)
+        # Always own the buffer. Overlapping patches share the original pixels.
+        normalized = image.astype(np.float32, order="C", copy=True)
+        normalized -= _MEAN
+        normalized *= _INV_STD
+        return {"image": torch.from_numpy(normalized).permute(2, 0, 1)}
+
+    return transform
 
 
 # Shared by the original detector and the modular prediction service.

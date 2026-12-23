@@ -13,43 +13,48 @@ class GradCAM:
 
     def __init__(self, model, target_layer_name="blocks.6"):
         self.model       = model
-        self.gradients   = None
         self.activations = None
+        self._capturing = False
         self._register_hooks(target_layer_name)
 
     def _register_hooks(self, layer_name):
         for name, module in self.model.named_modules():
             if name == layer_name:
                 module.register_forward_hook(self._save_activation)
-                module.register_full_backward_hook(self._save_gradient)
                 print(f"GradCAM hooks registered on: {layer_name}")
                 return
         print(f"WARNING: layer '{layer_name}' not found — GradCAM will not work.")
 
     def _save_activation(self, module, input, output):
-        self.activations = output.detach()
+        if self._capturing:
+            # Start the graph here. Grad-CAM needs d(score)/d(features), never
+            # d(score)/d(weights) or the layers before this feature map.
+            self.activations = output.detach().requires_grad_(True)
+            return self.activations
 
-    def _save_gradient(self, module, grad_input, grad_output):
-        self.gradients = grad_output[0].detach()
-
+    @torch.enable_grad()
     def generate(self, input_tensor, class_idx=None):
         """
         Returns a heatmap numpy array (H, W) in range [0, 1].
         input_tensor: (1, C, H, W) on the correct device.
         """
         self.model.eval()
-        output = self.model(input_tensor)
-
-        if class_idx is None:
-            class_idx = output.argmax(dim=1).item()
-
-        self.model.zero_grad()
-        score = output[0, class_idx]
-        score.backward()
+        self._capturing = True
+        try:
+            output = self.model(input_tensor.detach())
+            if class_idx is None:
+                class_idx = output.argmax(dim=1).item()
+            features = self.activations
+            if features is None:
+                raise RuntimeError("Grad-CAM target layer was not reached")
+            gradients, = torch.autograd.grad(output[0, class_idx], features)
+        finally:
+            self._capturing = False
+            self.activations = None
 
         # Global average pool the gradients over spatial dims
-        weights      = self.gradients.mean(dim=(2, 3), keepdim=True)  # (1, C, 1, 1)
-        cam          = (weights * self.activations).sum(dim=1).squeeze()  # (H, W)
+        weights      = gradients.mean(dim=(2, 3), keepdim=True)  # (1, C, 1, 1)
+        cam          = (weights * features.detach()).sum(dim=1).squeeze()  # (H, W)
         cam          = F.relu(cam)
         cam          = cam.cpu().numpy()
 

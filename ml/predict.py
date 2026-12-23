@@ -11,7 +11,7 @@ from ml.preprocessing import gate_transform
 NON_LEAF_THRESHOLD = 0.70
 
 
-@torch.no_grad()
+@torch.inference_mode()
 def non_leaf_probability(models: PlantModels, rgb: np.ndarray) -> float:
     inputs = gate_transform(image=rgb)["image"].unsqueeze(0).to(models.device)
     # Rejection Model.ipynb maps leaf to 0 and non_leaf to 1.

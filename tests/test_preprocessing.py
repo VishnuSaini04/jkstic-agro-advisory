@@ -1,11 +1,27 @@
 from io import BytesIO
 
+import cv2
 import numpy as np
 import pytest
 from PIL import Image
 
 from backend.config import settings
 from ml.preprocessing import gate_transform, val_transform, validate_and_load_image
+
+
+@pytest.mark.parametrize("size,transform", [(224, gate_transform), (260, val_transform)])
+@pytest.mark.parametrize("shape", [(260, 260), (320, 414)])
+def test_rgb_transform_matches_training_scale_without_modifying_patches(size, transform, shape):
+    # Include a non-contiguous view like the overlapping sliding windows.
+    h, w = shape
+    photo = np.random.default_rng(37).integers(0, 256, (h, w+5, 3), dtype=np.uint8)
+    source = photo.copy()
+    view = photo[:, 2:w+2]
+    result = transform(image=view)["image"].numpy()
+    reference = cv2.resize(view, (size, size), interpolation=cv2.INTER_LINEAR)
+    expected = (reference.astype(np.float64) / 255 - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]
+    np.testing.assert_allclose(result, expected.transpose(2, 0, 1), atol=5e-7)
+    np.testing.assert_array_equal(source, photo)
 
 
 def test_preprocessing_valid_image():

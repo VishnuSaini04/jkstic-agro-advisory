@@ -58,6 +58,16 @@ def test_homepage_has_working_anchors_images_and_scanner_controls():
         assert client.get(f'/static/{asset}').headers['content-type'] == 'image/webp'
     assert {'homeUpload', 'homeCamera', 'cropSearch'} <= set(ids)
     assert 'aria-label="Mobile navigation"' in html
+    assert {'scanReport', 'reportPages', 'includeImages', 'saveReport', 'printReport'} <= set(ids)
+    assert 'Download HTML' in html and 'Print / save PDF' in html
+
+
+def test_report_field_practices_are_mapped_for_all_model_crops():
+    from backend.services.advisory_service import add_report_notes
+    cards = [{'plant': readable_label(name).partition(' - ')[0]} for name in predictor.idx_to_class]
+    add_report_notes(cards)
+    assert all(card['field_practice'] for card in cards)
+    assert all(set(card) == {'plant', 'field_practice'} for card in cards)
 
 
 def test_homepage_separates_model_coverage_from_available_guides():

@@ -7,6 +7,51 @@
   <meta name="description" content="Check a leaf photo for possible disease signs and explore crop, irrigation, fertilizer and organic farming guides.">
   <title>JKSTIC Agro Advisory</title>
   <link rel="stylesheet" href="/static/style.css">
+  <style id="reportStyles">
+    .scan-sheet {
+      box-sizing: border-box; width: min(100%, 800px); margin: 0 auto 22px;
+      padding: clamp(18px, 5vw, 46px); border: 1px solid #dae3d9; border-radius: 16px;
+      font: 15px/1.48 'Segoe UI', Arial, sans-serif; color: #334f41; background: white;
+      overflow-wrap: anywhere;
+    }
+    .scan-sheet * { box-sizing: border-box; }
+    .scan-sheet :is(h1,h2,h3,p,figure) { margin: 0; letter-spacing: normal; }
+    .scan-sheet .paper-head, .scan-sheet .paper-brand, .scan-sheet .paper-summary {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .scan-sheet .paper-brand { justify-content: start; gap: 8px; color: #126437; font-weight: 700; }
+    .scan-sheet svg { width: 36px; height: 36px; flex: none; }
+    .scan-sheet .paper-head { padding-bottom: 14px; border-bottom: 2px solid #246044; }
+    .scan-sheet h1 { color: #112e23; font: bold 1.85em/1.15 Georgia,serif; margin: 16px 0 7px; }
+    .scan-sheet h2 { font: bold 1.4em/1.25 Georgia,serif; color: #112e23; }
+    .scan-sheet h3 { font: bold 1em/1.4 'Segoe UI',Arial,sans-serif; color: #214b36; margin: 14px 0 3px; }
+    .scan-sheet small, .scan-sheet figcaption { font-size: .86em; color: #476658; }
+    .scan-sheet .paper-summary {
+      border-left: 4px solid #367854; background: #eff6ef; padding: 13px 16px; margin: 18px 0 10px;
+    }
+    .scan-sheet .uncertain { border-color: #c78315; background: #fff7e4; }
+    .scan-sheet .paper-score { text-align: right; flex: none; }
+    .scan-sheet .paper-score strong { display: block; font-size: 1.4em; }
+    .scan-sheet .evidence { display: flex; gap: 16px; margin: 13px 0 6px; }
+    .scan-sheet figure { flex: 1; min-width: 0; }
+    .scan-sheet figure img { display: block; width: 100%; height: clamp(125px,24vw,200px); object-fit: contain; background: #f4f6f3; border-radius: 8px; }
+    .scan-sheet figcaption { text-align: center; padding-top: 4px; }
+    .scan-sheet .paper-note { border-top: 1px solid #bfcec2; margin-top: 18px; padding-top: 12px; font-size: .88em; }
+    @media screen and (max-width: 520px) {
+      .scan-sheet { font-size: 14px; }
+      .scan-sheet .paper-summary { align-items: start; flex-direction: column; gap: 6px; }
+      .scan-sheet .paper-score strong { display: inline; padding-right: 7px; }
+      .scan-sheet .paper-head { flex-wrap: wrap; }
+      .scan-sheet .evidence { gap: 8px; }
+    }
+    @page { size: A4; margin: 14mm; }
+    @media print {
+      .scan-sheet { margin: 0; border: 0; width: 100%; padding: 0; font: 10.5pt/1.37 Arial,sans-serif; }
+      .scan-sheet + .scan-sheet { break-before: page; }
+      .scan-sheet figure img { height: 46mm; }
+      .scan-sheet .evidence,.scan-sheet .paper-summary,.scan-sheet .paper-note { break-inside: avoid; }
+    }
+  </style>
 </head>
 <body>
 {% macro icon(name) -%}
@@ -209,6 +254,16 @@
     </div>
     <p class="notice">{{ icon('info') }} Screening can miss conditions or produce incorrect matches. Confirm symptoms with a local agricultural expert before treatment.</p>
   </section>
+  <section id="scanReport" hidden aria-label="Leaf screening report">
+    <div class="report-controls">
+      <button class="text-link" id="closeReport">← Back to results</button>
+      <label><input type="checkbox" id="includeImages" checked> Include photo and heatmaps</label>
+      <button id="saveReport" class="button secondary">Download HTML</button>
+      <button id="printReport" class="button primary">{{ icon('print') }} Print / save PDF</button>
+    </div>
+    <p id="reportHint" role="status">For PDF, choose Save as PDF in the print dialog. Your report may contain your photo and scan ID.</p>
+    <div id="reportPages" tabindex="-1"></div>
+  </section>
 </main>
 
 <dialog id="guide" aria-labelledby="guideTitle">
@@ -303,6 +358,7 @@ function markCurrent(hash) {
   });
 }
 function showPage() {
+  byId('scanReport').hidden = true;
   const hash = location.hash || '#home';
   const scanning = hash === '#detect';
   byId('landing').hidden = scanning;
@@ -539,6 +595,8 @@ function clearSelection() {
   activeScan?.abort();
   activeScan = null;
   screening = null;
+  byId('reportPages').replaceChildren();
+  byId('scanReport').hidden = true;
   feedbackForm.reset();
   selectedFile = null;
   preview.onload = preview.onerror = null;
@@ -677,19 +735,131 @@ function showResult(data) {
     html += `<p class="privacy">Scan ID · ${escapeText(data.prediction_id)}</p>
       <div class="action-btns">
         ${data.history_saved === false ? '' : `<button id="rate" class="button primary">${icon('chat')} Give feedback</button>`}
-        <button id="print" class="button secondary">${icon('print')} Print / save PDF</button>
+        <button id="print" class="button secondary">${icon('print')} View report</button>
       </div>`;
   }
   result.innerHTML = html;
   if (screening) {
     if (byId('rate')) byId('rate').onclick = openFeedback;
-    byId('print').onclick = () => window.print();
+    byId('print').onclick = openReport;
+    renderReport();
   }
   byId('tips').hidden = true;
   result.hidden = false;
   result.focus({preventScroll:true});
   result.scrollIntoView({block:'start'});
 }
+
+// Use only the current scan. This document is never sent back to the server.
+const report = byId('scanReport');
+const pages = byId('reportPages');
+const reportHint = byId('reportHint');
+const originalHint = reportHint.textContent;
+const withImages = byId('includeImages');
+function reportFigure(src, caption) {
+  return `<figure><img src="${escapeText(src)}" alt="${caption}"><figcaption>${caption}</figcaption></figure>`;
+}
+function renderReport() {
+  if (!screening) return;
+  const scan = screening;
+  const date = new Date(scan.screened_at).toLocaleString('en-GB', {
+    year:'numeric', month:'short', day:'numeric', hour:'2-digit', minute:'2-digit', timeZoneName:'short'
+  });
+  const logo = document.querySelector('.brand svg').outerHTML;
+  const matches = scan.uncertain ? [null] : scan.predictions;
+  const text = escapeText;
+  pages.innerHTML = matches.map((card, i) => {
+    const score = card ? card.confidence_score : scan.confidence;
+    const title = card ? card.plant + ' · ' + (card.is_healthy ? 'Healthy leaf match' : card.disease)
+                       : 'Uncertain result';
+    const solution = card?.solution || {};
+    const heatmap = card?.heatmap?.startsWith('data:image/png;base64,') && withImages.checked;
+    let images = '';
+    if (withImages.checked) {
+      if (preview.hasAttribute('src')) images += reportFigure(preview.src, 'Original photo');
+      if (heatmap) images += reportFigure(card.heatmap, 'Grad-CAM · model view');
+    }
+    let notes = '';
+    if (!card) {
+      notes = '<h3>What to do next</h3><p>No crop or condition was identified reliably. Try a clear photo of one leaf in daylight against a plain background. No heatmap was generated.</p>';
+    } else {
+      if (card.is_healthy) {
+        notes = '<h3>What this means</h3><p>The model found a healthy leaf match. Monitor new symptoms and ask a local expert if they persist.</p>';
+      } else {
+        if (solution.symptoms) notes += '<h3>Symptoms to compare</h3><p>' + text(solution.symptoms) + '</p>';
+        if (solution.cause) notes += '<h3>Possible cause</h3><p>' + text(solution.cause) + '</p>';
+      }
+      if (card.field_practice) notes += '<h3>Prevention and field care</h3><p>' + text(card.field_practice) + '</p>';
+    }
+    return `<article class="scan-sheet">
+      <div class="paper-head"><div class="paper-brand">${logo} JKSTIC Agro Advisory</div>
+        <small>${matches.length > 1 ? 'Possible match ' + (i+1) + ' of ' + matches.length : 'AI screening'}</small>
+      </div>
+      <h1>Leaf screening report</h1>
+      <p>${text(date)}</p><small>Scan ID · ${text(scan.prediction_id)}</small>
+      <div class="paper-summary${!card ? ' uncertain' : ''}">
+        <h2>${text(title)}</h2>
+        <div class="paper-score"><strong>${(100*score).toFixed(1)}%</strong>${text(card?.confidence_level || scan.confidence_level)} confidence</div>
+      </div>
+      ${matches.length > 1 ? '<p>Overlapping parts of this photo produced different matches. They do not confirm multiple diseases.</p>' : ''}
+      ${images ? '<div class="evidence">' + images + '</div>' : ''}
+      ${heatmap ? '<small>Warm colours show areas that influenced the score. They can include the background.</small>' : ''}
+      ${notes}
+      <div class="paper-note">${text(scan.disclaimer)} Scores do not measure diagnostic accuracy. Confirm any treatment with a qualified local adviser.
+      ${scan.history_saved === false ? '<p>Saving this scan to history could not be confirmed.</p>' : ''}</div>
+    </article>`;
+  }).join('');
+}
+function openReport() {
+  if (!screening) return;
+  reportHint.textContent = originalHint;
+  report.hidden = false;
+  byId('closeReport').focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+byId('closeReport').onclick = () => {
+  report.hidden = true;
+  byId('print').focus();
+};
+withImages.onchange = renderReport;
+byId('printReport').onclick = async () => {
+  const scan = screening;
+  await Promise.allSettled(Array.from(pages.querySelectorAll('img'), image => image.decode()));
+  if (scan === screening && !report.hidden) window.print();
+};
+byId('saveReport').onclick = () => {
+  if (!screening) return;
+  try {
+    const copy = pages.cloneNode(true);
+    // Blob URLs expire on reset. Embed a resized photo without the file's source metadata.
+    const originals = copy.querySelectorAll('img[src^="blob:"]');
+    if (originals.length) {
+      const canvas = document.createElement('canvas');
+      const scale = Math.min(1, 1200/Math.max(preview.naturalWidth,preview.naturalHeight));
+      canvas.width = Math.max(1, Math.round(preview.naturalWidth*scale));
+      canvas.height = Math.max(1, Math.round(preview.naturalHeight*scale));
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(0,0,canvas.width,canvas.height);
+      ctx.drawImage(preview,0,0,canvas.width,canvas.height);
+      const photo = canvas.toDataURL('image/jpeg',0.88);
+      originals.forEach(image => image.src = photo);
+    }
+    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">
+      <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>JKSTIC leaf screening report</title><style>body{margin:0} ${byId('reportStyles').textContent}</style>
+      </head><body>${copy.innerHTML}</body></html>`;
+    const url = URL.createObjectURL(new Blob([html], {type:'text/html;charset=utf-8'}));
+    const link = document.createElement('a');
+    link.download = 'JKSTIC-scan-' + screening.prediction_id + '.html';
+    link.href = url;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+  } catch {
+    reportHint.textContent = 'Download could not be prepared. Try without images or choose Print / save PDF.';
+  }
+};
 
 // A feedback submission is tied to a completed screening, never a manually entered ID.
 const feedback = byId('feedback');

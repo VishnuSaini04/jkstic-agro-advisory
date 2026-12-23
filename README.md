@@ -58,8 +58,8 @@ Use local soil testing for fertilizer rates.
 After a successful or uncertain scan, **Give feedback** passes the screening
 UUID through the existing `image_id` field of `POST /feedback`. The page
 prevents a second submission for that scan while it stays open. Supabase
-also enforces a single rating per prediction. **Print / save PDF**
-opens the browser's print dialog. PDF availability depends on the device.
+also enforces a single rating per prediction. Open **View report** to save
+a standalone HTML copy or print it. PDF availability depends on the device.
 Container replacement can discard records stored in local mode.
 
 Before public deployment, verify the website usage rights for the supplied
@@ -326,6 +326,106 @@ access. Protect the backend secret and never use it in browser code.
 See [Supabase password authentication](https://supabase.com/docs/guides/auth/passwords)
 and [Data API access controls](https://supabase.com/docs/guides/api/securing-your-api).
 
+## Step 11 — Downloadable screening report
+
+1. Open the [scanner](http://127.0.0.1:8000/#detect) and analyse a photo.
+   Choose **View report** below a completed result. A rejection or failed
+   upload does not create a report.
+2. Review the scan ID, time, scores and any matching labels. The UTC
+   completion time from FastAPI is displayed in the browser's local time zone.
+   Each possible match begins on a separate printed page. Uncertain results
+   omit a diagnosis and heatmap. A history write failure is marked on the report.
+3. Uncheck **Include photo and heatmaps** for a text-only copy. The scan
+   ID remains in the document. Keep exports private.
+4. **Download HTML** creates an offline document with embedded styles.
+   If included, the original photo is re-encoded with a maximum side of
+   1200 pixels. **Print / save PDF** opens the browser print dialog.
+   Choose Save as PDF where available. A4 layout and margins are provided
+   by the print stylesheet. Turn off browser headers and footers if necessary.
+5. **Back to results** returns to the current scan. Download before changing
+   photos or refreshing. Resetting clears the in-page report. Saved files
+   remain on your device.
+
+The browser builds the report from the current response and preview.
+There is no second upload or report-storage endpoint. General field practices
+come from the crop guides and still require local review. Treatment recipes,
+dosages and later expert reviews are excluded. A report is a snapshot of
+the screening, not an expert diagnosis.
+
+## Step 12 — CPU inference
+
+Each server process warms both models once on a single inference worker.
+That worker decodes and scores one image at a time. The API accepts up to
+three more scans while it is busy. This limit applies after multipart parsing.
+Start with one server process because each additional process loads its own models.
+
+CPU classification uses PyTorch's channels-last layout. Only Grad-CAM needs
+gradients, and it computes them from the selected feature map. OpenCV and
+NumPy handle resizing and normalization. The original training notebook
+still needs Albumentations separately.
+
+### Local measurements
+
+Windows, Python 3.10.20, PyTorch 2.9.1 CPU, eight PyTorch threads.
+Each version ran in a fresh Python process. Scan and heatmap times are
+medians of four runs. Import time includes loading and warming both models.
+
+| Measurement | Before | Step 12 |
+| --- | ---: | ---: |
+| App import and warmup | 8.38 s | 6.84 s |
+| Working set after warmup | 475 MiB | 391 MiB |
+| 260 × 260 scan with one overlay | 236 ms | 111 ms |
+| 1024 × 1024 scan with one overlay | 838 ms | 538 ms |
+| Single Grad-CAM calculation | 180 ms | 43 ms |
+| Slowest of three concurrent 260 × 260 API requests | 1064 ms | 391 ms |
+| Peak working set across these checks | 877 MiB | 519 MiB |
+
+A separate burst of five simultaneous 5000 × 4000 JPEG uploads peaked at
+618 MiB. Four scans completed within 2.5 seconds and one received HTTP 503.
+Allow memory headroom and repeat the checks on the deployment host.
+The API checks used FastAPI's test client with history writes disabled.
+
+The existing ONNX classifier took 1434 ms for 17 views with OpenCV DNN on
+this CPU. PyTorch took 439 ms and supports Grad-CAM, so it remains the
+runtime. Both produced the same top three labels on all 17 test views.
+
+### Repeat the scan timings in PowerShell
+
+Run this from the project root. The synthetic JPEGs normally fail the leaf
+check. This temporary Python process runs the check, overrides its result
+and uses a zero threshold to exercise classification and heatmap generation.
+It writes no screening records. These timings exclude network and database
+time and provide no measure of disease detection accuracy.
+
+```powershell
+@'
+import os
+from statistics import median
+from time import perf_counter
+os.environ["STORAGE_BACKEND"] = "local"
+start = perf_counter()
+import main, predictor as p
+print("Import and warmup (s)", round(perf_counter() - start, 2))
+import cv2, numpy as np
+
+gate = p.non_leaf_probability
+def benchmark_gate(*args):
+    gate(*args)
+    return 0.0
+
+p.non_leaf_probability = benchmark_gate
+for size in (260, 1024):
+    pixels = np.random.default_rng(1200).integers(0, 256, (size, size, 3), dtype=np.uint8)
+    photo = cv2.imencode(".jpg", pixels, [cv2.IMWRITE_JPEG_QUALITY, 86])[1].tobytes()
+    times = []
+    for _ in range(4):
+        start = perf_counter()
+        result = p.predict(photo, conf_threshold=0.0)
+        times.append(1000 * (perf_counter() - start))
+    print(size, "median ms", round(median(times), 1), "overlays", result["count"])
+'@ | .\.venv\Scripts\python.exe -B -
+```
+
 ## Installation
 Use Python 3.11 for the Docker CPU build. Docker and local FastAPI use the
 root [`requirements.txt`](requirements.txt). It selects CPU builds of PyTorch
@@ -429,7 +529,7 @@ both sides must be at least 64 pixels. Near-blank images are rejected.
 
 1. MobileNetV2 processes a 224 × 224 view. A non-leaf score above 70% stops the request before disease classification.
 2. EfficientNet-B2 scores the full photo and up to 16 windows of 260 × 260 pixels, four inputs at a time. Window positions depend on image size.
-3. Each label keeps its highest-scoring view above or at the threshold. Grad-CAM runs once per retained label, using the same view and class. A lock protects the shared Grad-CAM hooks during each request.
+3. Each label keeps its highest-scoring view above or at the threshold. Grad-CAM runs once per retained label, using the same view and class. The single inference worker keeps the shared Grad-CAM hook isolated between scans.
 4. The service assigns a UUID to the entire screening. The response and local history use the same `prediction_id`. A repeat upload starts a new screening.
 
 | HTTP | Status | Meaning |
@@ -440,6 +540,7 @@ both sides must be at least 64 pixels. Near-blank images are rejected.
 | 400 | `error` | The upload failed a format, content, resolution or quality check. |
 | 413 | `error` | The file exceeds the byte limit. |
 | 422 | `error` | The required file field is missing or invalid. |
+| 503 | `error` | All four scan slots are occupied. Wait at least three seconds before retrying, as requested by `Retry-After: 3`. |
 
 Upload errors and rejections include both `message` and `detail`. Only completed
 screenings get a prediction ID. Local JSONL history includes UTC time, status,

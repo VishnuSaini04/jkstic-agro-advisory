@@ -1,3 +1,4 @@
+from datetime import datetime
 from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field, UUID4
@@ -26,6 +27,7 @@ class DiseaseSolution(BaseModel):
 
 
 class PredictionCard(BaseModel):
+    field_practice: str | None = None
     plant: str
     disease: str
     raw_class: str
@@ -41,6 +43,7 @@ class PredictionCard(BaseModel):
 
 class PredictResponse(BaseModel):
     prediction_id: UUID4
+    screened_at: datetime
     history_saved: bool
     status: Literal["success", "uncertain"]
     message: str | None = None

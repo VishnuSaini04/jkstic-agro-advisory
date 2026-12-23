@@ -1,8 +1,10 @@
 import base64
 import json
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from io import BytesIO
 from pathlib import Path
+from threading import BoundedSemaphore, Event, get_ident
 from unittest.mock import Mock, mock_open
 from uuid import UUID
 
@@ -38,6 +40,68 @@ def test_checkpoints_and_class_order():
     with torch.no_grad():
         output = models.leaf_gate(torch.zeros(1, 3, 224, 224, device=models.device))
     assert output.shape == (1, 2) and torch.isfinite(output).all()
+
+
+def test_gradcam_matches_full_backward_and_releases_buffers():
+    # Reference: differentiate through the complete network to the input.
+    photo = np.random.default_rng(31).integers(0, 256, (260, 260, 3), dtype=np.uint8)
+    x = predictor.val_transform(image=photo)["image"][None].to(models.device).requires_grad_()
+    features = []
+
+    def capture(module, inputs, output):
+        output.retain_grad()
+        features.append(output)
+
+    handle = models.classifier.blocks[6].register_forward_hook(capture)
+    try:
+        models.classifier(x)[0, 2].backward()
+    finally:
+        handle.remove()
+    fmap = features.pop()
+    weights = fmap.grad.mean(dim=(2, 3), keepdim=True)
+    cam = (weights * fmap.detach()).sum(dim=1).squeeze().relu()
+    span = cam.max() - cam.min()
+    expected = (cam - cam.min()) / span if span > 1e-8 else torch.zeros_like(cam)
+    result = predictor.gradcam.generate(x.detach(), class_idx=2)
+    np.testing.assert_allclose(result, expected.cpu().numpy(), atol=1e-5)
+    assert predictor.gradcam.activations is None
+    assert not any(parameter.grad is not None for parameter in models.classifier.parameters())
+
+
+def test_shared_worker_reuses_one_thread_without_mixing_results(monkeypatch):
+    def identify(image, threshold):
+        return get_ident(), threshold
+
+    monkeypatch.setattr(predictor, "_predict_rgb", identify)
+    data = _sample_png()
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results = list(pool.map(lambda n: predictor.predict(data, n), [0.1, 0.2, 0.3]))
+    assert len({worker for worker, _ in results}) == 1
+    assert [threshold for _, threshold in results] == [0.1, 0.2, 0.3]
+
+
+def test_busy_scanner_returns_retry_and_releases_capacity(monkeypatch):
+    started, release = Event(), Event()
+
+    def wait_for_scan(payload):
+        started.set()
+        assert release.wait(10)
+        raise prediction_routes.PredictionRejected({"message": "Not a leaf", "gate_confidence": "98%"})
+
+    monkeypatch.setattr(prediction_routes, "_scan_slots", BoundedSemaphore(1))
+    monkeypatch.setattr(prediction_routes, "predict_image", wait_for_scan)
+    files = {"file": ("image.png", _sample_png(), "image/png")}
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        first = pool.submit(TestClient(app).post, "/predict", files=files)
+        try:
+            assert started.wait(10)
+            busy = TestClient(app).post("/predict", files=files)
+            assert busy.status_code == 503 and busy.headers["retry-after"] == "3"
+            assert busy.json()["status"] == "error" and "prediction_id" not in busy.json()
+        finally:
+            release.set()
+        assert first.result().status_code == 400
+    assert TestClient(app).post("/predict", files=files).status_code == 400
 
 
 def test_missing_checkpoint_fails_instead_of_returning_mock_predictions():
@@ -84,6 +148,7 @@ def test_unified_prediction_response(monkeypatch, threshold, expected):
     result = r.json()
     assert result['status'] == expected
     assert result['history_saved'] is True
+    assert datetime.fromisoformat(result['screened_at'].replace('Z', '+00:00')).utcoffset() == timedelta(0)
     assert UUID(result['prediction_id']).version == 4
     assert result['count'] == len(result['predictions'])
     assert result['multi_leaf'] is False
@@ -101,6 +166,7 @@ def test_unified_prediction_response(monkeypatch, threshold, expected):
         assert result['advisory']['condition'] == 'Uncertain condition'
     else:
         card = result['predictions'][0]
+        assert card['field_practice']
         assert logs[0]['crop_name'] == card['plant']
         assert logs[0]['is_healthy'] == card['is_healthy']
         assert logs[0]['disease_name'] == (None if card['is_healthy'] else card['disease'])
@@ -163,6 +229,8 @@ def test_distinct_matches_keep_best_region_and_its_own_ranking(monkeypatch):
     assert result["multi_leaf"] and result["count"] == 2
     assert result["advisory"]["condition"] == "Multiple possible matches"
     first, second = result["predictions"]
+    assert first["field_practice"] and second["field_practice"]
+    assert first["field_practice"] != second["field_practice"]
     assert first["plant"] == "Cashew" and first["is_healthy"]
     assert first["coords"] == [0, 130, 260, 260]
     assert first["confidence_level"] == "High"

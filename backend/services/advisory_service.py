@@ -87,3 +87,13 @@ def organic_advisory(crop: str):
 
 def equipment_info():
     return _load_json(BASE / "equipment" / "equipment.json")
+
+
+def add_report_notes(cards: list[dict]) -> None:
+    """Use general field practices, never unreviewed treatment or dose lists."""
+    if not cards:
+        return
+    crops = _load_json(GUIDES["crop-advisory"])
+    for card in cards:
+        guide = crops.get(guide_crop_key(card["plant"]), {})
+        card["field_practice"] = guide.get("pop_gap_notes")
