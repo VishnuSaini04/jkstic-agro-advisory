@@ -19,3 +19,5 @@
 !static/*.jpg
 !static/*.webp
 !static/*.png
+!static/sprig.svg
+!static/doctor.svg

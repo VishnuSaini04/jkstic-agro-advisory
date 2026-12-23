@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>JKSTIC Expert</title>
+  <!-- White coat, scrubs and collar -->
+  <path fill="#f8fcff" stroke="#a4bed4" d="M2 31v-3Q2 20 16 20T30 28v3Z"/>
+  <path fill="#0ba4ab" d="M10 21H22L18 31H14Z"/>
+  <path fill="#f1a537" d="M12 17H20V22L16 25L12 22Z"/>
+  <path fill="#c5daec" d="M10 20L14 31L8 26L10 25L7 23ZM22 20L18 31L24 26L22 25L25 23Z"/>
+  <!-- Stethoscope -->
+  <g fill="none" stroke="#214866" stroke-width="1.8" stroke-linecap="round">
+    <path d="M11 20Q6 20 6 26M20 20Q25 20 25 25V26"/>
+    <path d="M4 29V27a2.5 2.5 0 0 1 5 0V29"/>
+    <circle cx="25" cy="28" r="2" fill="#5adbe2"/>
+  </g>
+  <!-- Face and hair -->
+  <path fill="#ffb934" d="M7 10C2 8 3 16 8 16H24C29 16 30 8 25 10Z"/>
+  <rect x="6" y="2" width="20" height="19" rx="9" fill="#ffd04b"/>
+  <path fill="#714029" d="M6 12C3 4 9 0 16 0S29 4 26 12L23 8Q17 8 13 5Q11 8 8 8Z"/>
+  <path fill="#99572b" d="M6 7C7 0 19-2 24 3Q15 0 6 7Z"/>
+  <g fill="#442819">
+    <ellipse cx="12" cy="12" rx="1.25" ry="1.65"/>
+    <ellipse cx="20" cy="12" rx="1.25" ry="1.65"/>
+    <path d="M12.5 15.5Q16 17 19.5 15.5Q16 21 12.5 15.5Z"/>
+  </g>
+</svg>

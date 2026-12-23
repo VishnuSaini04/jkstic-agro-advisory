@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>JKSTIC Agro Advisory</title>
+  <path d="M4 30Q10 19 21 10M9 22L6 15M8 24L19 22"
+        fill="none" stroke="#318537" stroke-width="3" stroke-linecap="round"/>
+  <path fill="#93d544" d="M15 16C14 6 21 2 31 1C30 11 25 17 15 16Z"/>
+  <path fill="#4ca832" d="M15 16L31 1C30 11 25 17 15 16Z"/>
+  <path fill="#69c33d" d="M10 21C2 20 0 13 2 4C10 7 14 13 10 21Z"/>
+  <path fill="#269448" d="M10 21C2 20 0 13 2 4L10 21Z"/>
+  <path fill="#7bd343" d="M10 24C15 16 23 16 31 20C26 28 18 30 10 24Z"/>
+  <path fill="#229249" d="M10 24L31 20C26 28 18 30 10 24Z"/>
+</svg>
