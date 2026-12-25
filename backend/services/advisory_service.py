@@ -47,42 +47,28 @@ def guide_crop_key(crop: str) -> str:
     return CROP_ALIASES.get(name, name)
 
 
-def _record(guide: str, crop: str):
-    return _load_json(GUIDES[guide]).get(guide_crop_key(crop))
-
-
-def crop_advisory(crop: str):
-    record = _record("crop-advisory", crop)
+def advisory_for_crop(guide: str, crop: str):
+    """Include the related fields used by the guide and screening pages."""
+    key = guide_crop_key(crop)
+    record = _load_json(GUIDES[guide]).get(key)
     if not record:
         return None
 
-    # Keep the original summary fields in sync with the detailed guides.
-    return {
-        **record,
-        "irrigation_notes": (_record("irrigation-advisory", crop) or {}).get("general_guidance", ""),
-        "fertilizer_notes": (_record("fertilizer-advisory", crop) or {}).get("general_nutrient_guidance", ""),
-        "organic_farming_notes": (_record("organic-farming", crop) or {}).get("guidance", ""),
-    }
+    def related(topic: str, field: str):
+        return _load_json(GUIDES[topic]).get(key, {}).get(field, "")
 
-
-def irrigation_advisory(crop: str):
-    record = _record("irrigation-advisory", crop)
-    if not record:
-        return None
-    details = _record("crop-advisory", crop) or {}
-    return {**record, "jk_region_notes": details.get("jk_region_notes", "")}
-
-
-def fertilizer_advisory(crop: str):
-    return _record("fertilizer-advisory", crop)
-
-
-def organic_advisory(crop: str):
-    record = _record("organic-farming", crop)
-    if not record:
-        return None
-    details = _record("crop-advisory", crop) or {}
-    return {**record, "field_checks": details.get("field_checks", "")}
+    if guide == "crop-advisory":
+        return {
+            **record,
+            "irrigation_notes": related("irrigation-advisory", "general_guidance"),
+            "fertilizer_notes": related("fertilizer-advisory", "general_nutrient_guidance"),
+            "organic_farming_notes": related("organic-farming", "guidance"),
+        }
+    if guide == "irrigation-advisory":
+        return {**record, "jk_region_notes": related("crop-advisory", "jk_region_notes")}
+    if guide == "organic-farming":
+        return {**record, "field_checks": related("crop-advisory", "field_checks")}
+    return record
 
 
 def equipment_info():
